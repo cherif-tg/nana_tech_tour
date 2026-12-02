@@ -84,7 +84,8 @@ section.module.active{display:block}
 .block>h3 .tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;background:var(--lav);color:var(--violet-d);padding:4px 10px;border-radius:99px;font-weight:600}
 .lead{font-size:1.06rem;color:#3b3b42}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
-.card h4{display:flex;align-items:center;gap:8px}
+.card h4{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nbcard pre.code{white-space:pre-wrap;word-break:break-word}
 .grid{display:grid;gap:16px}
 .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -368,6 +369,58 @@ input[type=range]{width:100%;accent-color:var(--violet-d)}
 .vtable th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 
 /* ---------- Responsive ---------- */
+/* ---- Python ---- */
+pre.code .s{color:#9BE3D2}pre.code .n{color:#F6C177}pre.code .k{color:#E4A8FF;font-weight:600}
+pre.code.mini{font-size:.85rem;padding:10px 14px;margin:6px 0 4px;max-width:520px}
+.num-badge{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--violet-d);color:#fff;font-size:.8rem;font-weight:700;margin-right:8px;flex:none}
+.cell{margin-top:8px}
+.cin{display:flex;flex-direction:column;gap:4px}
+.prompt,.outlbl{font-family:var(--mono);font-size:.72rem;color:var(--violet-d);font-weight:600}
+.outlbl{color:#C2410C;margin-top:12px}
+.runbtn{margin-top:8px;padding:6px 12px;font-size:.82rem}
+pre.pyout{font-family:var(--mono);font-size:.82rem;background:#FAF8FC;border:1px solid var(--line);border-left:3px solid var(--violet);border-radius:8px;padding:10px 14px;margin:8px 0 0;white-space:pre-wrap;overflow:auto;max-height:360px;color:var(--ink)}
+pre.pyout.pop{animation:flash .8s}
+pre.pyerr,pre.pyout.pyerr{font-family:var(--mono);font-size:.8rem;background:#FFF1F1;border:1px solid #F3C4C4;border-left:3px solid var(--err);border-radius:8px;padding:10px 14px;margin:8px 0 0;white-space:pre-wrap;color:#8a2323;overflow:auto}
+.nbcell{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:16px;background:#fff;transition:border-color .2s}
+.nbcell.solved{border-color:#9FD9C2;background:#FBFEFC}
+.nbh{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
+.nbh>div{flex:1}
+.nbstate{color:var(--ok)}
+.nbcell pre.code{white-space:pre-wrap;word-break:break-word;max-height:none}
+pre.code select{background:#3a3442;color:#FFE08A;border:1px dashed #E4A8FF;border-radius:6px;font-family:var(--mono);font-size:.82rem;padding:1px 4px;cursor:pointer;max-width:150px}
+pre.code select.filled{border-style:solid;border-color:#9BE3D2;color:#fff}
+.tbl-wrap.pyt{margin-top:8px;max-height:280px}
+.pyt table.dt{font-family:var(--mono);font-size:.78rem}
+.pyt td.ix{color:var(--soft);font-weight:600}
+.nan{color:var(--err);font-weight:600}
+.pyplot{border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:8px;background:#fff}
+.pyplot-t{text-align:center;font-size:.85rem;font-weight:600;margin-bottom:4px;font-family:'DejaVu Sans',Arial,sans-serif}
+.ordline{display:block;width:100%;text-align:left;margin-bottom:8px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;transition:all .15s}
+.ordline:hover{border-color:var(--violet);background:var(--lav)}
+.ordline.used{opacity:.35;cursor:default}
+.ordline code{font-size:.8rem;word-break:break-word}
+textarea.sbcode{width:100%;min-height:230px;margin-top:12px;font-family:var(--mono);font-size:.85rem;line-height:1.55;background:#24212A;color:#EDE6F5;border:0;border-radius:12px;padding:14px 16px;resize:vertical;tab-size:4}
+textarea.sbcode:focus{outline:3px solid var(--lav3)}
+/* ---- Métiers ---- */
+.ul-s{margin:0;padding-left:18px;font-size:.86rem;color:var(--muted)}.ul-s li{margin-bottom:3px}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fstep{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 10px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;min-width:80px;flex:1 1 0;font-size:.78rem;transition:all .15s}
+.fstep .icon{color:var(--violet-d);width:24px;height:24px}
+.fstep b{line-height:1.2;text-align:center}
+.fstep.on,.fstep:hover{border-color:var(--violet);background:var(--lav);transform:translateY(-2px)}
+.fr{display:flex;gap:4px}.fr i,.rd i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.far{color:var(--violet);display:flex}
+.toolgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.tool{display:flex;gap:12px;border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff;animation:fade .3s}
+.tm{width:42px;height:42px;border-radius:11px;color:#fff;font-weight:700;display:grid;place-items:center;flex:none;font-size:.85rem;letter-spacing:.02em}
+.tb{flex:1;min-width:0}.tb b{font-size:.92rem}
+.tc{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);font-weight:600}
+.tb p{font-size:.82rem;color:var(--muted);margin:6px 0 8px;line-height:1.45}
+.tf{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:.72rem}
+.lv{padding:2px 8px;border-radius:99px;font-weight:600}.lv1{background:var(--ok-bg);color:var(--ok)}.lv2{background:#FFF3DA;color:#8a5a00}.lv3{background:#FDE9E3;color:#a33a1c}
+.pr{color:var(--muted)}.rd{margin-left:auto;display:flex;gap:3px}
+.opt.chosen{border-color:var(--violet);background:var(--lav);color:var(--violet-dd);font-weight:500}
+.orres{border:2px solid;border-radius:16px;padding:20px 22px;margin-top:10px;background:#fff;animation:fade .4s}
 @media (max-width:1100px){
   .cycle{grid-template-columns:repeat(4,1fr)}
   .dash{grid-template-columns:1fr}
@@ -394,8 +447,10 @@ input[type=range]{width:100%;accent-color:var(--violet-d)}
   h2{font-size:1.4rem}
   .hero{padding:30px 22px}.hero h1{font-size:1.8rem}
   .mhead{padding:26px 22px}.mhead h2{font-size:1.5rem}
-  .g2,.g3,.g4{grid-template-columns:1fr!important}
+  .g2,.g3,.g4{grid-template-columns:minmax(0,1fr)!important}
   .exo-h h4{flex-basis:100%;order:3}
+  .far{display:none}.fstep{min-width:calc(50% - 6px);flex:1 1 calc(50% - 6px)}
+  .nbcell{padding:14px 12px}
   .cycle{grid-template-columns:repeat(2,1fr)}
   .analogy{grid-template-columns:1fr}.analogy>div:first-child{border-right:0;border-bottom:1px solid var(--line)}
   .gloss{grid-template-columns:1fr}
@@ -422,7 +477,7 @@ input[type=range]{width:100%;accent-color:var(--violet-d)}
     <div class="sub">Module Data Science · Explorer sans coder</div>
   </div>
   <div class="progress-box">
-    <div class="lbl"><span>Ta progression</span><span id="progTxt">0 / 9 modules</span></div>
+    <div class="lbl"><span>Ta progression</span><span id="progTxt">0 / 11 modules</span></div>
     <div class="bar"><span id="progBar" style="width:0%"></span></div>
   </div>
   <nav class="nav" id="nav">
@@ -437,7 +492,11 @@ input[type=range]{width:100%;accent-color:var(--violet-d)}
     <a data-go="m7"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-rocket"/></svg></span><span class="t">7. Déployer (bonus)<small>Mettre le modèle au travail</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
     <div class="sep">Mettre en pratique</div>
     <a data-go="m8"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-dashboard"/></svg></span><span class="t">8. Tableau de bord<small>Joue avec les graphiques</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
-    <a data-go="m9"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-flag"/></svg></span><span class="t">9. Bilan et quiz final<small>Ce qu'il faut retenir</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
+    <div class="sep">Aller plus loin</div>
+    <a data-go="m10"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-code"/></svg></span><span class="t">9. Python pour la data science<small>Ton premier vrai code</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
+    <a data-go="m11"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-users"/></svg></span><span class="t">10. Les métiers et leurs outils<small>Analyst, scientist, engineer</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
+    <div class="sep">Conclure</div>
+    <a data-go="m9"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-flag"/></svg></span><span class="t">11. Bilan et quiz final<small>Ce qu'il faut retenir</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
   </nav>
   <div class="foot">Nana Tech Tour 2026 · Module Data Science<br>Toutes les données de ce site sont fictives et créées pour apprendre.</div>
 </aside>
@@ -514,6 +573,14 @@ input[type=range]{width:100%;accent-color:var(--violet-d)}
       <div class="toolrow"><span class="k">Tableur</span><div><span class="kbd">=MOYENNE(C2:C40)</span> dans Excel ou Google Sheets.</div></div>
       <div class="toolrow"><span class="k">Code Python</span><div><span class="kbd">df["rendement"].mean()</span> avec la bibliothèque pandas.</div></div>
       <p class="small mt1 mb0">Trois outils différents, <strong>une seule idée</strong>. C'est l'idée qu'on apprend ici.</p>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>Aller plus loin</h3>
+    <div class="grid g2">
+      <div class="card" data-go="m10" style="cursor:pointer"><div class="ic"><svg class="icon lg" aria-hidden="true"><use href="#i-code"/></svg></div><h4>Python pour la data science</h4><p class="small">Les bases du langage, pandas, et 7 cellules de code à compléter sur des cas réels du métier. Avec un vrai Python dans ton navigateur.</p><span class="chip l1">Module 9 <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      <div class="card" data-go="m11" style="cursor:pointer"><div class="ic blue"><svg class="icon lg" aria-hidden="true"><use href="#i-users"/></svg></div><h4>Les métiers de la data et leurs outils</h4><p class="small">Data analyst, data scientist, data engineer : qui fait quoi, avec quels outils, et quel métier te ressemble.</p><span class="chip l1">Module 10 <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
     </div>
   </div>
 
@@ -1148,11 +1215,226 @@ input[type=range]{width:100%;accent-color:var(--violet-d)}
       </div>
     </div>
   </div>
-  <div class="mnav"><button class="btn" data-go="m7"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Module 7</button><button class="btn donebtn" data-done="m8"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé ce module</button><button class="btn primary" data-go="m9">Bilan <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+  <div class="mnav"><button class="btn" data-go="m7"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Module 7</button><button class="btn donebtn" data-done="m8"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé ce module</button><button class="btn primary" data-go="m10">Python pour la data science <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+</section>
+
+<!-- ======================= M10 PYTHON ======================= -->
+<section class="module" id="m10" data-title="9. Python">
+  <div class="mhead"><svg class="swoosh" viewBox="0 0 300 300" aria-hidden="true"><path d="M60 280C70 150 120 60 150 120S210 260 250 160 270 40 290 20" stroke="#fff" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M20 120c40-30 70-20 90 10" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/></svg>
+    <span class="eyebrow"><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg> Aller plus loin</span>
+    <h2>Python pour la data science</h2>
+    <p>Tu connais maintenant la méthode. Python est l'outil le plus utilisé pour l'appliquer. Ici, tu lis et complètes du vrai code, sur des situations réelles du métier, sans rien installer.</p>
+    <div class="meta"><span><svg class="icon sm" aria-hidden="true"><use href="#i-clock"/></svg> 60 min</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-target"/></svg> Objectif : comprendre et écrire tes premières lignes de pandas</span></div>
+  </div>
+
+  <div class="block">
+    <h3>Pourquoi Python ?</h3>
+    <div class="grid g4">
+      <div class="card"><div class="ic"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></div><h4>Gratuit et ouvert</h4><p class="small">Aucune licence à payer. Il fonctionne sur Windows, Mac, Linux, et même dans le navigateur.</p></div>
+      <div class="card"><div class="ic teal"><svg class="icon " aria-hidden="true"><use href="#i-text"/></svg></div><h4>Facile à lire</h4><p class="small">Le code ressemble presque à de l'anglais simple. C'est un bon premier langage.</p></div>
+      <div class="card"><div class="ic amber"><svg class="icon " aria-hidden="true"><use href="#i-layers"/></svg></div><h4>Des « boîtes à outils »</h4><p class="small">Des bibliothèques toutes prêtes pour chaque étape : nettoyer, analyser, dessiner, prédire.</p></div>
+      <div class="card"><div class="ic coral"><svg class="icon " aria-hidden="true"><use href="#i-users"/></svg></div><h4>Une grande communauté</h4><p class="small">Des millions de personnes, des cours gratuits, des réponses à presque toutes les questions.</p></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>Où écrire du Python ?</h3>
+    <div class="grid g3">
+      <div class="card"><div class="ic"><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg></div><h4>Google Colab <span class="chip l0">Conseillé pour débuter</span></h4><p class="small">Dans le navigateur, gratuit, rien à installer : il suffit d'un compte Google. pandas et scikit-learn sont déjà là.</p></div>
+      <div class="card"><div class="ic teal"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg></div><h4>Jupyter Notebook</h4><p class="small">Le « cahier » du data scientist : du code, ses résultats et du texte dans un même document. S'installe avec Anaconda.</p></div>
+      <div class="card"><div class="ic amber"><svg class="icon " aria-hidden="true"><use href="#i-code"/></svg></div><h4>VS Code</h4><p class="small">Un éditeur de code complet, pour les projets plus gros et les scripts qu'on met en production.</p></div>
+    </div>
+    <div class="callout tg"><svg class="icon " aria-hidden="true"><use href="#i-info"/></svg><p><span class="ttl">Un notebook, comment ça marche ?</span>Le code est découpé en <strong>cellules</strong>. On exécute une cellule (bouton lecture ou <span class="kbd">Maj + Entrée</span>), et le résultat s'affiche juste en dessous. C'est exactement ce que tu vas faire dans les exercices de cette page.</p></div>
+  </div>
+
+  <div class="block">
+    <h3>Les bases en 6 briques <span class="tag">Clique sur Exécuter</span></h3>
+    <p class="lead">Les lignes qui commencent par <span class="kbd">#</span> sont des commentaires : Python les ignore, elles servent à expliquer.</p>
+    <div class="grid g2" id="pyBasics"></div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> À toi de jouer</span><h4>Prédis ce que Python va afficher</h4><span class="score" id="qPyScore">0 / 5</span></div>
+    <div class="exo-b"><div id="qPy"></div></div>
+  </div>
+
+  <div class="block">
+    <h3>Les bibliothèques du data scientist</h3>
+    <p class="lead">On les « importe » au début du notebook. Chacune correspond à une étape de la méthode que tu connais déjà.</p>
+    <div class="card" style="overflow:auto"><table class="vtable">
+      <thead><tr><th>Bibliothèque</th><th>Ligne d'import</th><th>À quoi elle sert</th><th>Étape</th></tr></thead>
+      <tbody>
+        <tr><td><b>pandas</b></td><td><code>import pandas as pd</code></td><td>Lire, nettoyer, filtrer, regrouper des tableaux (les « DataFrames »). C'est l'Excel du data scientist.</td><td>2, 3, 4</td></tr>
+        <tr><td><b>NumPy</b></td><td><code>import numpy as np</code></td><td>Calculs rapides sur de grandes listes de nombres.</td><td>3, 4</td></tr>
+        <tr><td><b>matplotlib, seaborn</b></td><td><code>import matplotlib.pyplot as plt</code></td><td>Dessiner des graphiques.</td><td>5</td></tr>
+        <tr><td><b>scikit-learn</b></td><td><code>from sklearn.linear_model import LinearRegression</code></td><td>Entraîner, tester et évaluer des modèles de prédiction.</td><td>6</td></tr>
+        <tr><td><b>Streamlit, FastAPI</b></td><td><code>import streamlit as st</code></td><td>Transformer un modèle en application web ou en API.</td><td>7</td></tr>
+      </tbody></table></div>
+  </div>
+
+  <div class="block">
+    <h3>Les commandes pandas à connaître <span class="tag">Aide-mémoire</span></h3>
+    <div class="card" style="overflow:auto"><table class="vtable">
+      <thead><tr><th>Je veux…</th><th>Dans un tableur</th><th>Avec pandas</th></tr></thead>
+      <tbody>
+        <tr><td>Ouvrir un fichier</td><td>Fichier, puis Ouvrir</td><td><code>df = pd.read_csv("fichier.csv")</code></td></tr>
+        <tr><td>Voir les premières lignes</td><td>Faire défiler</td><td><code>df.head()</code></td></tr>
+        <tr><td>Connaître la taille</td><td>Regarder la dernière ligne</td><td><code>df.shape</code></td></tr>
+        <tr><td>Résumer les colonnes numériques</td><td>MOYENNE, MIN, MAX…</td><td><code>df.describe()</code></td></tr>
+        <tr><td>Choisir une colonne</td><td>Cliquer sur la colonne</td><td><code>df["montant"]</code></td></tr>
+        <tr><td>Filtrer des lignes</td><td>Filtre automatique</td><td><code>df[df["montant"] &gt; 100000]</code></td></tr>
+        <tr><td>Compter les cases vides</td><td>NB.VIDE</td><td><code>df.isna().sum()</code></td></tr>
+        <tr><td>Supprimer les doublons</td><td>Supprimer les doublons</td><td><code>df.drop_duplicates()</code></td></tr>
+        <tr><td>Remplir les cases vides</td><td>Copier une valeur</td><td><code>df["age"].fillna(df["age"].median())</code></td></tr>
+        <tr><td>Regrouper et calculer</td><td>Tableau croisé dynamique</td><td><code>df.groupby("region")["montant"].sum()</code></td></tr>
+        <tr><td>Trier</td><td>Trier de A à Z</td><td><code>df.sort_values("montant", ascending=False)</code></td></tr>
+        <tr><td>Compter chaque valeur</td><td>NB.SI</td><td><code>df["type"].value_counts()</code></td></tr>
+      </tbody></table></div>
+  </div>
+
+  <div class="block">
+    <h3>Le fichier de travail</h3>
+    <p class="lead">Tu travailles pour un service de mobile money. On te confie le fichier <span class="kbd">transactions.csv</span> : 12 transactions d'une journée (données fictives). Il contient quelques défauts, comme dans la vraie vie.</p>
+    <div class="tbl-wrap" id="pyDataTbl"></div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> Notebook</span><h4>Une journée de data scientist, en 7 cellules</h4><span class="score" id="nbScore">0 / 7</span></div>
+    <div class="exo-b">
+      <p class="consigne">Chaque cellule correspond à une tâche réelle du métier. Complète les cases du code avec les menus, puis clique sur <strong>Exécuter</strong>. Si tu te trompes, Python affiche un message d'erreur : apprendre à le lire fait partie du métier.</p>
+      <div id="nb"></div>
+    </div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> À toi de jouer</span><h4>Remets le script dans le bon ordre</h4><span class="score" id="ordScore">À faire</span></div>
+    <div class="exo-b">
+      <p class="consigne">Un script d'analyse suit toujours l'ordre de la méthode. Clique sur les lignes dans l'ordre où elles doivent s'exécuter.</p>
+      <div class="grid g2">
+        <div><div class="small" style="font-weight:600;margin-bottom:6px">Lignes disponibles</div><div id="ordPool"></div></div>
+        <div><div class="small" style="font-weight:600;margin-bottom:6px">Ton script</div><pre class="code" id="ordOut" style="min-height:190px"></pre><div class="btns mt1"><button class="btn primary" id="ordCheck"><svg class="icon sm" aria-hidden="true"><use href="#i-check"/></svg> Vérifier</button><button class="btn ghost" id="ordReset"><svg class="icon sm" aria-hidden="true"><use href="#i-refresh"/></svg> Recommencer</button></div><div class="fb" id="ordFb"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg> Bac à sable</span><h4>Essaie le vrai Python, directement dans ton navigateur</h4></div>
+    <div class="exo-b">
+      <p class="consigne">Ici, ce n'est plus une simulation : c'est un vrai Python avec pandas. Il faut une connexion internet et environ 30 Mo à télécharger la première fois (comme une courte vidéo). Modifie le code comme tu veux, puis exécute-le.</p>
+      <div class="btns" id="sbEx"></div>
+      <textarea id="sbCode" spellcheck="false" class="sbcode"></textarea>
+      <div class="flex mt1"><button class="btn primary" id="sbRun"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> Charger Python et exécuter</button><span class="small" id="sbStatus"></span></div>
+      <pre class="pyout" id="sbOut">Le résultat s'affichera ici.</pre>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>Lire un message d'erreur sans paniquer</h3>
+    <div class="grid g2">
+      <div class="card"><h4><svg class="icon " aria-hidden="true"><use href="#i-warning"/></svg> <code>NameError: name 'pd' is not defined</code></h4><p class="small">Python ne connaît pas <code>pd</code>. Tu as oublié <code>import pandas as pd</code>, ou tu n'as pas exécuté la cellule qui le contient.</p></div>
+      <div class="card"><h4><svg class="icon " aria-hidden="true"><use href="#i-warning"/></svg> <code>KeyError: 'Montant'</code></h4><p class="small">La colonne n'existe pas sous ce nom. Python fait la différence entre majuscules et minuscules : la colonne s'appelle <code>montant</code>.</p></div>
+      <div class="card"><h4><svg class="icon " aria-hidden="true"><use href="#i-warning"/></svg> <code>SyntaxError: invalid syntax</code></h4><p class="small">Une faute d'écriture : parenthèse ou guillemet oublié, virgule mal placée. Regarde la ligne indiquée.</p></div>
+      <div class="card"><h4><svg class="icon " aria-hidden="true"><use href="#i-warning"/></svg> <code>IndentationError</code></h4><p class="small">En Python, les espaces en début de ligne comptent. Le code sous un <code>if</code> ou un <code>for</code> doit être décalé de 4 espaces.</p></div>
+    </div>
+    <div class="callout"><svg class="icon " aria-hidden="true"><use href="#i-bulb"/></svg><p><span class="ttl">La méthode pour toute erreur</span>1. Lis la <strong>dernière ligne</strong> du message, c'est la plus utile. 2. Repère le <strong>numéro de ligne</strong>. 3. Copie le message dans un moteur de recherche ou un assistant d'IA, en demandant une explication et pas seulement la correction. Toutes les data scientists, même expérimentées, font des erreurs chaque jour.</p></div>
+  </div>
+
+  <div class="block">
+    <h3>Ton plan pour apprendre Python en 8 semaines</h3>
+    <div class="grid g4">
+      <div class="card"><div class="ic"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg></div><h4>Semaines 1 et 2</h4><p class="small"><b>Les bases</b> : variables, listes, dictionnaires, conditions, boucles, fonctions. 30 minutes par jour sur Google Colab.</p></div>
+      <div class="card"><div class="ic teal"><svg class="icon " aria-hidden="true"><use href="#i-table"/></svg></div><h4>Semaines 3 et 4</h4><p class="small"><b>pandas</b> : lire un fichier, filtrer, regrouper, nettoyer. Reprends un fichier Excel que tu connais et refais les calculs en Python.</p></div>
+      <div class="card"><div class="ic amber"><svg class="icon " aria-hidden="true"><use href="#i-chart"/></svg></div><h4>Semaines 5 et 6</h4><p class="small"><b>Graphiques</b> avec matplotlib et seaborn. Fais une mini-analyse complète sur un jeu de données public (Kaggle, données ouvertes).</p></div>
+      <div class="card"><div class="ic coral"><svg class="icon " aria-hidden="true"><use href="#i-model"/></svg></div><h4>Semaines 7 et 8</h4><p class="small"><b>Premier modèle</b> avec scikit-learn. Publie ton notebook sur GitHub : c'est le début de ton portfolio.</p></div>
+    </div>
+    <div class="card mt2"><h4><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg> Ressources gratuites pour continuer</h4>
+      <div class="tools"><span class="chip l1">Kaggle Learn : Python, Pandas, Data Visualization</span><span class="chip l1">freeCodeCamp : Data Analysis with Python</span><span class="chip l1">Documentation pandas : « 10 minutes to pandas »</span><span class="chip l1">Google Colab</span><span class="chip l1">Chaînes YouTube de tutoriels en français</span></div>
+      <p class="small mt1 mb0">Le meilleur conseil : choisis un petit problème qui t'intéresse (les ventes d'une boutique, les notes d'une classe, les dépenses d'une association) et résous-le en Python. On apprend en faisant.</p>
+    </div>
+  </div>
+
+  <div class="block"><div class="keys"><h4><svg class="icon " aria-hidden="true"><use href="#i-key"/></svg> Ce qu'il faut retenir</h4><ul>
+    <li>Python est gratuit, lisible, et couvre toutes les étapes de la méthode grâce à ses bibliothèques.</li>
+    <li>pandas manipule des tableaux (DataFrames) : <code>read_csv</code>, <code>head</code>, <code>isna</code>, filtres, <code>groupby</code>, <code>fillna</code>.</li>
+    <li>scikit-learn suit le même cycle que le module 6 : <code>train_test_split</code>, <code>fit</code>, <code>predict</code>, <code>score</code>.</li>
+    <li>Les erreurs sont normales : on lit la dernière ligne, on cherche, on corrige.</li>
+  </ul></div></div>
+  <div class="mnav"><button class="btn" data-go="m8"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Tableau de bord</button><button class="btn donebtn" data-done="m10"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé ce module</button><button class="btn primary" data-go="m11">Les métiers et leurs outils <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+</section>
+
+<!-- ======================= M11 METIERS ======================= -->
+<section class="module" id="m11" data-title="10. Métiers et outils">
+  <div class="mhead"><svg class="swoosh" viewBox="0 0 300 300" aria-hidden="true"><path d="M60 280C70 150 120 60 150 120S210 260 250 160 270 40 290 20" stroke="#fff" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M20 120c40-30 70-20 90 10" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/></svg>
+    <span class="eyebrow"><svg class="icon sm" aria-hidden="true"><use href="#i-users"/></svg> Aller plus loin</span>
+    <h2>Les métiers de la data et leurs outils</h2>
+    <p>Derrière chaque tableau de bord et chaque modèle, plusieurs métiers travaillent ensemble. Découvre ce que fait une data analyst, une data scientist et une data engineer, et les outils de chacune.</p>
+    <div class="meta"><span><svg class="icon sm" aria-hidden="true"><use href="#i-clock"/></svg> 25 min</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-target"/></svg> Objectif : savoir qui fait quoi, avec quels outils, et trouver ta voie</span></div>
+  </div>
+
+  <div class="block">
+    <h3>Trois métiers, une même chaîne</h3>
+    <div class="grid g3" id="roleCards"></div>
+  </div>
+
+  <div class="block">
+    <h3>Qui intervient où ?</h3>
+    <p class="lead">Exemple : le service de mobile money veut un tableau de bord des transactions et un modèle anti-fraude. Survole ou touche une étape pour voir qui s'en occupe.</p>
+    <div class="flow" id="flow"></div>
+    <div class="split-legend mt1"><span><i class="dot" style="background:#2F6FDE"></i>Data engineer</span><span><i class="dot" style="background:#0F9D8A"></i>Data analyst</span><span><i class="dot" style="background:#8E2BC4"></i>Data scientist</span></div>
+    <div class="anat-out" id="flowOut"><svg class="icon sm" aria-hidden="true"><use href="#i-info"/></svg> Touche une étape de la chaîne.</div>
+  </div>
+
+  <div class="block">
+    <h3>Comparer les trois métiers</h3>
+    <div class="card" style="overflow:auto"><table class="vtable">
+      <thead><tr><th></th><th style="color:#2F6FDE">Data engineer</th><th style="color:#0F9D8A">Data analyst</th><th style="color:#8E2BC4">Data scientist</th></tr></thead>
+      <tbody>
+        <tr><td><b>Sa question</b></td><td>Comment faire arriver des données fiables, au bon endroit, à temps ?</td><td>Que s'est-il passé, et pourquoi ?</td><td>Que va-t-il se passer, et que faire ?</td></tr>
+        <tr><td><b>Ce qu'elle livre</b></td><td>Bases de données, pipelines automatiques, entrepôt de données</td><td>Tableaux de bord, rapports, recommandations</td><td>Modèles de prédiction, expériences, applications d'IA</td></tr>
+        <tr><td><b>Langages clés</b></td><td>SQL, Python, Bash</td><td>SQL, Excel, un peu de Python</td><td>Python, SQL, statistiques</td></tr>
+        <tr><td><b>Qualités utiles</b></td><td>Rigueur, goût pour l'organisation et l'automatisation</td><td>Curiosité, sens de la communication, sens métier</td><td>Raisonnement mathématique, esprit d'expérimentation</td></tr>
+        <tr><td><b>Pour commencer</b></td><td>SQL, puis une base PostgreSQL, puis Python et Docker</td><td>Excel avancé, puis SQL, puis Power BI ou Looker Studio</td><td>Python et pandas, puis statistiques, puis scikit-learn</td></tr>
+      </tbody></table></div>
+    <div class="callout tg"><svg class="icon " aria-hidden="true"><use href="#i-info"/></svg><p><span class="ttl">Les frontières sont souples</span>Dans une petite équipe ou une ONG, une seule personne fait souvent les trois métiers. D'autres rôles existent aussi : <strong>ML engineer</strong> (met les modèles en production), <strong>analytics engineer</strong> (prépare les données pour les analystes), <strong>data manager</strong> en santé publique, <strong>chargée de suivi-évaluation</strong> dans les projets de développement.</p></div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-layers"/></svg> Explorateur</span><h4>La boîte à outils de la data</h4><span class="score" id="toolCount"></span></div>
+    <div class="exo-b">
+      <p class="consigne">Filtre par métier et par famille d'outils. Le niveau indique par où commencer. Aucune personne ne maîtrise tous ces outils : on en apprend quelques-uns, puis les autres au fil des projets.</p>
+      <div class="small" style="font-weight:600;margin-bottom:6px">Métier</div>
+      <div class="fchips" id="tfRole"></div>
+      <div class="small" style="font-weight:600;margin:12px 0 6px">Famille d'outils</div>
+      <div class="fchips" id="tfCat"></div>
+      <div class="toolgrid mt2" id="toolGrid"></div>
+    </div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> À toi de jouer</span><h4>Qui fait quoi ?</h4><span class="score" id="whoScore">0 / 8</span></div>
+    <div class="exo-b"><div id="who"></div></div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-target"/></svg> Orientation</span><h4>Quel métier de la data te ressemble ?</h4></div>
+    <div class="exo-b">
+      <p class="consigne">Réponds spontanément à 6 questions. Il n'y a pas de bonne ou de mauvaise réponse.</p>
+      <div id="orient"></div>
+      <div id="orientRes"></div>
+    </div>
+  </div>
+
+  <div class="block"><div class="keys"><h4><svg class="icon " aria-hidden="true"><use href="#i-key"/></svg> Ce qu'il faut retenir</h4><ul>
+    <li>La data engineer construit les « tuyaux » : collecte, stockage, pipelines, qualité.</li>
+    <li>La data analyst explique le passé et le présent : analyses, tableaux de bord, recommandations.</li>
+    <li>La data scientist prévoit et expérimente : modèles, évaluation, déploiement avec l'équipe.</li>
+    <li>SQL et Python sont communs aux trois métiers. Les autres outils s'apprennent selon le poste.</li>
+  </ul></div></div>
+  <div class="mnav"><button class="btn" data-go="m10"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Python</button><button class="btn donebtn" data-done="m11"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé ce module</button><button class="btn primary" data-go="m9">Bilan et quiz final <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
 </section>
 
 <!-- ======================= M9 BILAN ======================= -->
-<section class="module" id="m9" data-title="9. Bilan">
+<section class="module" id="m9" data-title="11. Bilan">
   <div class="mhead"><svg class="swoosh" viewBox="0 0 300 300" aria-hidden="true"><path d="M60 280C70 150 120 60 150 120S210 260 250 160 270 40 290 20" stroke="#fff" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M20 120c40-30 70-20 90 10" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/></svg>
     <span class="eyebrow"><svg class="icon sm" aria-hidden="true"><use href="#i-flag"/></svg> Bilan</span>
     <h2>Ce que tu sais maintenant faire</h2>
@@ -1197,7 +1479,7 @@ input[type=range]{width:100%;accent-color:var(--violet-d)}
     <h3>Petit glossaire</h3>
     <div class="gloss" id="gloss"></div>
   </div>
-  <div class="mnav"><button class="btn" data-go="m8"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Tableau de bord</button><button class="btn donebtn" data-done="m9"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé le parcours</button><button class="btn primary" data-go="m0">Retour à l'accueil <svg class="icon sm" aria-hidden="true"><use href="#i-home"/></svg></button></div>
+  <div class="mnav"><button class="btn" data-go="m11"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Métiers et outils</button><button class="btn donebtn" data-done="m9"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé le parcours</button><button class="btn primary" data-go="m0">Retour à l'accueil <svg class="icon sm" aria-hidden="true"><use href="#i-home"/></svg></button></div>
 </section>
 
 </div>
@@ -1357,7 +1639,7 @@ let rsz;addEventListener('resize',()=>{clearTimeout(rsz);rsz=setTimeout(()=>char
 const _draw=draw;draw=function(el){_draw(el);const m=el.innerHTML.match(/<!--h:(\d+)-->/);if(m){const svg=el.querySelector('svg');const h=m[1];svg.setAttribute('height',h);const vb=svg.getAttribute('viewBox').split(' ');vb[3]=h;svg.setAttribute('viewBox',vb.join(' '));}};
 
 /* ---------------- Navigation & progression ---------------- */
-const MODS=['m1','m2','m3','m4','m5','m6','m7','m8','m9'];
+const MODS=['m1','m2','m3','m4','m5','m6','m7','m8','m10','m11','m9'];
 let done=new Set();
 try{const s=JSON.parse(localStorage.getItem('nanatech-ds')||'[]');s.forEach(x=>done.add(x));}catch(e){}
 function saveDone(){try{localStorage.setItem('nanatech-ds',JSON.stringify([...done]));}catch(e){}}
@@ -1937,6 +2219,264 @@ const DS=(()=>{
     $('#finalMsg').textContent=s>=9?'Excellent ! Tu as compris toute la méthode du data scientist.':s>=7?'Très bien ! Revois les questions manquées et tu seras prête.':s>=5?'Bon début. Reprends les modules où tu as hésité : la pratique fait la différence.':'Ce n\'est que le début ! Refais les exercices des modules, puis retente le quiz.';if(s>=7){done.add('m9');saveDone();refreshProgress();}});
   const G=[['Donnée','Information enregistrée : un nombre, un mot, une date, une image.'],['Jeu de données','Ensemble de données organisé, souvent en tableau (en anglais : dataset).'],['Observation','Une ligne du tableau : un cas observé (une transaction, une consultation).'],['Variable','Une colonne du tableau : une caractéristique mesurée (montant, région).'],['Valeur manquante','Case vide : l\'information n\'a pas été collectée.'],['Doublon','Ligne enregistrée plusieurs fois par erreur.'],['Médiane','Valeur du milieu quand on range les données dans l\'ordre.'],['Corrélation','Mesure du lien entre deux variables, de -1 à 1.'],['Modèle','Règle apprise à partir d\'exemples, qui sert à prévoir.'],['Entraînement','Phase où le modèle apprend la règle à partir des exemples.'],['Test','Vérification du modèle sur des exemples jamais vus.'],['Surapprentissage','Le modèle apprend par cœur au lieu de comprendre : il échoue sur les cas nouveaux.'],['Régression','Prédire un nombre (rendement, montant).'],['Classification','Prédire une catégorie (fraude ou non, malade ou non).'],['Matrice de confusion','Tableau qui compare les prédictions du modèle à la réalité.'],['Déploiement','Mise à disposition du modèle dans une application utilisée sur le terrain.'],['API','« Guichet » numérique par lequel deux logiciels échangent des données.'],['Dérive','Baisse de qualité d\'un modèle quand la réalité change.'],['Tableau de bord','Page qui rassemble les chiffres clés et les graphiques pour suivre une situation.'],['SQL','Langage pour interroger les bases de données.']];
   $('#gloss').innerHTML=G.map(g=>`<div><b>${g[0]}</b> : ${g[1]}</div>`).join('');
+})();
+
+function hl(code){const re=/(#[^\n]*)|("[^"\n]*"|'[^'\n]*')|\b(import|from|as|def|return|for|in|if|else|and|or|not|print|True|False|None)\b|(?<![{\w.])(\d+(?:\.\d+)?)(?![}\w])/g;let out='',last=0,m;while((m=re.exec(code))){out+=esc(code.slice(last,m.index));const t=esc(m[0]);out+=m[1]?`<span class="c">${t}</span>`:m[2]?`<span class="s">${t}</span>`:m[3]?`<span class="k">${t}</span>`:`<span class="n">${t}</span>`;last=re.lastIndex;}return out+esc(code.slice(last));}
+/* =========================================================
+   MODULE 10 · PYTHON POUR LA DATA SCIENCE
+   ========================================================= */
+(function(){
+  // ---- Les bases en 6 briques
+  const B=[
+    {t:'Les variables',d:'Une variable est une boîte avec un nom, qui garde une valeur. Le texte s\'écrit entre guillemets.',c:'ville = "Kara"\nmontant = 25000\nprint(ville, montant)',o:'Kara 25000'},
+    {t:'Les calculs',d:'Python calcule comme une calculatrice : + - * (multiplier) / (diviser).',c:'prix_sac = 18500\nnb_sacs = 12\ntotal = prix_sac * nb_sacs\nprint("Total :", total, "FCFA")',o:'Total : 222000 FCFA'},
+    {t:'Les listes',d:'Une liste range plusieurs valeurs dans l\'ordre. Attention : la première position porte le numéro 0.',c:'cas = [610, 520, 500, 690]\nprint(len(cas))   # combien d\'éléments\nprint(max(cas))   # le plus grand\nprint(cas[0])     # le premier',o:'4\n690\n610'},
+    {t:'Les dictionnaires',d:'Un dictionnaire associe des noms à des valeurs, comme une fiche avec des rubriques.',c:'patiente = {"age": 24, "region": "Plateaux", "tdr": "Positif"}\nprint(patiente["region"])',o:'Plateaux'},
+    {t:'Les conditions',d:'if (si) et else (sinon) permettent de prendre une décision. Le code décalé de 4 espaces appartient à la condition.',c:'montant = 450000\nheure = 2\nif montant > 200000 and heure < 6:\n    print("Transaction suspecte")\nelse:\n    print("Transaction normale")',o:'Transaction suspecte'},
+    {t:'Les boucles et les fonctions',d:'Une fonction (def) est une recette réutilisable. Une boucle (for) répète une action pour chaque élément.',c:'def en_sacs(tonnes):\n    return tonnes * 10\n\nfor t in [1.5, 2, 3.2]:\n    print(t, "t =", en_sacs(t), "sacs")',o:'1.5 t = 15.0 sacs\n2 t = 20 sacs\n3.2 t = 32.0 sacs'}];
+  $('#pyBasics').innerHTML=B.map((b,i)=>`<div class="card nbcard"><h4><span class="num-badge">${i+1}</span>${b.t}</h4><p class="small">${b.d}</p><div class="cell"><div class="cin"><span class="prompt">In [${i+1}]:</span><pre class="code">${hl(b.c)}</pre></div><button class="btn runbtn" data-b="${i}">${I('cursor','sm')} Exécuter</button><pre class="pyout" style="display:none">${esc(b.o)}</pre></div></div>`).join('');
+  $('#pyBasics').addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(!b)return;const o=b.nextElementSibling;o.style.display='block';o.classList.remove('pop');void o.offsetWidth;o.classList.add('pop');});
+
+  quiz('#qPy',[
+    {q:'<pre class="code mini">notes = [12, 15, 9]\nprint(len(notes))</pre>',o:['3','36','12'],a:0,e:'<code>len()</code> compte le nombre d\'éléments de la liste : il y en a 3.'},
+    {q:'<pre class="code mini">regions = ["Maritime", "Plateaux", "Kara"]\nprint(regions[1])</pre>',o:['Maritime','Plateaux','Kara'],a:1,e:'En Python, on compte à partir de 0 : <code>regions[0]</code> est Maritime, <code>regions[1]</code> est Plateaux.'},
+    {q:'<pre class="code mini">print(10 / 4)</pre>',o:['2','2.5','2,5'],a:1,e:'La division donne 2.5. Python utilise le point (et non la virgule) pour les décimales, comme en anglais.'},
+    {q:'<pre class="code mini">x = "5" + "5"\nprint(x)</pre>',o:['10','55','Une erreur'],a:1,e:'Entre guillemets, "5" est du texte. Additionner deux textes les colle : "55". C\'est une erreur fréquente quand une colonne de nombres est lue comme du texte !'},
+    {q:'<pre class="code mini">df.shape</pre>Le résultat est <code>(300, 7)</code>. Que cela veut-il dire ?',o:['300 colonnes et 7 lignes','300 lignes (observations) et 7 colonnes (variables)','300 valeurs manquantes'],a:1,e:'<code>shape</code> donne toujours (nombre de lignes, nombre de colonnes).'}
+  ],'#qPyScore');
+
+  // ---- Fichier de travail
+  const RAW=[
+    ['TX01','02/12/2026',7,'Transfert',15000,'Grand Lomé','non'],['TX02','02/12/2026',8,'Retrait',50000,'Kara','non'],['TX03','02/12/2026',9,'Paiement',3500,' plateaux','non'],
+    ['TX04','02/12/2026',11,'Dépôt',100000,'Savanes','non'],['TX05','02/12/2026',13,'Crédit',1000,'Centrale','non'],['TX06','02/12/2026',2,'Transfert',450000,'Maritime','oui'],
+    ['TX07','02/12/2026',14,'Retrait',null,'Kara ','non'],['TX08','02/12/2026',3,'Transfert',320000,'Grand Lomé','oui'],['TX09','02/12/2026',16,'Paiement',7500,'PLATEAUX','non'],
+    ['TX10','02/12/2026',18,'Dépôt',25000,'Maritime','non'],['TX11','02/12/2026',4,'Retrait',280000,'savanes','oui'],['TX12','02/12/2026',20,'Transfert',12000,'Grand Lomé','non']];
+  const COLS=['id','date','heure','type','montant','region','nouveau_dest'];
+  const toObj=r=>Object.fromEntries(COLS.map((c,i)=>[c,r[i]]));
+  const raw=RAW.map(toObj);
+  const title=s=>s.toLowerCase().replace(/(^|[\s-])(\S)/g,(m,a,b)=>a+b.toUpperCase());
+  const MED=median(raw.filter(r=>r.montant!=null).map(r=>r.montant));
+  const clean=raw.map(r=>({...r,montant:r.montant==null?MED:r.montant,region:title(r.region.trim())}));
+  const cellV=v=>v==null?'<span class="nan">NaN</span>':typeof v==='number'?(Number.isInteger(v)?String(v):v.toFixed(1)):esc(v);
+  const dfHTML=(rows,cols=COLS,idx)=>`<div class="tbl-wrap pyt"><table class="dt"><thead><tr><th></th>${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${rows.map((r,i)=>`<tr><td class="ix">${idx?idx[i]:i}</td>${cols.map(c=>`<td class="${typeof r[c]==='number'||r[c]==null?'num':''}">${cellV(r[c])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const ser=(pairs,name,dtype)=>{const w=Math.max(...pairs.map(p=>String(p[0]).length),name?name.length:0)+2;return pairs.map(p=>String(p[0]).padEnd(w)+String(p[1])).join('\n')+'\n'+(name?`Name: ${name}, `:'')+`dtype: ${dtype}`;};
+  $('#pyDataTbl').innerHTML=dfHTML(raw.map(r=>({...r,montant:r.montant==null?'':r.montant}))).replace('tbl-wrap pyt','tbl-wrap');
+  const fmtNum=v=>Number.isInteger(v)?String(v):(Math.round(v*100)/100).toString();
+  const vc=arr=>{const m=new Map();arr.forEach(v=>m.set(v,(m.get(v)||0)+1));return[...m.entries()].sort((a,b)=>b[1]-a[1]);};
+  const groupBy=(rows,k,f,col='montant')=>{const m=new Map();rows.forEach(r=>{if(!m.has(r[k]))m.set(r[k],[]);m.get(r[k]).push(r[col]);});return[...m.entries()].sort((a,b)=>String(a[0]).localeCompare(String(b[0]),'fr')).map(([g,v])=>[g,f(v)]);};
+  const err=(n,line,type,msg)=>({err:`Traceback (most recent call last):\n  Cell In[${n}], line ${line}\n${type}: ${msg}`});
+
+  // ---- Coops : split reproductible pour scikit-learn
+  const r42=mulberry32(42);const sh=COOPS.map(c=>[r42(),c]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);const trn=sh.slice(0,32),tst=sh.slice(32);
+  const ls=fitLS(trn);const pr=c=>ls.b+ls.a*c.pluie/100;const ym=mean(tst.map(c=>c.rendement));
+  const R2=1-sum(tst.map(c=>(c.rendement-pr(c))**2))/sum(tst.map(c=>(c.rendement-ym)**2));
+
+  const CELLS=[
+    {t:'Charger le fichier et découvrir les premières lignes',story:'Le responsable t\'envoie le fichier du jour. Première chose à faire : l\'ouvrir et regarder à quoi il ressemble.',
+     code:'import pandas as pd\n\ndf = pd.{0}("transactions.csv")\ndf.{1}()',
+     b:[['read_csv','read_excel','open'],['head','tail','shape']],
+     run(v){if(v[0]==='open')return err(1,3,'AttributeError',"module 'pandas' has no attribute 'open'");
+       if(v[0]==='read_excel')return{...err(1,3,'ValueError','Excel file format cannot be determined, you must specify an engine manually.'),why:'Le fichier se termine par <code>.csv</code> : c\'est un fichier texte, pas un classeur Excel. Il faut <code>read_csv</code>.'};
+       if(v[1]==='shape')return{...err(1,4,'TypeError',"'tuple' object is not callable"),why:'<code>shape</code> n\'est pas une action : il s\'écrit sans parenthèses, <code>df.shape</code>.'};
+       if(v[1]==='tail')return{out:dfHTML(raw.slice(7),COLS,[7,8,9,10,11]),ko:'Ça fonctionne, mais <code>tail()</code> affiche les 5 <b>dernières</b> lignes. Pour découvrir le début du fichier, on utilise <code>head()</code>.'};
+       return{out:dfHTML(raw.slice(0,5)),ok:'Le fichier est chargé dans un <b>DataFrame</b> nommé <code>df</code>, et <code>head()</code> montre les 5 premières lignes. Remarque : l\'index commence à 0.'};},
+     why:{open:'<code>open</code> n\'existe pas dans pandas. Pour un fichier CSV, on utilise <code>pd.read_csv()</code>.'}},
+    {t:'Mesurer la taille et chercher les cases vides',story:'Avant toute analyse, on vérifie combien il y a de lignes et s\'il manque des informations.',
+     code:'print(df.shape)\ndf.isna().{0}()',b:[['sum','count','max']],
+     run(v){const miss=COLS.map(c=>[c,raw.filter(r=>r[c]==null).length]);
+       if(v[0]==='count')return{out:`<pre class="pyout">(12, 7)\n${ser(COLS.map(c=>[c,12]),null,'int64')}</pre>`,ko:'<code>count()</code> compte toutes les cases, qu\'elles soient vides ou non : ici, 12 partout. On veut <b>additionner</b> les cases vides : <code>sum()</code>.'};
+       if(v[0]==='max')return{out:`<pre class="pyout">(12, 7)\n${ser(miss.map(m=>[m[0],m[1]?'True':'False']),null,'bool')}</pre>`,ko:'<code>max()</code> dit seulement s\'il existe au moins une case vide (True), pas combien. On utilise <code>sum()</code>.'};
+       return{out:`<pre class="pyout">(12, 7)\n${ser(miss,null,'int64')}</pre>`,ok:'12 lignes et 7 colonnes. <code>isna()</code> repère les cases vides, et <code>sum()</code> les compte : <b>1 montant manquant</b> (la transaction TX07).'};}},
+    {t:'Nettoyer : remplir le vide et harmoniser les régions',story:'Le montant manquant fausse les totaux, et la région est écrite de plusieurs façons (« plateaux », « PLATEAUX », « Kara »…).',
+     code:'# 1. Remplir le montant manquant par la médiane\ndf["montant"] = df["montant"].fillna(df["montant"].{0}())\n\n# 2. Harmoniser l\'écriture des régions\ndf["region"] = df["region"].str.{1}().str.{2}()\ndf["region"].value_counts()',
+     b:[['median','sum','max'],['strip','upper','split'],['title','lower','len']],
+     run(v){if(v[1]==='split')return{...err(3,5,'AttributeError','Can only use .str accessor with string values!'),why:'<code>split()</code> coupe le texte en morceaux (une liste) : on ne peut plus le traiter comme du texte ensuite. Pour enlever les espaces en trop, on utilise <code>strip()</code>.'};
+       if(v[2]==='len'){const p=vc(raw.map(r=>(v[1]==='strip'?r.region.trim():r.region.toUpperCase()).length));return{out:`<pre class="pyout">${ser(p,'count','int64').replace(/^/,'region\n')}</pre>`,ko:'<code>len()</code> donne la <b>longueur</b> du texte (le nombre de lettres), pas le nom de la région. Il faut <code>title()</code> (Majuscule Au Début) ou <code>lower()</code>.'};}
+       const f=s=>{let x=v[1]==='strip'?s.trim():s.toUpperCase();return v[2]==='title'?title(x):x.toLowerCase();};const counts=vc(raw.map(r=>f(r.region)));const fill=v[0]==='median'?MED:v[0]==='sum'?sum(raw.filter(r=>r.montant!=null).map(r=>r.montant)):450000;
+       const out=`<pre class="pyout">region\n${ser(counts.map(c=>[JSON.stringify(c[0]).slice(1,-1).replace(/^ /,'␣').replace(/ $/,'␣'),c[1]]),'count','int64')}</pre><div class="small muted">Montant utilisé pour remplir TX07 : ${nf(fill)} FCFA</div>`;
+       const msgs=[];if(v[0]!=='median')msgs.push(`Remplir avec <code>${v[0]}()</code> donne ${nf(fill)} FCFA pour un simple retrait : c'est beaucoup trop et ça fausse les totaux. La <b>médiane</b> (${nf(MED)} FCFA) est une valeur typique.`);
+       if(v[1]!=='strip')msgs.push('Sans <code>strip()</code>, les espaces cachés restent (« ␣plateaux », « Kara␣ ») : la même région est comptée plusieurs fois. Regarde la liste ci-dessus.');
+       if(msgs.length)return{out,ko:msgs.join('<br>')};
+       return{out,ok:`Le montant manquant est remplacé par la médiane (${nf(MED)} FCFA). Les régions sont propres : 6 régions au lieu de 9 écritures différentes. ${v[2]==='lower'?'(<code>lower()</code> marche aussi : l\'important, c\'est que tout soit écrit de la même façon.)':''}`};}},
+    {t:'Repérer les transactions suspectes',story:'L\'équipe anti-fraude veut la liste des transferts de plus de 200 000 FCFA faits en pleine nuit (avant 6 h).',
+     code:'suspects = df[(df["montant"] {0} 200000) & (df["heure"] {1} 6)]\nsuspects',b:[['>','<','=='],['<','>','==']],
+     run(v){const op={'>':(a,b)=>a>b,'<':(a,b)=>a<b,'==':(a,b)=>a===b};const idx=[];const rows=clean.filter((r,i)=>{const k=op[v[0]](r.montant,200000)&&op[v[1]](r.heure,6);if(k)idx.push(i);return k;});
+       const out=rows.length?dfHTML(rows,COLS,idx):'<pre class="pyout">Empty DataFrame\nColumns: [id, date, heure, type, montant, region, nouveau_dest]\nIndex: []</pre>';
+       if(v[0]==='>'&&v[1]==='<')return{out,ok:'3 transactions : un gros montant, en pleine nuit, et toujours vers un <b>nouveau destinataire</b>. Cette liste part à l\'équipe anti-fraude pour vérification. Le <code>&amp;</code> veut dire « et » : les deux conditions doivent être vraies.'};
+       return{out,ko:`Ce filtre donne ${rows.length} ligne${rows.length>1?'s':''}, mais pas celles qu'on cherche. On veut un montant <b>supérieur</b> (<code>&gt;</code>) à 200 000 et une heure <b>inférieure</b> (<code>&lt;</code>) à 6.`};}},
+    {t:'Calculer le total par type d\'opération',story:'Pour le rapport du jour, on veut le montant total de chaque type d\'opération.',
+     code:'df.groupby("{0}")["montant"].{1}()',b:[['type','montant','id'],['sum','mean','count']],
+     run(v){const f={sum:sum,mean:mean,count:a=>a.length}[v[1]];const g=groupBy(clean,v[0],f);const out=`<pre class="pyout">${v[0]}\n${ser(g.map(x=>[x[0],fmtNum(x[1])]),'montant',v[1]==='mean'?'float64':'int64')}</pre>`;
+       if(v[0]!=='type')return{out,ko:`Regrouper par <code>${v[0]}</code> crée presque un groupe par ligne : ça ne résume rien. On regroupe par la catégorie qui nous intéresse : <code>type</code>.`};
+       if(v[1]!=='sum')return{out,ko:`<code>${v[1]}()</code> donne ${v[1]==='mean'?'le montant moyen':'le nombre de transactions'} par type. C'est utile aussi, mais on voulait le <b>total</b> : <code>sum()</code>.`};
+       return{out,ok:'C\'est l\'équivalent d\'un tableau croisé dynamique dans Excel, en une ligne. Les transferts représentent le plus gros montant de la journée.'};}},
+    {t:'Préparer le graphique pour la réunion',story:'La directrice veut comparer le montant total des transactions entre les régions, en un coup d\'œil.',
+     code:'import matplotlib.pyplot as plt\n\ntotal_region = df.groupby("region")["montant"].sum()\ntotal_region.plot(kind="{0}", title="Montant total par région")\nplt.show()',b:[['bar','line','pie']],
+     run(v){const g=groupBy(clean,'region',sum);const id='nbChart'+Math.random().toString(36).slice(2,7);
+       setTimeout(()=>chart('#'+id,{type:v[0]==='pie'?'pie':v[0],labels:g.map(x=>x[0]),series:[{name:'Montant',values:g.map(x=>x[1])}],fmt:x=>nf(x)+' FCFA',height:260,colors:['#1f77b4','#ff7f0e','#2ca02c','#d62728','#9467bd','#8c564b']}),0);
+       const out=`<div class="pyplot"><div class="pyplot-t">Montant total par région</div><div class="chart" id="${id}"></div></div>`;
+       if(v[0]==='bar')return{out,ok:'Pour comparer des régions, les barres sont le bon choix (module 5). Les couleurs bleu et orange sont celles de matplotlib par défaut : on peut les changer.'};
+       return{out,ko:v[0]==='line'?'Une courbe relie les régions comme si c\'était une évolution dans le temps : ce n\'est pas le cas. Préfère <code>kind="bar"</code>.':'Le camembert montre des parts, mais six parts proches sont difficiles à comparer. <code>kind="bar"</code> est plus clair.'};}},
+    {t:'Entraîner un modèle de prédiction',story:'Changement de dossier : l\'union des coopératives veut prévoir le rendement du maïs à partir de la pluie. C\'est le laboratoire A du module 6, mais en Python.',
+     code:'from sklearn.model_selection import train_test_split\nfrom sklearn.linear_model import LinearRegression\n\ncoops = pd.read_csv("cooperatives_mais.csv")\nX = coops[["pluie"]]          # l\'entrée\ny = coops["{0}"]               # ce qu\'on veut prévoir\n\nX_train, X_test, y_train, y_test = train_test_split(X, y, test_size={1}, random_state=42)\n\nmodel = LinearRegression()\nmodel.{2}(X_train, y_train)\nprint("Score sur le test :", round(model.{3}(X_test, y_test), 2))',
+     b:[['rendement','region','nom'],['0.2','2','20'],['fit','predict','score'],['score','predict','fit']],
+     run(v){if(v[0]!=='rendement')return{...err(7,13,'ValueError',`could not convert string to float: '${v[0]==='region'?'Savanes':'Coop. Tsévié A'}'`),why:`La colonne <code>${v[0]}</code> contient du texte. Une régression prévoit un <b>nombre</b> : ici le <code>rendement</code>.`};
+       if(v[2]!=='fit')return{...err(7,13,'NotFittedError',"This LinearRegression instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator."),why:'Le modèle n\'a encore rien appris ! On doit d\'abord l\'<b>entraîner</b> avec <code>fit()</code>, comme à l\'étape 2 du laboratoire.'};
+       if(v[3]==='predict')return{...err(7,14,'TypeError','LinearRegression.predict() takes 2 positional arguments but 3 were given'),why:'<code>predict()</code> a seulement besoin des entrées (<code>X_test</code>) pour prédire. Pour <b>évaluer</b> en comparant avec les vraies réponses, on utilise <code>score(X_test, y_test)</code>.'};
+       if(v[3]==='fit')return{...err(7,14,'TypeError',"type LinearRegression doesn't define __round__ method"),why:'<code>fit()</code> réentraîne le modèle (sur les données de test, ce qu\'il ne faut surtout pas faire !) et ne renvoie pas de score. Il faut <code>score()</code>.'};
+       if(v[1]!=='0.2')return{out:`<pre class="pyout">Score sur le test : ${v[1]==='2'?'-0.84':nfx(R2-.04,2).replace(',','.')}</pre>`,ko:v[1]==='2'?'<code>test_size=2</code> garde seulement <b>2 coopératives</b> pour le test : c\'est beaucoup trop peu pour juger le modèle, le score n\'a pas de sens. On écrit <code>0.2</code> pour 20 %.':'<code>test_size=20</code> garde 20 coopératives sur 40 pour le test : le modèle n\'apprend que sur la moitié des données. La règle habituelle est <code>0.2</code> (20 %).'};
+       return{out:`<pre class="pyout">Score sur le test : ${R2.toFixed(2)}</pre>`,ok:`Le <b>score R²</b> va de 0 (modèle inutile) à 1 (prévision parfaite). Avec ${R2.toFixed(2).replace('.',',')}, la pluie explique à elle seule environ ${Math.round(R2*100)} % des différences de rendement entre coopératives sur des données jamais vues. Ajouter l\'engrais comme deuxième entrée améliorerait le modèle. Tu viens de faire en 6 lignes tout le cycle séparer, entraîner, tester, évaluer !`};}}];
+
+  let score=0;const done=new Set();
+  $('#nb').innerHTML=CELLS.map((c,i)=>{let code=hl(c.code);c.b.forEach((opts,j)=>{code=code.replace(`{${j}}`,`<select data-c="${i}" data-j="${j}" aria-label="Case ${j+1}"><option value="">…</option>${opts.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('')}</select>`);});
+    return `<div class="nbcell" data-i="${i}"><div class="nbh"><span class="num-badge">${i+1}</span><div><b>${c.t}</b><div class="small muted">${c.story}</div></div><span class="nbstate"></span></div><div class="cin"><span class="prompt">In [${i+1}]:</span><pre class="code">${code}</pre></div><div class="btns"><button class="btn primary" data-run="${i}">${I('cursor','sm')} Exécuter</button></div><div class="nbout"></div></div>`;}).join('');
+  $('#nb').addEventListener('change',e=>{const s=e.target.closest('select');if(s)s.classList.toggle('filled',!!s.value);});
+  $('#nb').addEventListener('click',e=>{const b=e.target.closest('[data-run]');if(!b)return;const i=+b.dataset.run,cell=b.closest('.nbcell'),c=CELLS[i];const v=$$('select',cell).map(s=>s.value);const out=$('.nbout',cell);
+    if(v.some(x=>!x)){out.innerHTML=`<div class="fb show ko">${I('info')}<div>Complète d'abord toutes les cases du code (les menus « … »).</div></div>`;return;}
+    const r=c.run(v);let h=`<div class="outlbl">Out [${i+1}]:</div>`;
+    if(r.err)h+=`<pre class="pyerr">${esc(r.err)}</pre><div class="fb show ko">${I('info')}<div><b>Ce que ça veut dire :</b> ${r.why||(c.why&&c.why[v[0]])||'Relis la dernière ligne du message.'} Change ta réponse et exécute à nouveau.</div></div>`;
+    else{h+=r.out+`<div class="fb show ${r.ok?'ok':'ko'}">${I(r.ok?'check':'info')}<div>${r.ok?'<b>Bien joué.</b> '+r.ok:r.ko}</div></div>`;}
+    out.innerHTML=h;
+    if(r.ok&&!done.has(i)){done.add(i);score++;$('#nbScore').textContent=`${score} / 7`;cell.classList.add('solved');$('.nbstate',cell).innerHTML=I('check');}});
+
+  // ---- Remettre dans l'ordre
+  const LINES=['import pandas as pd','df = pd.read_csv("consultations.csv")','df = df.drop_duplicates()','df["age"] = df["age"].fillna(df["age"].median())','cas = df.groupby("region")["tdr_positif"].sum()','cas.plot(kind="bar")'];
+  const LBL=['Importer l\'outil','Charger les données','Nettoyer : doublons','Nettoyer : valeurs manquantes','Analyser','Visualiser'];
+  let seq=[];const order=[3,0,5,2,4,1];
+  function renderOrd(){$('#ordPool').innerHTML=order.map(k=>`<button class="ordline ${seq.includes(k)?'used':''}" data-k="${k}" ${seq.includes(k)?'disabled':''}><code>${esc(LINES[k])}</code></button>`).join('');
+    $('#ordOut').innerHTML=seq.length?seq.map((k,n)=>`<span class="c">${n+1}</span>  ${hl(LINES[k])}`).join('\n'):'<span class="c"># Clique sur les lignes à gauche…</span>';}
+  $('#ordPool').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;seq.push(+b.dataset.k);renderOrd();});
+  $('#ordReset').addEventListener('click',()=>{seq=[];renderOrd();$('#ordFb').className='fb';});
+  $('#ordCheck').addEventListener('click',()=>{const fb=$('#ordFb');if(seq.length<6){fb.className='fb show ko';fb.innerHTML=I('info')+'<div>Place les 6 lignes avant de vérifier.</div>';return;}
+    const ok=seq.join()==='0,1,2,3,4,5'||seq.join()==='0,1,3,2,4,5';
+    fb.className='fb show '+(ok?'ok':'ko');
+    fb.innerHTML=I(ok?'check':'info')+(ok?'<div><b>Parfait.</b> Importer, charger, nettoyer, analyser, visualiser : c\'est la méthode du parcours, écrite en Python. (Les deux lignes de nettoyage peuvent être dans un sens ou dans l\'autre.)</div>':`<div>Pas encore. L'ordre attendu : ${LBL.map((l,n)=>`${n+1}. ${l}`).join(' · ')}. Python lit le script de haut en bas : on ne peut pas utiliser <code>df</code> avant de l'avoir chargé.</div>`);
+    $('#ordScore').textContent=ok?'Réussi':'À revoir';});
+  renderOrd();
+
+  // ---- Bac à sable Pyodide (vrai Python, chargé seulement à la demande)
+  const PYO=window.PYODIDE_URL||'https://cdn.jsdelivr.net/pyodide/v0.26.4/full/';
+  const EX={'Premiers pas':'ville = "Dapaong"\ncas = [610, 520, 500, 690, 1020, 1460]\n\nprint("Ville :", ville)\nprint("Nombre de mois :", len(cas))\nprint("Moyenne des cas :", sum(cas) / len(cas))\nprint("Mois le plus chargé :", max(cas), "cas")',
+    'pandas : transactions':'import pandas as pd\n\ndf = pd.DataFrame({\n    "type": ["Transfert", "Retrait", "Dépôt", "Transfert", "Retrait", "Paiement"],\n    "montant": [15000, 50000, 100000, 450000, 25000, 3500],\n    "region": ["Grand Lomé", "Kara", "Savanes", "Maritime", "Kara", "Plateaux"],\n})\n\nprint(df)\nprint()\nprint(df.groupby("type")["montant"].sum())',
+    'Statistiques':'import pandas as pd\n\nrendement = pd.Series([1.9, 2.4, 2.1, 2.8, 1.6, 2.5, 3.0, 2.2])\nprint(rendement.describe())',
+    'Mini-modèle':'from sklearn.linear_model import LinearRegression\n\npluie = [[800], [950], [1100], [1250], [1400]]   # en mm\nrendement = [1.6, 1.9, 2.2, 2.5, 2.7]           # en t/ha\n\nmodel = LinearRegression().fit(pluie, rendement)\nprevision = model.predict([[1000]])[0]\nprint("Prévision pour 1000 mm :", round(prevision, 2), "t/ha")'};
+  $('#sbEx').innerHTML=Object.keys(EX).map((k,i)=>`<button class="btn ${i?'':'sel'}" data-ex="${esc(k)}">${k}</button>`).join('');
+  $('#sbCode').value=EX['Premiers pas'];
+  $('#sbEx').addEventListener('click',e=>{const b=e.target.closest('[data-ex]');if(!b)return;$$('#sbEx .btn').forEach(x=>x.classList.toggle('sel',x===b));$('#sbCode').value=EX[b.dataset.ex];});
+  $('#sbCode').addEventListener('keydown',e=>{if(e.key==='Tab'){e.preventDefault();const t=e.target,s=t.selectionStart;t.value=t.value.slice(0,s)+'    '+t.value.slice(t.selectionEnd);t.selectionStart=t.selectionEnd=s+4;}if(e.key==='Enter'&&(e.shiftKey||e.ctrlKey)){e.preventDefault();$('#sbRun').click();}});
+  let pyP=null;
+  function loadPy(){if(pyP)return pyP;pyP=new Promise((res,rej)=>{if(window.loadPyodide){window.loadPyodide({indexURL:PYO}).then(res,rej);return;}const s=document.createElement('script');s.src=PYO+'pyodide.js';s.onload=()=>window.loadPyodide({indexURL:PYO}).then(res,rej);s.onerror=()=>rej(new Error('network'));document.head.appendChild(s);});pyP.catch(()=>{pyP=null;});return pyP;}
+  $('#sbRun').addEventListener('click',async()=>{const btn=$('#sbRun'),st=$('#sbStatus'),out=$('#sbOut');btn.disabled=true;out.className='pyout';
+    try{st.textContent='Chargement de Python… (seulement la première fois)';const py=await loadPy();let buf='';py.setStdout({batched:s=>{buf+=s+'\n';}});py.setStderr({batched:s=>{buf+=s+'\n';}});
+      const code=$('#sbCode').value;st.textContent='Chargement des bibliothèques nécessaires…';await py.loadPackagesFromImports(code);st.textContent='Exécution…';
+      const r=await py.runPythonAsync(code);if(r!==undefined&&r!==null){buf+=String(r.toString?r.toString():r);if(r.destroy)r.destroy();}
+      out.textContent=buf||'(Le code s\'est exécuté sans rien afficher. Utilise print() pour voir un résultat.)';st.textContent='Terminé.';btn.innerHTML=I('cursor','sm')+' Exécuter';}
+    catch(e){if(e&&e.message==='network'){out.className='pyout pyerr';out.textContent='Impossible de télécharger Python : vérifie ta connexion internet, puis réessaie.\nLes 7 cellules du notebook au-dessus fonctionnent, elles, sans connexion.';st.textContent='';}
+      else{const m=String(e&&e.message||e);const lines=m.split('\n');const i=lines.findIndex(l=>l.includes('File "<exec>"'));out.className='pyout pyerr';out.textContent=(i>=0?'Traceback (most recent call last):\n'+lines.slice(i).join('\n'):m).trim();st.textContent='Erreur : lis la dernière ligne du message.';btn.innerHTML=I('cursor','sm')+' Exécuter';}}
+    finally{btn.disabled=false;}});
+})();
+
+/* =========================================================
+   MODULE 11 · MÉTIERS ET OUTILS
+   ========================================================= */
+(function(){
+  const RC={e:'#2F6FDE',a:'#0F9D8A',s:'#8E2BC4'},RN={e:'Data engineer',a:'Data analyst',s:'Data scientist'};
+  const ROLES=[
+    {k:'e',icon:'server',cls:'blue',n:'Data engineer',m:'Elle construit et entretient les « tuyaux » par lesquels circulent les données : de leur source jusqu\'à l\'endroit où les autres peuvent les utiliser.',j:['Connecter les sources (API de l\'opérateur, formulaires KoboToolbox, capteurs)','Écrire des pipelines qui tournent automatiquement chaque nuit','Surveiller la qualité et la fraîcheur des données','Gérer la sécurité et les droits d\'accès'],l:'Bases de données, entrepôt de données, pipelines automatisés'},
+    {k:'a',icon:'chart',cls:'teal',n:'Data analyst',m:'Elle transforme les données en réponses claires pour les personnes qui décident : ce qui s\'est passé, pourquoi, et ce qu\'il faudrait faire.',j:['Écrire des requêtes SQL pour extraire les bons chiffres','Analyser dans un tableur ou en Python','Construire et mettre à jour des tableaux de bord','Présenter les résultats et faire des recommandations'],l:'Tableaux de bord, rapports, notes de recommandation'},
+    {k:'s',icon:'model',cls:'',n:'Data scientist',m:'Elle construit des modèles qui prévoient et aident à décider automatiquement, puis vérifie qu\'ils restent fiables.',j:['Explorer les données et créer de nouvelles variables','Entraîner, tester et comparer des modèles','Mesurer l\'impact réel (moins de fraude, meilleures prévisions)','Préparer le déploiement avec les engineers'],l:'Modèles de prédiction, expériences, applications d\'IA'}];
+  $('#roleCards').innerHTML=ROLES.map(r=>`<div class="card role" style="border-top:4px solid ${RC[r.k]}"><div class="ic ${r.cls}">${I(r.icon,'lg')}</div><h4 style="color:${RC[r.k]}">${r.n}</h4><p class="small">${r.m}</p><div class="small" style="font-weight:600;margin:10px 0 4px">Sa journée</div><ul class="ul-s">${r.j.map(x=>`<li>${x}</li>`).join('')}</ul><div class="small mt1"><b>Elle livre :</b> ${r.l}</div></div>`).join('');
+
+  const FLOW=[
+    {t:'Sources',i:'phone',r:'e',d:'Les données naissent dans les systèmes : transactions mobile money, applications des agents, réclamations des clients. <b>La data engineer</b> identifie comment les récupérer (API, export, base de l\'opérateur).'},
+    {t:'Collecte',i:'refresh',r:'e',d:'Un programme récupère automatiquement les nouvelles transactions chaque nuit, ou même en temps réel. <b>La data engineer</b> écrit et surveille ce pipeline.'},
+    {t:'Stockage',i:'database',r:'e',d:'Les données sont rangées dans un entrepôt de données sécurisé, avec des droits d\'accès. <b>La data engineer</b> le conçoit et l\'entretient.'},
+    {t:'Transformation',i:'broom',r:'ea',d:'On nettoie et on prépare des tables prêtes à l\'emploi (une ligne par client, par jour…). <b>La data engineer</b> et <b>la data analyst</b> y travaillent ensemble.'},
+    {t:'Analyse et tableaux de bord',i:'dashboard',r:'a',d:'<b>La data analyst</b> calcule les indicateurs (volume, clients actifs, réclamations), construit le tableau de bord et explique les variations.'},
+    {t:'Modèle',i:'model',r:'s',d:'<b>La data scientist</b> entraîne le modèle anti-fraude sur l\'historique, le teste et choisit le seuil d\'alerte avec les équipes métier.'},
+    {t:'Déploiement',i:'rocket',r:'se',d:'Le modèle est branché sur le système des transactions et surveillé. <b>La data scientist</b> et <b>la data engineer</b> (ou une ML engineer) le mettent en production.'},
+    {t:'Décision',i:'target',r:'as',d:'La direction et l\'équipe anti-fraude agissent. <b>L\'analyst</b> mesure les effets, <b>la scientist</b> améliore le modèle. Puis la boucle recommence.'}];
+  $('#flow').innerHTML=FLOW.map((f,i)=>`<button class="fstep" data-f="${i}">${I(f.i)}<b>${f.t}</b><span class="fr">${f.r.split('').map(k=>`<i style="background:${RC[k]}" title="${RN[k]}"></i>`).join('')}</span></button>${i<FLOW.length-1?`<span class="far">${I('arrow','sm')}</span>`:''}`).join('');
+  const showF=i=>{$$('#flow .fstep').forEach((b,k)=>b.classList.toggle('on',k===i));$('#flowOut').innerHTML=`<b>${FLOW[i].t}.</b> ${FLOW[i].d}`;};
+  $('#flow').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b)showF(+b.dataset.f);});
+  $('#flow').addEventListener('pointerover',e=>{const b=e.target.closest('[data-f]');if(b&&e.pointerType==='mouse')showF(+b.dataset.f);});
+
+  const CAT={lang:['Langages','#8E2BC4'],sheet:['Tableurs et collecte','#0F9D8A'],bi:['Visualisation et BI','#E89B0C'],nb:['Notebooks et éditeurs','#5E5E66'],py:['Bibliothèques Python','#D6457A'],ml:['IA et machine learning','#C11BFE'],db:['Bases de données','#2F6FDE'],pipe:['Pipelines et big data','#14596B'],cloud:['Déploiement et cloud','#E4572E'],collab:['Collaboration','#7FB800']};
+  const T=[
+    ['Python','lang','eas',1,'G','Le langage polyvalent de la data : nettoyage, analyse, modèles, automatisation.'],
+    ['SQL','lang','eas',1,'G','Le langage pour interroger les bases de données. Indispensable dans les trois métiers.'],
+    ['R','lang','as',2,'G','Pensé pour les statistiques, très utilisé en santé publique et en recherche.'],
+    ['Bash (ligne de commande)','lang','e',2,'G','Pour automatiser des tâches et travailler sur des serveurs.'],
+    ['Excel','sheet','a',1,'P','Le tableur le plus répandu : formules, filtres, tableaux croisés dynamiques.'],
+    ['Google Sheets','sheet','a',1,'G','Tableur en ligne, idéal pour travailler à plusieurs.'],
+    ['KoboToolbox / ODK','sheet','ae',1,'G','Collecte de données sur téléphone, même hors connexion. Très utilisé par les ONG et en santé.'],
+    ['Power Query','sheet','a',2,'I','Nettoyer et transformer des données dans Excel et Power BI, sans coder.'],
+    ['Power BI','bi','a',2,'GP','Tableaux de bord interactifs, très demandé en entreprise.'],
+    ['Tableau','bi','a',2,'P','Visualisation avancée. Tableau Public, sa version gratuite, sert à publier un portfolio.'],
+    ['Looker Studio','bi','a',1,'G','Tableaux de bord gratuits en ligne, reliés à Google Sheets.'],
+    ['Metabase','bi','ae',2,'G','Outil libre pour poser des questions à une base de données et partager des graphiques.'],
+    ['Jupyter Notebook','nb','as',1,'G','Le cahier du data scientist : code, résultats et explications au même endroit.'],
+    ['Google Colab','nb','as',1,'G','Jupyter dans le navigateur, gratuit, sans installation.'],
+    ['VS Code','nb','es',1,'G','Éditeur de code complet pour les scripts et les projets.'],
+    ['pandas','py','eas',1,'G','Lire, nettoyer, filtrer et regrouper des tableaux de données.'],
+    ['NumPy','py','s',1,'G','Calculs rapides sur de grands tableaux de nombres.'],
+    ['matplotlib / seaborn','py','as',1,'G','Créer des graphiques en Python.'],
+    ['scikit-learn','ml','s',2,'G','La référence pour entraîner, tester et évaluer des modèles classiques.'],
+    ['Orange','ml','as',1,'G','Machine learning sans coder, par glisser-déposer de blocs.'],
+    ['PyTorch / TensorFlow','ml','s',3,'G','Deep learning : images, textes, sons, langues locales.'],
+    ['Hugging Face','ml','s',2,'G','Des milliers de modèles d\'IA prêts à l\'emploi, y compris pour des langues africaines.'],
+    ['PostgreSQL','db','ea',2,'G','Base de données relationnelle libre, robuste et très répandue.'],
+    ['MySQL','db','e',2,'G','Autre base relationnelle courante, notamment pour les sites web.'],
+    ['MongoDB','db','e',2,'GP','Base « NoSQL » pour des données moins structurées (documents JSON).'],
+    ['BigQuery / Snowflake','db','ea',3,'P','Entrepôts de données dans le cloud, pour des milliards de lignes.'],
+    ['Apache Airflow','pipe','e',3,'G','Planifie les pipelines : « chaque nuit, récupère, nettoie, charge ».'],
+    ['dbt','pipe','ea',2,'GP','Transforme les données de l\'entrepôt avec du SQL testé et documenté.'],
+    ['Apache Spark','pipe','es',3,'G','Traite des volumes énormes sur plusieurs machines à la fois.'],
+    ['Apache Kafka','pipe','e',3,'G','Fait circuler les données en temps réel, événement par événement.'],
+    ['Streamlit','cloud','sa',1,'G','Transforme un script Python en application web en quelques lignes.'],
+    ['FastAPI','cloud','se',2,'G','Crée une API pour que d\'autres applications interrogent ton modèle.'],
+    ['Docker','cloud','es',2,'G','Emballe une application avec tout ce qu\'il lui faut, pour qu\'elle tourne partout.'],
+    ['AWS / Azure / Google Cloud','cloud','es',3,'P','Serveurs, stockage et services d\'IA à la demande.'],
+    ['MLflow','cloud','s',3,'G','Garde la trace des expériences et des versions des modèles.'],
+    ['Git et GitHub','collab','eas',1,'G','Historique du code et travail à plusieurs. C\'est aussi ton portfolio en ligne.'],
+    ['Kaggle','collab','as',1,'G','Jeux de données, compétitions et cours gratuits pour s\'entraîner.']];
+  const LV=['','Débutant','Intermédiaire','Avancé'],PR={G:'Gratuit',P:'Payant',GP:'Gratuit et payant',I:'Inclus dans Excel'};
+  let fr='all',fc='all';
+  $('#tfRole').innerHTML=`<button class="on" data-r="all">Tous</button>`+Object.entries(RN).map(([k,n])=>`<button data-r="${k}"><i class="dot" style="background:${RC[k]};width:9px;height:9px;margin-right:5px;vertical-align:0"></i>${n}</button>`).join('');
+  $('#tfCat').innerHTML=`<button class="on" data-c="all">Toutes</button>`+Object.entries(CAT).map(([k,c])=>`<button data-c="${k}">${c[0]}</button>`).join('');
+  const mono=n=>{const w=n.replace(/[^A-Za-zÀ-ÿ0-9 ]/g,' ').split(/\s+/).filter(Boolean);return(w.length>1?w[0][0]+w[1][0]:n.slice(0,2)).toUpperCase();};
+  function renderTools(){const L=T.filter(t=>(fr==='all'||t[2].includes(fr))&&(fc==='all'||t[1]===fc));
+    $('#toolGrid').innerHTML=L.map(t=>`<div class="tool"><div class="tm" style="background:${CAT[t[1]][1]}">${mono(t[0])}</div><div class="tb"><b>${t[0]}</b><div class="tc">${CAT[t[1]][0]}</div><p>${t[5]}</p><div class="tf"><span class="lv lv${t[3]}">${LV[t[3]]}</span><span class="pr">${PR[t[4]]}</span><span class="rd">${t[2].split('').map(k=>`<i style="background:${RC[k]}" title="${RN[k]}"></i>`).join('')}</span></div></div></div>`).join('')||'<p class="muted">Aucun outil pour cette combinaison.</p>';
+    $('#toolCount').textContent=`${L.length} outil${L.length>1?'s':''}`;}
+  $('#tfRole').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;fr=b.dataset.r;$$('#tfRole button').forEach(x=>x.classList.toggle('on',x===b));renderTools();});
+  $('#tfCat').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;fc=b.dataset.c;$$('#tfCat button').forEach(x=>x.classList.toggle('on',x===b));renderTools();});
+  renderTools();
+
+  classify('#who',['Data engineer','Data analyst','Data scientist'],[
+    {t:'Écrire un pipeline qui récupère chaque nuit les transactions de la veille et les charge dans l\'entrepôt de données',c:0,w:'Automatiser le transport des données, c\'est le cœur du métier d\'engineer.'},
+    {t:'Construire le tableau de bord mensuel des ventes pour la direction',c:1,w:'Transformer les données en indicateurs lisibles pour les décideurs : c\'est l\'analyst.'},
+    {t:'Entraîner un modèle qui détecte les transactions frauduleuses',c:2,w:'Construire et évaluer un modèle de prédiction : c\'est la scientist.'},
+    {t:'Expliquer pourquoi le nombre de clients actifs a baissé à Kara en octobre',c:1,w:'Une analyse diagnostique (« pourquoi ? ») : c\'est le travail de l\'analyst.'},
+    {t:'Mettre en place la base de données qui reçoit les fiches KoboToolbox des agentes de santé',c:0,w:'Concevoir le stockage et la réception des données : c\'est l\'engineer.'},
+    {t:'Tester si un nouveau modèle prédit mieux les cas de paludisme que l\'ancien',c:2,w:'Comparer des modèles sur des données de test : c\'est la scientist.'},
+    {t:'Rédiger une note avec 3 recommandations à partir des résultats d\'une enquête',c:1,w:'Tirer des conclusions et recommander : c\'est l\'analyst.'},
+    {t:'Vérifier chaque matin que les données de la veille sont arrivées complètes et à l\'heure',c:0,w:'La qualité et la fraîcheur des données sont de la responsabilité de l\'engineer.'}
+  ],'#whoScore');
+
+  const OQ=[
+    ['Dans un projet de groupe, tu préfères…',['organiser les fichiers et automatiser ce qui se répète','présenter les résultats et convaincre','chercher une solution originale à un problème difficile']],
+    ['Ce qui te rend le plus fière :',['que tout fonctionne, sans panne','une présentation claire que tout le monde comprend','une prédiction qui tombe juste']],
+    ['Ta matière préférée :',['l\'informatique, la technologie','l\'économie, la gestion, la communication','les mathématiques, les statistiques']],
+    ['Devant un tableau de chiffres, ta première envie :',['vérifier d\'où ils viennent et s\'ils sont complets','en tirer un graphique et une conclusion','deviner les chiffres du mois prochain']],
+    ['Le compliment qui te ferait le plus plaisir :',['« Grâce à toi, tout est fiable et rapide. »','« Grâce à toi, on a enfin compris la situation. »','« Grâce à toi, on a anticipé le problème. »']],
+    ['Ton outil de rêve :',['une machine qui range et livre les données toute seule','un tableau de bord que tout le monde comprend','une IA qui apprend toute seule']]];
+  const K=['e','a','s'];const ans={};
+  $('#orient').innerHTML=OQ.map((q,i)=>`<div class="qcard" data-q="${i}"><div class="qn">Question ${i+1} sur 6</div><div class="qt">${q[0]}</div>${q[1].map((o,j)=>`<button class="opt" data-j="${j}">${o}</button>`).join('')}</div>`).join('');
+  $('#orient').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const c=b.closest('.qcard'),i=+c.dataset.q;ans[i]=+b.dataset.j;$$('.opt',c).forEach(x=>x.classList.toggle('chosen',x===b));
+    if(Object.keys(ans).length<OQ.length){$('#orientRes').innerHTML=`<p class="hint">${I('info','sm')} Encore ${OQ.length-Object.keys(ans).length} question(s).</p>`;return;}
+    const sc={e:0,a:0,s:0};Object.values(ans).forEach(j=>sc[K[j]]++);const top=Object.entries(sc).sort((a,b)=>b[1]-a[1]);const best=top.filter(t=>t[1]===top[0][1]).map(t=>t[0]);const R=ROLES.find(r=>r.k===best[0]);
+    const start={e:'Commence par SQL, puis installe PostgreSQL et apprends Python. Ensuite : Git, Docker, et un premier pipeline automatique.',a:'Commence par Excel avancé (tableaux croisés dynamiques), puis SQL, puis Power BI ou Looker Studio. Construis un tableau de bord sur un sujet qui te tient à cœur.',s:'Commence par Python et pandas (module 9), révise les statistiques de base, puis entraîne tes premiers modèles avec scikit-learn sur Kaggle.'};
+    $('#orientRes').innerHTML=`<div class="orres" style="border-color:${RC[R.k]}"><div class="small" style="text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:${RC[R.k]}">Ton profil</div><h3 style="margin:4px 0 6px">${best.map(k=>RN[k]).join(' et ')}</h3><p class="small">${best.length>1?'Tu as un profil mixte : c\'est un vrai atout, surtout dans les petites équipes où l\'on touche à tout.':R.m}</p><div class="grid g3 mt1">${K.map(k=>`<div><div class="small" style="font-weight:600">${RN[k]}</div><div class="bar" style="margin-top:4px"><span style="width:${sc[k]/6*100}%;background:${RC[k]}"></span></div><div class="small muted">${sc[k]} / 6</div></div>`).join('')}</div><p class="small mt1 mb0"><b>Tes premiers pas :</b> ${best.map(k=>start[k]).join(' ')}</p><p class="small muted mt1 mb0">Ce petit test donne une piste, pas un verdict : beaucoup de personnes passent d'un métier à l'autre au cours de leur carrière.</p></div>`;});
 })();
 
 /* ---------------- Démarrage ---------------- */
