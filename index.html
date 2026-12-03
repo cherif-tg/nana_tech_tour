@@ -421,6 +421,65 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
 .pr{color:var(--muted)}.rd{margin-left:auto;display:flex;gap:3px}
 .opt.chosen{border-color:var(--violet);background:var(--lav);color:var(--violet-dd);font-weight:500}
 .orres{border:2px solid;border-radius:16px;padding:20px 22px;margin-top:10px;background:#fff;animation:fade .4s}
+.dlbox{display:flex;gap:14px;margin-top:16px;padding:18px 20px;border-radius:14px;background:#fff;border:2px dashed var(--lav3)}
+.dlbox>.icon{width:28px;height:28px;color:var(--violet-d);flex:none}
+.dllinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.dllinks a{display:inline-flex;gap:6px;align-items:center;padding:6px 12px;border-radius:99px;background:var(--lav);color:var(--violet-dd);text-decoration:none;font-size:.8rem;font-weight:500;font-family:var(--mono)}
+.dllinks a:hover{background:var(--violet-d);color:#fff}
+.dllinks a:first-child{background:var(--violet-d);color:#fff}
+/* ---- Galerie ---- */
+.gal{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;align-items:start}
+.gal-nav{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;position:sticky;top:16px}
+.gal-fam{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);font-weight:700;padding:10px 8px 4px}
+.gal-nav button{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;padding:8px;border-radius:10px;cursor:pointer;font-size:.86rem;text-align:left;color:var(--ink)}
+.gal-nav button .icon{color:var(--violet-d)}
+.gal-nav button:hover{background:var(--lav)}
+.gal-nav button.on{background:var(--violet-d);color:#fff}.gal-nav button.on .icon{color:#fff}
+.gal-view{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;min-width:0;animation:fade .3s}
+.gal-head h4{font-size:1.35rem;margin:8px 0 4px}
+.gal-body{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:16px;align-items:start}
+.gal-info{display:flex;flex-direction:column;gap:10px}
+.gi{border-radius:12px;padding:12px 14px;background:#F8F6FA;font-size:.84rem}
+.gi b{display:flex;gap:6px;align-items:center;margin-bottom:4px}
+.gi ul{margin:0;padding-left:18px;color:#3b3b42}.gi p{margin:0;color:#3b3b42}
+.gi.ok{background:var(--ok-bg)}.gi.ok b{color:var(--ok)}
+.gi.ko{background:var(--err-bg)}.gi.ko b{color:var(--err)}
+.gal-code{margin-top:18px}
+.gal-code-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-weight:600;font-size:.9rem}
+.gal-code-h span{display:flex;gap:6px;align-items:center}
+.gal-code pre.code{max-height:none;white-space:pre}
+/* ---- Plateformes ---- */
+.platgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.plat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow)}
+.plat-h{display:flex;gap:12px;align-items:center}.plat-h b{font-size:1.05rem}
+.plat p{font-size:.86rem;color:#3b3b42;margin:0;flex:1}
+.plat-m{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.78rem;color:var(--muted)}.plat-m span{display:inline-flex;gap:5px;align-items:center}
+.plat a.btn{text-decoration:none}.plat a.small{color:var(--violet-d);align-self:center}
+/* ---- IA générative ---- */
+.rings{position:relative;width:100%;max-width:360px;aspect-ratio:1;margin:0 auto}
+.ring{position:absolute;left:50%;bottom:0;transform:translateX(-50%);border-radius:50%;border:2px solid #fff;cursor:pointer;display:flex;justify-content:center;font-weight:600;color:#fff;font-size:.82rem;transition:filter .2s,box-shadow .2s;padding-top:5%}
+.ring span{pointer-events:none}
+.ring.r1{width:100%;height:100%;background:#E7D0FA;color:var(--violet-dd)}
+.ring.r2{width:78%;height:78%;background:#C47FEC}
+.ring.r3{width:56%;height:56%;background:#9A3BD0}
+.ring.r4{width:34%;height:34%;background:#5B1A80;align-items:center;padding:0 6px;text-align:center}
+.ring:hover{filter:brightness(1.07)}.ring.on{box-shadow:0 0 0 4px var(--amber)}
+.llm-sent{font-size:1.35rem;font-weight:600;padding:18px 20px;background:var(--lav);border-radius:14px;margin:14px 0;line-height:1.5}
+.llm-sent .w{background:#fff;border:2px solid var(--violet);padding:0 8px;border-radius:8px;animation:fade .3s}
+.llm-sent .w.bad{border-color:var(--err);color:var(--err)}
+.llm-sent .cursor{color:var(--violet);animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+.pbar{display:grid;grid-template-columns:minmax(120px,auto) 1fr 52px;gap:10px;align-items:center;width:100%;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin-bottom:6px;cursor:pointer;text-align:left}
+.pbar:hover{border-color:var(--violet)}
+.pbar .pw{font-weight:600;font-size:.9rem}.pbar .pt{height:12px;background:var(--lav2);border-radius:99px;overflow:hidden}
+.pbar .pt span{display:block;height:100%;background:linear-gradient(90deg,var(--violet-d),var(--violet));border-radius:99px;transition:width .3s}
+.pbar .pv{text-align:right;font-weight:700;color:var(--violet-d);font-variant-numeric:tabular-nums;font-size:.85rem}
+.ptog{border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin:0 0 8px;background:#fff}
+.ptog.on{border-color:var(--violet);background:var(--lav)}
+.ptog .icon{color:var(--violet-d)}
+.prompt-box{background:#24212A;color:#EDE6F5;border-radius:12px;padding:16px;font-size:.92rem;line-height:1.6;min-height:120px}
+.prompt-box .pp{color:#fff}.prompt-box .pp:nth-child(odd){color:#F3DBFF}
+.prompt-box .pv{color:#FFB4A8;font-style:italic}
 @media (max-width:1100px){
   .cycle{grid-template-columns:repeat(4,1fr)}
   .dash{grid-template-columns:1fr}
@@ -449,6 +508,8 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
   .mhead{padding:26px 22px}.mhead h2{font-size:1.5rem}
   .g2,.g3,.g4{grid-template-columns:minmax(0,1fr)!important}
   .exo-h h4{flex-basis:100%;order:3}
+  .gal{grid-template-columns:1fr}.gal-nav{position:static;display:flex;overflow-x:auto;gap:4px;padding:8px}.gal-fam{display:none}.gal-nav button{flex:none;width:auto;white-space:nowrap;border:1px solid var(--line)}
+  .gal-body{grid-template-columns:1fr}.gal-view{padding:16px}
   .far{display:none}.fstep{min-width:calc(50% - 6px);flex:1 1 calc(50% - 6px)}
   .nbcell{padding:14px 12px}
   .cycle{grid-template-columns:repeat(2,1fr)}
@@ -466,7 +527,7 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol><symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></symbol><symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol><symbol id="i-broom" viewBox="0 0 24 24"><path d="M20 3l-7.5 7.5"/><path d="M12.5 10.5l1.8 1.8c.8.8.6 2-.3 2.6L8 19l-4-4 4.1-6c.6-.9 1.8-1.1 2.6-.3z"/><path d="M5.5 16.5L3 21M8 19l-2 2.5M4 15l-1.5 1"/></symbol><symbol id="i-analyse" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/><path d="M8 13.5v-2M11 13.5V8.5M14 13.5v-3.5"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol><symbol id="i-model" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M6.6 7.3l3.6 3.4M6.6 16.7l3.6-3.4M13.8 10.7l3.6-3.4M13.8 13.3l3.6 3.4"/></symbol><symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 15c-1.2 1.2-2 4-2 6 2 0 4.8-.8 6-2"/><path d="M9 15l-3-3c1.2-4.3 4.7-9 13-9 0 8.3-4.7 11.8-9 13z"/><circle cx="14.5" cy="9.5" r="1.6"/><path d="M6 12H3l2-4h4M12 18v3l4-2v-4"/></symbol><symbol id="i-dashboard" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h12l-2.5 4.5L17 13H5"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L20 7"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-arrowl" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.8 10.6c.7.6 1.1 1.4 1.1 2.4h5.4c0-1 .4-1.8 1.1-2.4A6 6 0 0012 3z"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 014.9.7c0 1.7-2.4 2.2-2.4 3.8"/><path d="M12 17v.5"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol><symbol id="i-health" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.2-9.6C1.6 7.4 3.9 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.6 1.1-1.5 2.7-2.6 4.7-2.6 3.4 0 5.7 2.9 4.5 6.4-1.7 5-9.2 9.6-9.2 9.6z"/><path d="M6.5 12h3l1.5-2.5 2 5 1.5-2.5h3"/></symbol><symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 11 5 20 5c0 9-5 14-13 14"/><path d="M5 19c3-4.5 6.5-7.5 10.5-9.5"/><path d="M5 19l-2 2"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M14 8.5c-.4-.9-1.2-1.3-2-1.3-1.1 0-2 .6-2 1.5 0 2 4 1.2 4 3.3 0 .9-.9 1.6-2 1.6-.9 0-1.7-.5-2.1-1.3M12 6.2v1M12 13.6v1"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 015 5L21 12.6"/><path d="M15.5 4.5a4.5 4.5 0 00-5.8 5.8L3.5 16.5a2.1 2.1 0 003 3l6.2-6.2a4.5 4.5 0 005.8-5.8l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5z"/><path d="M4 20.5V5.5M20 18v3H6.5"/></symbol><symbol id="i-cursor" viewBox="0 0 24 24"><path d="M5 3l13 6.5-5.5 1.8L10.7 17z"/><path d="M13 12l5 5"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-rows" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 14h18"/><rect x="3" y="10" width="18" height="4" fill="currentColor" fill-opacity=".25" stroke="none"/></symbol><symbol id="i-cols" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 4v16M14 4v16"/><rect x="10" y="4" width="4" height="16" fill="currentColor" fill-opacity=".25" stroke="none"/></symbol><symbol id="i-cell" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 14h18M10 4v16M14 4v16"/><rect x="10" y="10" width="4" height="4" fill="currentColor" stroke="none"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol><symbol id="i-hash" viewBox="0 0 24 24"><path d="M5 9h14M5 15h14M10 4l-2 16M16 4l-2 16"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></symbol><symbol id="i-toggle" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="3"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol><symbol id="i-text" viewBox="0 0 24 24"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14.5 8.5l2 2"/></symbol><symbol id="i-form" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M8.5 10h7M8.5 14h7M8.5 18h4"/></symbol><symbol id="i-sensor" viewBox="0 0 24 24"><path d="M4.5 10.5a10.5 10.5 0 0115 0M7.5 13.5a6 6 0 019 0"/><circle cx="12" cy="17.5" r="1.5"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2.3 5.7"/><path d="M20 4v7h-7"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18.5a4.5 4.5 0 01-.6-9 6 6 0 0111.6 1.6A3.8 3.8 0 0117.5 18.5z"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 00-1-1H5a1 1 0 00-1 1v10a1 1 0 001 1h3"/></symbol><symbol id="i-empty" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1" stroke-dasharray="2 2"/></symbol><symbol id="i-warning" viewBox="0 0 24 24"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v5M12 17.8v.4"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 01-8 0z"/><path d="M8 6H4.5c0 3 1.8 4.5 3.8 4.5M16 6h3.5c0 3-1.8 4.5-3.8 4.5"/><path d="M12 13v4M8 21h8M9.5 17h5"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol><symbol id="i-split" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M16 5v14" stroke-dasharray="2.5 2"/><rect x="3" y="5" width="13" height="14" rx="2" fill="currentColor" fill-opacity=".18" stroke="none"/></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 006 0zM19 7l-3 6a3 3 0 006 0z"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18M3 12h18"/></symbol><symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.3-6 6.5-6s6 2.5 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14c2.7.2 4.6 2.2 5 5"/></symbol><symbol id="i-sms" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10.5h.01M12 10.5h.01M16 10.5h.01"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z"/><path d="M11.5 13.5L20 4"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></symbol><symbol id="i-bar" viewBox="0 0 24 24"><path d="M4 20h16"/><rect x="5" y="11" width="3.5" height="9"/><rect x="10.25" y="6" width="3.5" height="14"/><rect x="15.5" y="13" width="3.5" height="7"/></symbol><symbol id="i-hbar" viewBox="0 0 24 24"><path d="M4 4v16"/><rect x="4" y="5" width="10" height="3.5"/><rect x="4" y="10.25" width="15" height="3.5"/><rect x="4" y="15.5" width="7" height="3.5"/></symbol><symbol id="i-line" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M4 16l5-6 4 3 7-8"/><circle cx="9" cy="10" r="1"/><circle cx="13" cy="13" r="1"/></symbol><symbol id="i-area" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M4 16l5-6 4 3 7-8v15H4z" fill="currentColor" fill-opacity=".2"/></symbol><symbol id="i-pie" viewBox="0 0 24 24"><path d="M12 3a9 9 0 109 9h-9z"/><path d="M14.5 2.5v7h7a7 7 0 00-7-7z"/></symbol><symbol id="i-donut" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 3.5V8M20.5 12H16M6 18l3.2-3.2"/></symbol><symbol id="i-scatter" viewBox="0 0 24 24"><path d="M4 4v16h16"/><circle cx="8" cy="15" r="1.4"/><circle cx="11" cy="12" r="1.4"/><circle cx="14" cy="13" r="1.4"/><circle cx="15" cy="8" r="1.4"/><circle cx="18" cy="6" r="1.4"/></symbol></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3M9 21h6"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></symbol><symbol id="i-hist" viewBox="0 0 24 24"><path d="M3 20h18"/><rect x="4" y="13" width="3" height="7"/><rect x="7" y="8" width="3" height="12"/><rect x="10" y="5" width="3" height="15"/><rect x="13" y="9" width="3" height="11"/><rect x="16" y="14" width="3" height="6"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M6 3v4M6 17v4M18 5v3M18 16v4M4 3h4M4 21h4M16 5h4M16 20h4"/><rect x="3.5" y="7" width="5" height="10" rx="1"/><rect x="15.5" y="8" width="5" height="8" rx="1"/><path d="M3.5 11h5M15.5 13h5"/></symbol><symbol id="i-heat" viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="5" rx="1" fill="currentColor" fill-opacity=".2"/><rect x="9.5" y="3" width="5" height="5" rx="1" fill="currentColor" fill-opacity=".6"/><rect x="16" y="3" width="5" height="5" rx="1" fill="currentColor"/><rect x="3" y="9.5" width="5" height="5" rx="1" fill="currentColor" fill-opacity=".6"/><rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="currentColor"/><rect x="16" y="9.5" width="5" height="5" rx="1" fill="currentColor" fill-opacity=".3"/><rect x="3" y="16" width="5" height="5" rx="1" fill="currentColor"/><rect x="9.5" y="16" width="5" height="5" rx="1" fill="currentColor" fill-opacity=".3"/><rect x="16" y="16" width="5" height="5" rx="1" fill="currentColor" fill-opacity=".1"/></symbol><symbol id="i-group" viewBox="0 0 24 24"><path d="M3 20h18"/><rect x="4" y="10" width="3" height="10"/><rect x="7" y="6" width="3" height="14" fill="currentColor" fill-opacity=".3"/><rect x="13" y="12" width="3" height="8"/><rect x="16" y="8" width="3" height="12" fill="currentColor" fill-opacity=".3"/></symbol><symbol id="i-stack" viewBox="0 0 24 24"><path d="M3 20h18"/><rect x="5" y="13" width="5" height="7"/><rect x="5" y="7" width="5" height="6" fill="currentColor" fill-opacity=".3"/><rect x="14" y="11" width="5" height="9"/><rect x="14" y="4" width="5" height="7" fill="currentColor" fill-opacity=".3"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></symbol><symbol id="i-grad" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol><symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></symbol><symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol><symbol id="i-broom" viewBox="0 0 24 24"><path d="M20 3l-7.5 7.5"/><path d="M12.5 10.5l1.8 1.8c.8.8.6 2-.3 2.6L8 19l-4-4 4.1-6c.6-.9 1.8-1.1 2.6-.3z"/><path d="M5.5 16.5L3 21M8 19l-2 2.5M4 15l-1.5 1"/></symbol><symbol id="i-analyse" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/><path d="M8 13.5v-2M11 13.5V8.5M14 13.5v-3.5"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol><symbol id="i-model" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M6.6 7.3l3.6 3.4M6.6 16.7l3.6-3.4M13.8 10.7l3.6-3.4M13.8 13.3l3.6 3.4"/></symbol><symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 15c-1.2 1.2-2 4-2 6 2 0 4.8-.8 6-2"/><path d="M9 15l-3-3c1.2-4.3 4.7-9 13-9 0 8.3-4.7 11.8-9 13z"/><circle cx="14.5" cy="9.5" r="1.6"/><path d="M6 12H3l2-4h4M12 18v3l4-2v-4"/></symbol><symbol id="i-dashboard" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h12l-2.5 4.5L17 13H5"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L20 7"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-arrowl" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.8 10.6c.7.6 1.1 1.4 1.1 2.4h5.4c0-1 .4-1.8 1.1-2.4A6 6 0 0012 3z"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 014.9.7c0 1.7-2.4 2.2-2.4 3.8"/><path d="M12 17v.5"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol><symbol id="i-health" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.2-9.6C1.6 7.4 3.9 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.6 1.1-1.5 2.7-2.6 4.7-2.6 3.4 0 5.7 2.9 4.5 6.4-1.7 5-9.2 9.6-9.2 9.6z"/><path d="M6.5 12h3l1.5-2.5 2 5 1.5-2.5h3"/></symbol><symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 11 5 20 5c0 9-5 14-13 14"/><path d="M5 19c3-4.5 6.5-7.5 10.5-9.5"/><path d="M5 19l-2 2"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/><path d="M14 8.5c-.4-.9-1.2-1.3-2-1.3-1.1 0-2 .6-2 1.5 0 2 4 1.2 4 3.3 0 .9-.9 1.6-2 1.6-.9 0-1.7-.5-2.1-1.3M12 6.2v1M12 13.6v1"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 015 5L21 12.6"/><path d="M15.5 4.5a4.5 4.5 0 00-5.8 5.8L3.5 16.5a2.1 2.1 0 003 3l6.2-6.2a4.5 4.5 0 005.8-5.8l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5z"/><path d="M4 20.5V5.5M20 18v3H6.5"/></symbol><symbol id="i-cursor" viewBox="0 0 24 24"><path d="M5 3l13 6.5-5.5 1.8L10.7 17z"/><path d="M13 12l5 5"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-rows" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 14h18"/><rect x="3" y="10" width="18" height="4" fill="currentColor" fill-opacity=".25" stroke="none"/></symbol><symbol id="i-cols" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 4v16M14 4v16"/><rect x="10" y="4" width="4" height="16" fill="currentColor" fill-opacity=".25" stroke="none"/></symbol><symbol id="i-cell" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 14h18M10 4v16M14 4v16"/><rect x="10" y="10" width="4" height="4" fill="currentColor" stroke="none"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol><symbol id="i-hash" viewBox="0 0 24 24"><path d="M5 9h14M5 15h14M10 4l-2 16M16 4l-2 16"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></symbol><symbol id="i-toggle" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="3"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol><symbol id="i-text" viewBox="0 0 24 24"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14.5 8.5l2 2"/></symbol><symbol id="i-form" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M8.5 10h7M8.5 14h7M8.5 18h4"/></symbol><symbol id="i-sensor" viewBox="0 0 24 24"><path d="M4.5 10.5a10.5 10.5 0 0115 0M7.5 13.5a6 6 0 019 0"/><circle cx="12" cy="17.5" r="1.5"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2.3 5.7"/><path d="M20 4v7h-7"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18.5a4.5 4.5 0 01-.6-9 6 6 0 0111.6 1.6A3.8 3.8 0 0117.5 18.5z"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 00-1-1H5a1 1 0 00-1 1v10a1 1 0 001 1h3"/></symbol><symbol id="i-empty" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1" stroke-dasharray="2 2"/></symbol><symbol id="i-warning" viewBox="0 0 24 24"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v5M12 17.8v.4"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 01-8 0z"/><path d="M8 6H4.5c0 3 1.8 4.5 3.8 4.5M16 6h3.5c0 3-1.8 4.5-3.8 4.5"/><path d="M12 13v4M8 21h8M9.5 17h5"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol><symbol id="i-split" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M16 5v14" stroke-dasharray="2.5 2"/><rect x="3" y="5" width="13" height="14" rx="2" fill="currentColor" fill-opacity=".18" stroke="none"/></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 006 0zM19 7l-3 6a3 3 0 006 0z"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18M3 12h18"/></symbol><symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.3-6 6.5-6s6 2.5 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14c2.7.2 4.6 2.2 5 5"/></symbol><symbol id="i-sms" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10.5h.01M12 10.5h.01M16 10.5h.01"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z"/><path d="M11.5 13.5L20 4"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></symbol><symbol id="i-bar" viewBox="0 0 24 24"><path d="M4 20h16"/><rect x="5" y="11" width="3.5" height="9"/><rect x="10.25" y="6" width="3.5" height="14"/><rect x="15.5" y="13" width="3.5" height="7"/></symbol><symbol id="i-hbar" viewBox="0 0 24 24"><path d="M4 4v16"/><rect x="4" y="5" width="10" height="3.5"/><rect x="4" y="10.25" width="15" height="3.5"/><rect x="4" y="15.5" width="7" height="3.5"/></symbol><symbol id="i-line" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M4 16l5-6 4 3 7-8"/><circle cx="9" cy="10" r="1"/><circle cx="13" cy="13" r="1"/></symbol><symbol id="i-area" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M4 16l5-6 4 3 7-8v15H4z" fill="currentColor" fill-opacity=".2"/></symbol><symbol id="i-pie" viewBox="0 0 24 24"><path d="M12 3a9 9 0 109 9h-9z"/><path d="M14.5 2.5v7h7a7 7 0 00-7-7z"/></symbol><symbol id="i-donut" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 3.5V8M20.5 12H16M6 18l3.2-3.2"/></symbol><symbol id="i-scatter" viewBox="0 0 24 24"><path d="M4 4v16h16"/><circle cx="8" cy="15" r="1.4"/><circle cx="11" cy="12" r="1.4"/><circle cx="14" cy="13" r="1.4"/><circle cx="15" cy="8" r="1.4"/><circle cx="18" cy="6" r="1.4"/></symbol></defs></svg>
 <div id="tip"></div>
 <div class="scrim" id="scrim"></div>
 <div class="app">
@@ -477,7 +538,7 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
     <div class="sub">Module Data Science · Explorer sans coder</div>
   </div>
   <div class="progress-box">
-    <div class="lbl"><span>Ta progression</span><span id="progTxt">0 / 11 modules</span></div>
+    <div class="lbl"><span>Ta progression</span><span id="progTxt">0 / 12 modules</span></div>
     <div class="bar"><span id="progBar" style="width:0%"></span></div>
   </div>
   <nav class="nav" id="nav">
@@ -495,8 +556,9 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
     <div class="sep">Aller plus loin</div>
     <a data-go="m10"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-code"/></svg></span><span class="t">9. Python pour la data science<small>Ton premier vrai code</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
     <a data-go="m11"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-users"/></svg></span><span class="t">10. Les métiers et leurs outils<small>Analyst, scientist, engineer</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
+    <a data-go="m12"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-spark"/></svg></span><span class="t">11. L'IA générative<small>Comprendre et bien l'utiliser</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
     <div class="sep">Conclure</div>
-    <a data-go="m9"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-flag"/></svg></span><span class="t">11. Bilan et quiz final<small>Ce qu'il faut retenir</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
+    <a data-go="m9"><span class="num"><svg class="icon " aria-hidden="true"><use href="#i-flag"/></svg></span><span class="t">12. Bilan et quiz final<small>Ce qu'il faut retenir</small></span><svg class="icon done" aria-hidden="true"><use href="#i-check"/></svg></a>
   </nav>
   <div class="foot">Nana Tech Tour 2026 · Module Data Science<br>Toutes les données de ce site sont fictives et créées pour apprendre.</div>
 </aside>
@@ -578,9 +640,10 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
 
   <div class="block">
     <h3>Aller plus loin</h3>
-    <div class="grid g2">
+    <div class="grid g3">
       <div class="card" data-go="m10" style="cursor:pointer"><div class="ic"><svg class="icon lg" aria-hidden="true"><use href="#i-code"/></svg></div><h4>Python pour la data science</h4><p class="small">Les bases du langage, pandas, et 7 cellules de code à compléter sur des cas réels du métier. Avec un vrai Python dans ton navigateur.</p><span class="chip l1">Module 9 <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
-      <div class="card" data-go="m11" style="cursor:pointer"><div class="ic blue"><svg class="icon lg" aria-hidden="true"><use href="#i-users"/></svg></div><h4>Les métiers de la data et leurs outils</h4><p class="small">Data analyst, data scientist, data engineer : qui fait quoi, avec quels outils, et quel métier te ressemble.</p><span class="chip l1">Module 10 <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      <div class="card" data-go="m11" style="cursor:pointer"><div class="ic blue"><svg class="icon lg" aria-hidden="true"><use href="#i-users"/></svg></div><h4>Les métiers de la data et leurs outils</h4><p class="small">Data analyst, data scientist, data engineer : qui fait quoi, avec quels outils, où apprendre, et quel métier te ressemble.</p><span class="chip l1">Module 10 <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      <div class="card" data-go="m12" style="cursor:pointer"><div class="ic amber"><svg class="icon lg" aria-hidden="true"><use href="#i-spark"/></svg></div><h4>L'IA générative</h4><p class="small">Comment fonctionnent ChatGPT et les autres assistants, comment écrire un bon prompt, et comment les utiliser de manière responsable.</p><span class="chip l1">Module 11 <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
     </div>
   </div>
 
@@ -910,6 +973,14 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
   <div class="block">
     <h3>Quelle question, quel graphique ?</h3>
     <div class="grid g4" id="chartGuide"></div>
+  </div>
+
+  <div class="block">
+    <h3>La galerie des graphiques <span class="tag">11 graphiques avec leur code Python</span></h3>
+    <p class="lead">Choisis un graphique : tu vois à quoi il sert, quand l'utiliser ou l'éviter, un exemple avec des données du Togo, et le code Python pour le reproduire dans Google Colab. Passe la souris ou touche le graphique pour lire les valeurs.</p>
+    <div class="gal"><nav class="gal-nav" id="galNav" aria-label="Types de graphiques"></nav><div class="gal-view" id="galView"></div></div>
+    <p class="hint"><svg class="icon sm" aria-hidden="true"><use href="#i-info"/></svg> pandas, matplotlib et seaborn sont déjà installés dans Google Colab. Les fichiers CSV utilisés sont téléchargeables juste en dessous.</p>
+    <div class="dlbox"><svg class="icon " aria-hidden="true"><use href="#i-download"/></svg><div><b>Les fichiers de données et le notebook Colab</b><p class="small mb0">Télécharge les fichiers utilisés sur ce site pour refaire les exercices dans Google Colab. Le plus simple : ouvre le notebook dans Colab (Fichier, puis Importer un notebook), il récupère les données tout seul.</p><div class="dllinks"><a href="donnees/Atelier_Python_NanaTech.ipynb" download><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg> Atelier_Python_NanaTech.ipynb</a><a href="donnees/transactions.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> transactions.csv</a><a href="donnees/transactions_mois.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> transactions_mois.csv</a><a href="donnees/consultations.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> consultations.csv</a><a href="donnees/cooperatives_mais.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> cooperatives_mais.csv</a><a href="donnees/paludisme.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> paludisme.csv</a><a href="donnees/production_agricole.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> production_agricole.csv</a><a href="donnees/mobile_money.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> mobile_money.csv</a></div></div></div>
   </div>
 
   <div class="exo">
@@ -1296,6 +1367,7 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
     <h3>Le fichier de travail</h3>
     <p class="lead">Tu travailles pour un service de mobile money. On te confie le fichier <span class="kbd">transactions.csv</span> : 12 transactions d'une journée (données fictives). Il contient quelques défauts, comme dans la vraie vie.</p>
     <div class="tbl-wrap" id="pyDataTbl"></div>
+    <div class="dlbox"><svg class="icon " aria-hidden="true"><use href="#i-download"/></svg><div><b>Les fichiers de données et le notebook Colab</b><p class="small mb0">Télécharge les fichiers utilisés sur ce site pour refaire les exercices dans Google Colab. Le plus simple : ouvre le notebook dans Colab (Fichier, puis Importer un notebook), il récupère les données tout seul.</p><div class="dllinks"><a href="donnees/Atelier_Python_NanaTech.ipynb" download><svg class="icon sm" aria-hidden="true"><use href="#i-code"/></svg> Atelier_Python_NanaTech.ipynb</a><a href="donnees/transactions.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> transactions.csv</a><a href="donnees/transactions_mois.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> transactions_mois.csv</a><a href="donnees/consultations.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> consultations.csv</a><a href="donnees/cooperatives_mais.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> cooperatives_mais.csv</a><a href="donnees/paludisme.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> paludisme.csv</a><a href="donnees/production_agricole.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> production_agricole.csv</a><a href="donnees/mobile_money.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> mobile_money.csv</a></div></div></div>
   </div>
 
   <div class="exo">
@@ -1410,6 +1482,13 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
     </div>
   </div>
 
+  <div class="block">
+    <h3>Les plateformes pour apprendre <span class="tag">Liens directs</span></h3>
+    <p class="lead">Les outils s'apprennent en pratiquant. Ces plateformes proposent des cours en ligne, souvent gratuits, pour progresser à ton rythme depuis Lomé, Kara ou Dapaong.</p>
+    <div class="platgrid"><div class="plat"><div class="plat-h"><span class="tm" style="background:#20BEFF">KG</span><div><b>Kaggle Learn</b><div class="tc">Débutant</div></div></div><p>Des cours courts et pratiques (Python, pandas, visualisation, SQL, machine learning) avec des exercices directement dans le navigateur, et un certificat gratuit à la fin de chaque cours. Kaggle, c'est aussi des milliers de jeux de données et des compétitions pour s'entraîner.</p><div class="plat-m"><span><svg class="icon sm" aria-hidden="true"><use href="#i-tag"/></svg> Gratuit</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-globe"/></svg> Anglais</span></div><div class="btns"><a class="btn primary" href="https://www.kaggle.com/learn" target="_blank" rel="noopener"><svg class="icon sm" aria-hidden="true"><use href="#i-link"/></svg> Accéder à Kaggle Learn</a></div></div><div class="plat"><div class="plat-h"><span class="tm" style="background:#05192D">DC</span><div><b>DataCamp</b><div class="tc">Débutant à avancé</div></div></div><p>Des cours interactifs où l'on code dans le navigateur, organisés en parcours (Data Analyst, Data Scientist, AI Engineer) avec des certifications. Les premiers chapitres sont gratuits. Les associations et clubs étudiants peuvent demander un accès gratuit via le programme DataCamp Donates.</p><div class="plat-m"><span><svg class="icon sm" aria-hidden="true"><use href="#i-tag"/></svg> Gratuit en partie, puis abonnement</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-globe"/></svg> Anglais</span></div><div class="btns"><a class="btn primary" href="https://www.datacamp.com" target="_blank" rel="noopener"><svg class="icon sm" aria-hidden="true"><use href="#i-link"/></svg> Accéder à DataCamp</a><a class="small" href="https://www.datacamp.com/donates" target="_blank" rel="noopener">Découvrir DataCamp Donates</a></div></div><div class="plat"><div class="plat-h"><span class="tm" style="background:#0056D2">CO</span><div><b>Coursera</b><div class="tc">Débutant à avancé</div></div></div><p>Des cours d'universités et d'entreprises (par exemple Google, IBM, des universités américaines et européennes). Pour la plupart des cours, une aide financière peut être demandée pour obtenir le certificat sans payer.</p><div class="plat-m"><span><svg class="icon sm" aria-hidden="true"><use href="#i-tag"/></svg> Cours souvent consultables gratuitement, certificat payant</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-globe"/></svg> Anglais, quelques cours en français</span></div><div class="btns"><a class="btn primary" href="https://www.coursera.org" target="_blank" rel="noopener"><svg class="icon sm" aria-hidden="true"><use href="#i-link"/></svg> Accéder à Coursera</a></div></div><div class="plat"><div class="plat-h"><span class="tm" style="background:#7451EB">OC</span><div><b>OpenClassrooms</b><div class="tc">Débutant</div></div></div><p>École en ligne francophone : des centaines de cours gratuits (Python, data, IA, SQL), parfaits pour commencer dans sa langue, et des parcours diplômants avec mentor pour apprendre un métier.</p><div class="plat-m"><span><svg class="icon sm" aria-hidden="true"><use href="#i-tag"/></svg> Cours gratuits, parcours diplômants payants</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-globe"/></svg> Français</span></div><div class="btns"><a class="btn primary" href="https://openclassrooms.com/fr/courses" target="_blank" rel="noopener"><svg class="icon sm" aria-hidden="true"><use href="#i-link"/></svg> Accéder à OpenClassrooms</a></div></div><div class="plat"><div class="plat-h"><span class="tm" style="background:#0A0A23">FC</span><div><b>freeCodeCamp</b><div class="tc">Débutant à intermédiaire</div></div></div><p>Des certifications gratuites, dont « Data Analysis with Python » et « Machine Learning with Python », construites autour de projets à réaliser.</p><div class="plat-m"><span><svg class="icon sm" aria-hidden="true"><use href="#i-tag"/></svg> Gratuit</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-globe"/></svg> Anglais</span></div><div class="btns"><a class="btn primary" href="https://www.freecodecamp.org/learn" target="_blank" rel="noopener"><svg class="icon sm" aria-hidden="true"><use href="#i-link"/></svg> Accéder à freeCodeCamp</a></div></div><div class="plat"><div class="plat-h"><span class="tm" style="background:#FF9D00">HF</span><div><b>Hugging Face Learn</b><div class="tc">Avancé</div></div></div><p>Des cours gratuits sur le traitement du langage, les grands modèles de langage et les agents d'IA, avec du code à exécuter. Pour aller plus loin après les bases du machine learning.</p><div class="plat-m"><span><svg class="icon sm" aria-hidden="true"><use href="#i-tag"/></svg> Gratuit</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-globe"/></svg> Anglais</span></div><div class="btns"><a class="btn primary" href="https://huggingface.co/learn" target="_blank" rel="noopener"><svg class="icon sm" aria-hidden="true"><use href="#i-link"/></svg> Accéder à Hugging Face Learn</a></div></div></div>
+    <div class="callout tg"><svg class="icon " aria-hidden="true"><use href="#i-bulb"/></svg><p><span class="ttl">Comment bien s'y prendre</span>Commence par un seul cours court et termine-le avant d'en ouvrir un autre. Si un cours est en anglais, la traduction automatique du navigateur aide beaucoup. Fixe-toi un rythme réaliste, par exemple 30 minutes, 4 jours par semaine, et note ce que tu apprends dans un carnet ou sur GitHub. Les offres et les prix changent : vérifie les conditions sur chaque site.</p></div>
+  </div>
+
   <div class="exo">
     <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> À toi de jouer</span><h4>Qui fait quoi ?</h4><span class="score" id="whoScore">0 / 8</span></div>
     <div class="exo-b"><div id="who"></div></div>
@@ -1430,11 +1509,166 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
     <li>La data scientist prévoit et expérimente : modèles, évaluation, déploiement avec l'équipe.</li>
     <li>SQL et Python sont communs aux trois métiers. Les autres outils s'apprennent selon le poste.</li>
   </ul></div></div>
-  <div class="mnav"><button class="btn" data-go="m10"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Python</button><button class="btn donebtn" data-done="m11"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé ce module</button><button class="btn primary" data-go="m9">Bilan et quiz final <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+  <div class="mnav"><button class="btn" data-go="m10"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Python</button><button class="btn donebtn" data-done="m11"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé ce module</button><button class="btn primary" data-go="m12">L'IA générative <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+</section>
+
+<!-- ======================= M12 IA GENERATIVE ======================= -->
+<section class="module" id="m12" data-title="11. L'IA générative">
+  <div class="mhead"><svg class="swoosh" viewBox="0 0 300 300" aria-hidden="true"><path d="M60 280C70 150 120 60 150 120S210 260 250 160 270 40 290 20" stroke="#fff" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M20 120c40-30 70-20 90 10" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/></svg>
+    <span class="eyebrow"><svg class="icon sm" aria-hidden="true"><use href="#i-spark"/></svg> Aller plus loin</span>
+    <h2>L'IA générative : comprendre et bien l'utiliser</h2>
+    <p>ChatGPT, Claude, Gemini, Copilot… Ces assistants changent la façon de travailler, y compris en data science. Comprendre comment ils fonctionnent, c'est savoir en tirer le meilleur et éviter les pièges.</p>
+    <div class="meta"><span><svg class="icon sm" aria-hidden="true"><use href="#i-clock"/></svg> 40 min</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-target"/></svg> Objectif : utiliser l'IA générative efficacement et de manière responsable</span></div>
+  </div>
+
+  <div class="block">
+    <h3>C'est quoi, l'intelligence artificielle ?</h3>
+    <div class="callout def"><svg class="icon " aria-hidden="true"><use href="#i-bulb"/></svg><p><strong class="term">L'intelligence artificielle (IA)</strong>, c'est l'ensemble des techniques qui permettent à une machine de réaliser des tâches qui demandent normalement de l'intelligence humaine : reconnaître une image, comprendre une phrase, prévoir, décider… et maintenant <strong>créer</strong>.</p></div>
+    <p class="lead">L'IA est une grande famille. Touche chaque cercle pour découvrir ce qu'il contient.</p>
+    <div class="grid g2" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center">
+      <div class="rings" id="rings">
+        <button class="ring r1" data-r="0"><span>Intelligence artificielle</span></button>
+        <button class="ring r2" data-r="1"><span>Machine learning</span></button>
+        <button class="ring r3" data-r="2"><span>Deep learning</span></button>
+        <button class="ring r4" data-r="3"><span>IA générative</span></button>
+      </div>
+      <div class="card" id="ringOut"></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>IA « classique » et IA générative</h3>
+    <div class="analogy">
+      <div><div class="lbl" style="color:var(--teal)">IA qui prédit (module 6)</div><p class="mb0">Elle <strong>range</strong> ou <strong>estime</strong> : « cette transaction est-elle une fraude ? », « quel rendement de maïs attendre ? ». La réponse est un nombre ou une catégorie.</p></div>
+      <div><div class="lbl">IA générative</div><p class="mb0">Elle <strong>crée un contenu nouveau</strong> : un texte, une image, une voix, du code. « Écris un message de sensibilisation au paludisme », « dessine une affiche », « écris le code pandas qui… ».</p></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>Comment fonctionne un assistant comme ChatGPT ?</h3>
+    <p class="lead">Derrière ces assistants se trouve un <strong>grand modèle de langage</strong> (en anglais <em>Large Language Model</em>, ou LLM).</p>
+    <div class="grid g3">
+      <div class="card"><div class="ic"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg></div><h4>1. Il a lu énormément</h4><p class="small">On l'entraîne sur une quantité gigantesque de textes : livres, sites web, code, articles. C'est le <strong>pré-entraînement</strong>.</p></div>
+      <div class="card"><div class="ic teal"><svg class="icon " aria-hidden="true"><use href="#i-text"/></svg></div><h4>2. Il devine le mot suivant</h4><p class="small">Son seul exercice : prévoir le morceau de texte le plus probable après ceux qu'il a déjà vus. À force, il apprend la grammaire, des faits, des façons de raisonner.</p></div>
+      <div class="card"><div class="ic amber"><svg class="icon " aria-hidden="true"><use href="#i-users"/></svg></div><h4>3. On lui apprend à aider</h4><p class="small">On l'ajuste ensuite avec des exemples de bonnes réponses et l'avis de personnes, pour qu'il suive les consignes et soit utile.</p></div>
+    </div>
+    <div class="callout warn"><svg class="icon " aria-hidden="true"><use href="#i-warning"/></svg><p><span class="ttl">Ce que ça implique</span>Le modèle produit la suite <strong>la plus probable</strong>, pas forcément la suite <strong>vraie</strong>. Il peut donc inventer un chiffre, une source ou un fait, avec un ton très sûr de lui : on parle d'<strong>hallucination</strong>. Il ne connaît pas non plus les événements postérieurs à son entraînement, sauf s'il peut faire des recherches.</p></div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> Expérience</span><h4>Joue au modèle de langage</h4></div>
+    <div class="exo-b">
+      <p class="consigne">Le modèle calcule une probabilité pour chaque mot possible. Clique sur « Laisser le modèle choisir » : il tire un mot au hasard selon ces probabilités. Joue avec la <strong>température</strong> : basse, le modèle choisit presque toujours le mot le plus probable ; haute, il prend plus de risques.</p>
+      <div class="btns" id="llmStarts"></div>
+      <div class="llm-sent" id="llmSent"></div>
+      <div class="slider-row"><label for="llmT">Température</label><input type="range" id="llmT" min="0.1" max="2" step="0.1" value="0.7"><output id="llmTv">0,7</output></div>
+      <div id="llmBars"></div>
+      <div class="btns mt1"><button class="btn primary" id="llmGo"><svg class="icon sm" aria-hidden="true"><use href="#i-spark"/></svg> Laisser le modèle choisir</button><button class="btn ghost" id="llmReset"><svg class="icon sm" aria-hidden="true"><use href="#i-refresh"/></svg> Recommencer</button></div>
+      <div class="fb" id="llmFb"></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>Les grandes familles d'IA générative</h3>
+    <div class="grid g3">
+      <div class="card"><div class="ic"><svg class="icon " aria-hidden="true"><use href="#i-sms"/></svg></div><h4>Texte et conversation</h4><p class="small">Répondre à des questions, résumer, rédiger, traduire, expliquer.</p><div class="tools"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Gemini</span><span class="chip">Microsoft Copilot</span><span class="chip">Le Chat (Mistral)</span></div></div>
+      <div class="card"><div class="ic teal"><svg class="icon " aria-hidden="true"><use href="#i-code"/></svg></div><h4>Code</h4><p class="small">Écrire, expliquer et corriger du code Python ou SQL.</p><div class="tools"><span class="chip">GitHub Copilot</span><span class="chip">Assistant de Google Colab</span><span class="chip">Les assistants de texte</span></div></div>
+      <div class="card"><div class="ic amber"><svg class="icon " aria-hidden="true"><use href="#i-camera"/></svg></div><h4>Images</h4><p class="small">Créer des illustrations, des affiches, des maquettes à partir d'une description.</p><div class="tools"><span class="chip">Générateurs intégrés aux assistants</span><span class="chip">Midjourney</span><span class="chip">Adobe Firefly</span></div></div>
+      <div class="card"><div class="ic coral"><svg class="icon " aria-hidden="true"><use href="#i-mic"/></svg></div><h4>Voix et son</h4><p class="small">Transcrire un enregistrement en texte, lire un texte à voix haute, traduire à l'oral.</p><div class="tools"><span class="chip">Whisper (transcription)</span><span class="chip">Synthèse vocale</span></div></div>
+      <div class="card"><div class="ic blue"><svg class="icon " aria-hidden="true"><use href="#i-search"/></svg></div><h4>Recherche avec sources</h4><p class="small">Chercher sur le web et citer les pages utilisées, pour pouvoir vérifier.</p><div class="tools"><span class="chip">Perplexity</span><span class="chip">Modes « recherche » des assistants</span></div></div>
+      <div class="card"><div class="ic"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg></div><h4>Travailler sur tes documents</h4><p class="small">Poser des questions sur tes propres cours, rapports ou fichiers.</p><div class="tools"><span class="chip">NotebookLM</span><span class="chip">Projets dans les assistants</span></div></div>
+    </div>
+    <div class="callout tg"><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg><p><span class="ttl">Et nos langues ?</span>Ces modèles ont surtout lu de l'anglais et du français. En éwé, en kabiyè ou dans d'autres langues du Togo, il y a beaucoup moins de textes en ligne : les réponses sont souvent moins bonnes. Collecter des données et construire des modèles pour nos langues est un vrai champ de travail pour les data scientists africaines.</p></div>
+  </div>
+
+  <div class="block">
+    <h3>Bien l'utiliser : l'art du prompt</h3>
+    <p class="lead">Le <strong>prompt</strong>, c'est la consigne que tu écris. Plus elle est précise, plus la réponse est utile. Un bon prompt contient souvent ces 6 ingrédients :</p>
+    <div class="grid g3" id="ingr"></div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> Atelier</span><h4>Construis ton prompt, ingrédient par ingrédient</h4><span class="score" id="pbScore">Qualité : 1 / 6</span></div>
+    <div class="exo-b">
+      <p class="consigne">Choisis une situation, puis active les ingrédients un par un. Regarde le prompt se construire et la qualité monter.</p>
+      <div class="btns" id="pbScen"></div>
+      <div class="grid g2 mt1" style="grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);align-items:start">
+        <div id="pbToggles"></div>
+        <div>
+          <div class="small" style="font-weight:600;margin-bottom:6px">Ton prompt</div>
+          <div class="prompt-box" id="pbOut"></div>
+          <div class="bar mt1"><span id="pbBar"></span></div>
+          <p class="small mt1" id="pbTip"></p>
+          <button class="btn" id="pbCopy"><svg class="icon sm" aria-hidden="true"><use href="#i-copy"/></svg> Copier le prompt</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> À toi de jouer</span><h4>Quel est le meilleur prompt ?</h4><span class="score" id="qPrScore">0 / 3</span></div>
+    <div class="exo-b"><div id="qPr"></div></div>
+  </div>
+
+  <div class="block">
+    <h3>Les bonnes habitudes</h3>
+    <div class="grid g2">
+      <div class="card"><h4><svg class="icon " aria-hidden="true"><use href="#i-refresh"/></svg> Discute, n'abandonne pas au premier essai</h4><p class="small">Si la réponse ne convient pas, précise : « plus court », « avec un exemple du Togo », « explique-moi comme à une débutante », « donne-moi trois options ».</p></div>
+      <div class="card"><h4><svg class="icon " aria-hidden="true"><use href="#i-help"/></svg> Demande-lui de te poser des questions</h4><p class="small">« Avant de répondre, pose-moi les questions dont tu as besoin. » L'IA te fera préciser ce que tu veux vraiment.</p></div>
+      <div class="card"><h4><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> Demande-lui de se relire</h4><p class="small">« Vérifie ta réponse et signale ce dont tu n'es pas sûre. » Ça ne remplace pas ta propre vérification, mais ça aide.</p></div>
+      <div class="card"><h4><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg> Utilise-la pour apprendre</h4><p class="small">« Ne me donne pas la réponse, guide-moi étape par étape. » L'IA devient un professeur patient, disponible à toute heure.</p></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>L'IA générative au service de la data scientist</h3>
+    <div class="card" style="overflow:auto"><table class="vtable">
+      <thead><tr><th>Étape</th><th>Ce que l'IA peut faire</th><th>Ce que tu dois toujours faire</th></tr></thead>
+      <tbody>
+        <tr><td><b>Comprendre</b></td><td>Expliquer un terme, proposer des questions d'analyse</td><td>Valider avec les personnes du terrain</td></tr>
+        <tr><td><b>Nettoyer</b></td><td>Écrire le code pandas de nettoyage, proposer des contrôles</td><td>Exécuter le code sur un petit échantillon et vérifier le résultat</td></tr>
+        <tr><td><b>Analyser</b></td><td>Suggérer des calculs, expliquer une statistique</td><td>Vérifier les chiffres : c'est le code qui calcule, pas le texte de l'IA</td></tr>
+        <tr><td><b>Visualiser</b></td><td>Écrire le code d'un graphique, proposer un titre</td><td>Vérifier que le graphique dit la vérité (axes, échelle)</td></tr>
+        <tr><td><b>Modéliser</b></td><td>Expliquer un algorithme, écrire le code scikit-learn</td><td>Comprendre chaque ligne avant de l'utiliser</td></tr>
+        <tr><td><b>Communiquer</b></td><td>Rédiger un brouillon de rapport ou de présentation</td><td>Relire, corriger, ajouter ton analyse et ta voix</td></tr>
+        <tr><td><b>Déboguer</b></td><td>Expliquer un message d'erreur et proposer une correction</td><td>Comprendre pourquoi ça ne marchait pas</td></tr>
+      </tbody></table></div>
+  </div>
+
+  <div class="block">
+    <h3>Utiliser l'IA de manière responsable</h3>
+    <div class="grid g3">
+      <div class="card"><div class="ic coral"><svg class="icon " aria-hidden="true"><use href="#i-search"/></svg></div><h4>Vérifie tout</h4><p class="small">Chiffres, dates, citations, sources : l'IA peut inventer. Pour un fait important, retrouve une source fiable.</p></div>
+      <div class="card"><div class="ic"><svg class="icon " aria-hidden="true"><use href="#i-shield"/></svg></div><h4>Protège les données</h4><p class="small">Ne colle jamais de données personnelles ou confidentielles : noms de patientes, numéros de téléphone, fichiers clients, mots de passe. Anonymise d'abord, ou utilise un outil validé par ton organisation.</p></div>
+      <div class="card"><div class="ic teal"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg></div><h4>Sois honnête</h4><p class="small">Dis quand tu as utilisé l'IA et respecte les règles de ton école ou de ton employeur. Un devoir écrit par l'IA et présenté comme le tien, c'est de la triche.</p></div>
+      <div class="card"><div class="ic amber"><svg class="icon " aria-hidden="true"><use href="#i-scale"/></svg></div><h4>Méfie-toi des biais</h4><p class="small">L'IA reproduit les stéréotypes de ses données. Demande-lui d'illustrer « une data scientist » : te montre-t-elle une femme africaine ? Garde l'œil critique.</p></div>
+      <div class="card"><div class="ic blue"><svg class="icon " aria-hidden="true"><use href="#i-users"/></svg></div><h4>Respecte les personnes</h4><p class="small">Ne crée pas de fausses images, de fausses voix ou de faux messages de personnes réelles. Respecte les droits d'auteur des œuvres.</p></div>
+      <div class="card"><div class="ic"><svg class="icon " aria-hidden="true"><use href="#i-target"/></svg></div><h4>Garde la main</h4><p class="small">L'IA est une assistante, pas une décideuse. En santé, en finance ou pour une décision importante, c'est l'humain qui tranche et qui en est responsable.</p></div>
+    </div>
+    <div class="callout tg"><svg class="icon " aria-hidden="true"><use href="#i-leaf"/></svg><p><span class="ttl">Penser aussi à l'impact</span>Faire tourner ces modèles consomme beaucoup d'électricité et de ressources. Utilise-les quand ils apportent vraiment quelque chose, pas pour une question qu'une simple recherche résout.</p></div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> À toi de jouer</span><h4>Feu vert, orange ou rouge ?</h4><span class="score" id="feuScore">0 / 8</span></div>
+    <div class="exo-b"><p class="consigne">Pour chaque situation, indique si c'est une bonne pratique, à faire avec prudence, ou à éviter.</p><div id="feu"></div></div>
+  </div>
+
+  <div class="exo">
+    <div class="exo-h"><span class="badge"><svg class="icon sm" aria-hidden="true"><use href="#i-cursor"/></svg> Vérifie</span><h4>As-tu compris l'IA générative ?</h4><span class="score" id="qIaScore">0 / 4</span></div>
+    <div class="exo-b"><div id="qIa"></div></div>
+  </div>
+
+  <div class="block"><div class="keys"><h4><svg class="icon " aria-hidden="true"><use href="#i-key"/></svg> Ce qu'il faut retenir</h4><ul>
+    <li>L'IA générative est une branche du deep learning, lui-même une branche du machine learning et de l'IA. Elle crée du contenu nouveau.</li>
+    <li>Un grand modèle de langage prédit la suite la plus probable d'un texte : il peut se tromper avec assurance.</li>
+    <li>Un bon prompt précise le rôle, le contexte, la tâche, le format, des exemples et les contraintes. On améliore la réponse en dialoguant.</li>
+    <li>Usage responsable : vérifier, protéger les données personnelles, être honnête, rester critique face aux biais, garder la décision.</li>
+  </ul></div></div>
+  <div class="mnav"><button class="btn" data-go="m11"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Métiers et outils</button><button class="btn donebtn" data-done="m12"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé ce module</button><button class="btn primary" data-go="m9">Bilan et quiz final <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
 </section>
 
 <!-- ======================= M9 BILAN ======================= -->
-<section class="module" id="m9" data-title="11. Bilan">
+<section class="module" id="m9" data-title="12. Bilan">
   <div class="mhead"><svg class="swoosh" viewBox="0 0 300 300" aria-hidden="true"><path d="M60 280C70 150 120 60 150 120S210 260 250 160 270 40 290 20" stroke="#fff" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M20 120c40-30 70-20 90 10" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/></svg>
     <span class="eyebrow"><svg class="icon sm" aria-hidden="true"><use href="#i-flag"/></svg> Bilan</span>
     <h2>Ce que tu sais maintenant faire</h2>
@@ -1479,7 +1713,7 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
     <h3>Petit glossaire</h3>
     <div class="gloss" id="gloss"></div>
   </div>
-  <div class="mnav"><button class="btn" data-go="m11"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Métiers et outils</button><button class="btn donebtn" data-done="m9"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé le parcours</button><button class="btn primary" data-go="m0">Retour à l'accueil <svg class="icon sm" aria-hidden="true"><use href="#i-home"/></svg></button></div>
+  <div class="mnav"><button class="btn" data-go="m12"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> L'IA générative</button><button class="btn donebtn" data-done="m9"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé le parcours</button><button class="btn primary" data-go="m0">Retour à l'accueil <svg class="icon sm" aria-hidden="true"><use href="#i-home"/></svg></button></div>
 </section>
 
 </div>
@@ -1539,7 +1773,7 @@ function draw(el){
   let inner='',legend='';
   if(s.type==='scatter')inner=scatterSVG(s,W,H,pal);
   else if(s.type==='pie'||s.type==='donut'){const r=pieSVG(s,W,H,pal,fmt);inner=r[0];legend=r[1];}
-  else if(s.type==='hbar')inner=hbarSVG(s,W,H,pal,fmt);
+  else if(s.type==='box')inner=boxSVG(s,W,H,pal);else if(s.type==='heat')inner=heatSVG(s,W,H);else if(s.type==='hbar')inner=hbarSVG(s,W,H,pal,fmt);
   else inner=xySVG(s,W,H,pal,fmt);
   if(!legend&&s.series&&s.series.length>1&&s.type!=='scatter')legend='<div class="legend">'+s.series.map((se,j)=>`<span><i style="background:${se.color||pal[j%pal.length]}"></i>${esc(se.name)}</span>`).join('')+'</div>';
   if(s.legend)legend='<div class="legend">'+s.legend.map(l=>`<span><i style="background:${l.c};${l.round?'border-radius:50%':''}"></i>${esc(l.t)}</span>`).join('')+'</div>';
@@ -1639,7 +1873,7 @@ let rsz;addEventListener('resize',()=>{clearTimeout(rsz);rsz=setTimeout(()=>char
 const _draw=draw;draw=function(el){_draw(el);const m=el.innerHTML.match(/<!--h:(\d+)-->/);if(m){const svg=el.querySelector('svg');const h=m[1];svg.setAttribute('height',h);const vb=svg.getAttribute('viewBox').split(' ');vb[3]=h;svg.setAttribute('viewBox',vb.join(' '));}};
 
 /* ---------------- Navigation & progression ---------------- */
-const MODS=['m1','m2','m3','m4','m5','m6','m7','m8','m10','m11','m9'];
+const MODS=['m1','m2','m3','m4','m5','m6','m7','m8','m10','m11','m12','m9'];
 let done=new Set();
 try{const s=JSON.parse(localStorage.getItem('nanatech-ds')||'[]');s.forEach(x=>done.add(x));}catch(e){}
 function saveDone(){try{localStorage.setItem('nanatech-ds',JSON.stringify([...done]));}catch(e){}}
@@ -2269,7 +2503,7 @@ function hl(code){const re=/(#[^\n]*)|("[^"\n]*"|'[^'\n]*')|\b(import|from|as|de
   // ---- Coops : split reproductible pour scikit-learn
   const r42=mulberry32(42);const sh=COOPS.map(c=>[r42(),c]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);const trn=sh.slice(0,32),tst=sh.slice(32);
   const ls=fitLS(trn);const pr=c=>ls.b+ls.a*c.pluie/100;const ym=mean(tst.map(c=>c.rendement));
-  const R2=1-sum(tst.map(c=>(c.rendement-pr(c))**2))/sum(tst.map(c=>(c.rendement-ym)**2));
+  const R2=0.7436; // valeur obtenue avec scikit-learn sur cooperatives_mais.csv (random_state=42)
 
   const CELLS=[
     {t:'Charger le fichier et découvrir les premières lignes',story:'Le responsable t\'envoie le fichier du jour. Première chose à faire : l\'ouvrir et regarder à quoi il ressemble.',
@@ -2324,7 +2558,7 @@ function hl(code){const re=/(#[^\n]*)|("[^"\n]*"|'[^'\n]*')|\b(import|from|as|de
        if(v[2]!=='fit')return{...err(7,13,'NotFittedError',"This LinearRegression instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator."),why:'Le modèle n\'a encore rien appris ! On doit d\'abord l\'<b>entraîner</b> avec <code>fit()</code>, comme à l\'étape 2 du laboratoire.'};
        if(v[3]==='predict')return{...err(7,14,'TypeError','LinearRegression.predict() takes 2 positional arguments but 3 were given'),why:'<code>predict()</code> a seulement besoin des entrées (<code>X_test</code>) pour prédire. Pour <b>évaluer</b> en comparant avec les vraies réponses, on utilise <code>score(X_test, y_test)</code>.'};
        if(v[3]==='fit')return{...err(7,14,'TypeError',"type LinearRegression doesn't define __round__ method"),why:'<code>fit()</code> réentraîne le modèle (sur les données de test, ce qu\'il ne faut surtout pas faire !) et ne renvoie pas de score. Il faut <code>score()</code>.'};
-       if(v[1]!=='0.2')return{out:`<pre class="pyout">Score sur le test : ${v[1]==='2'?'-0.84':nfx(R2-.04,2).replace(',','.')}</pre>`,ko:v[1]==='2'?'<code>test_size=2</code> garde seulement <b>2 coopératives</b> pour le test : c\'est beaucoup trop peu pour juger le modèle, le score n\'a pas de sens. On écrit <code>0.2</code> pour 20 %.':'<code>test_size=20</code> garde 20 coopératives sur 40 pour le test : le modèle n\'apprend que sur la moitié des données. La règle habituelle est <code>0.2</code> (20 %).'};
+       if(v[1]!=='0.2')return{out:`<pre class="pyout">Score sur le test : ${v[1]==='2'?'-2.35':'0.74'}</pre>`,ko:v[1]==='2'?'<code>test_size=2</code> garde seulement <b>2 coopératives</b> pour le test : c\'est beaucoup trop peu pour juger le modèle, le score n\'a pas de sens. On écrit <code>0.2</code> pour 20 %.':'<code>test_size=20</code> garde 20 coopératives sur 40 pour le test : le modèle n\'apprend que sur la moitié des données. La règle habituelle est <code>0.2</code> (20 %).'};
        return{out:`<pre class="pyout">Score sur le test : ${R2.toFixed(2)}</pre>`,ok:`Le <b>score R²</b> va de 0 (modèle inutile) à 1 (prévision parfaite). Avec ${R2.toFixed(2).replace('.',',')}, la pluie explique à elle seule environ ${Math.round(R2*100)} % des différences de rendement entre coopératives sur des données jamais vues. Ajouter l\'engrais comme deuxième entrée améliorerait le modèle. Tu viens de faire en 6 lignes tout le cycle séparer, entraîner, tester, évaluer !`};}}];
 
   let score=0;const done=new Set();
@@ -2477,6 +2711,194 @@ function hl(code){const re=/(#[^\n]*)|("[^"\n]*"|'[^'\n]*')|\b(import|from|as|de
     const sc={e:0,a:0,s:0};Object.values(ans).forEach(j=>sc[K[j]]++);const top=Object.entries(sc).sort((a,b)=>b[1]-a[1]);const best=top.filter(t=>t[1]===top[0][1]).map(t=>t[0]);const R=ROLES.find(r=>r.k===best[0]);
     const start={e:'Commence par SQL, puis installe PostgreSQL et apprends Python. Ensuite : Git, Docker, et un premier pipeline automatique.',a:'Commence par Excel avancé (tableaux croisés dynamiques), puis SQL, puis Power BI ou Looker Studio. Construis un tableau de bord sur un sujet qui te tient à cœur.',s:'Commence par Python et pandas (module 9), révise les statistiques de base, puis entraîne tes premiers modèles avec scikit-learn sur Kaggle.'};
     $('#orientRes').innerHTML=`<div class="orres" style="border-color:${RC[R.k]}"><div class="small" style="text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:${RC[R.k]}">Ton profil</div><h3 style="margin:4px 0 6px">${best.map(k=>RN[k]).join(' et ')}</h3><p class="small">${best.length>1?'Tu as un profil mixte : c\'est un vrai atout, surtout dans les petites équipes où l\'on touche à tout.':R.m}</p><div class="grid g3 mt1">${K.map(k=>`<div><div class="small" style="font-weight:600">${RN[k]}</div><div class="bar" style="margin-top:4px"><span style="width:${sc[k]/6*100}%;background:${RC[k]}"></span></div><div class="small muted">${sc[k]} / 6</div></div>`).join('')}</div><p class="small mt1 mb0"><b>Tes premiers pas :</b> ${best.map(k=>start[k]).join(' ')}</p><p class="small muted mt1 mb0">Ce petit test donne une piste, pas un verdict : beaucoup de personnes passent d'un métier à l'autre au cours de leur carrière.</p></div>`;});
+})();
+
+/* ---------------- Rendus supplémentaires : boîte à moustaches et carte de chaleur ---------------- */
+function quant(a,q){const b=[...a].sort((x,y)=>x-y);const p=(b.length-1)*q,l=Math.floor(p),h=Math.ceil(p);return b[l]+(b[h]-b[l])*(p-l);}
+function boxSVG(s,W,H,pal){
+  const G=s.groups;const all=G.flatMap(g=>g.values);const ticks=niceTicks(Math.min(...all),Math.max(...all),4);const y0=ticks[0],y1=ticks[ticks.length-1];
+  const ml=46+(s.yTitle?16:0),mr=14,mt=14,mb=32;const pw=W-ml-mr,ph=H-mt-mb,band=pw/G.length;const Y=v=>mt+ph-(v-y0)/(y1-y0)*ph;
+  let g='';ticks.forEach(t=>{g+=`<line x1="${ml}" x2="${W-mr}" y1="${Y(t)}" y2="${Y(t)}" stroke="#EFEBF3"/><text x="${ml-8}" y="${Y(t)+4}" text-anchor="end" font-size="11" fill="#9A9AA6">${nf(t,1)}</text>`;});
+  if(s.yTitle)g+=`<text transform="translate(13,${mt+ph/2}) rotate(-90)" text-anchor="middle" font-size="11" fill="#5E5E66" font-weight="600">${esc(s.yTitle)}</text>`;
+  G.forEach((gr,i)=>{const v=gr.values,q1=quant(v,.25),md=quant(v,.5),q3=quant(v,.75),iq=q3-q1;const lo=Math.min(...v.filter(x=>x>=q1-1.5*iq)),hi=Math.max(...v.filter(x=>x<=q3+1.5*iq));const cx=ml+band*(i+.5),bw=Math.min(band*.5,60),c=pal[i%pal.length];
+    const tip=`data-tip="<b>${esc(gr.name)}</b><br>Médiane : ${nfx(md,2)}<br>Moitié centrale : ${nfx(q1,2)} à ${nfx(q3,2)}<br>Min / max : ${nfx(Math.min(...v),2)} / ${nfx(Math.max(...v),2)}"`;
+    g+=`<line x1="${cx}" x2="${cx}" y1="${Y(hi)}" y2="${Y(q3)}" stroke="${c}" stroke-width="1.6"/><line x1="${cx}" x2="${cx}" y1="${Y(q1)}" y2="${Y(lo)}" stroke="${c}" stroke-width="1.6"/><line x1="${cx-bw/4}" x2="${cx+bw/4}" y1="${Y(hi)}" y2="${Y(hi)}" stroke="${c}" stroke-width="1.6"/><line x1="${cx-bw/4}" x2="${cx+bw/4}" y1="${Y(lo)}" y2="${Y(lo)}" stroke="${c}" stroke-width="1.6"/>`;
+    g+=`<rect x="${cx-bw/2}" y="${Y(q3)}" width="${bw}" height="${Math.max(1,Y(q1)-Y(q3))}" rx="4" fill="${c}" fill-opacity=".22" stroke="${c}" stroke-width="1.8" ${tip}/><line x1="${cx-bw/2}" x2="${cx+bw/2}" y1="${Y(md)}" y2="${Y(md)}" stroke="${c}" stroke-width="3"/>`;
+    v.filter(x=>x<lo||x>hi).forEach(x=>{g+=`<circle cx="${cx}" cy="${Y(x)}" r="3.5" fill="#fff" stroke="${c}" stroke-width="1.6"/>`;});
+    g+=`<text x="${cx}" y="${mt+ph+18}" text-anchor="middle" font-size="11" fill="#5E5E66">${esc(trunc(gr.name,Math.max(4,Math.floor(band/6.6))))}</text>`;});
+  return g;
+}
+function heatSVG(s,W,H){
+  const R=s.rows,C=s.cols,M=s.matrix;const flat=M.flat();const mn=Math.min(...flat),mx=Math.max(...flat);
+  const ml=Math.min(110,Math.max(...R.map(r=>r.length))*6.6+12),mr=10,mt=8,mb=62;const cw=(W-ml-mr)/C.length,ch=(H-mt-mb)/R.length;
+  const col=t=>{const a=[246,238,252],b=[74,15,107];return `rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(',')})`;};
+  let g='';R.forEach((r,i)=>{g+=`<text x="${ml-8}" y="${mt+ch*(i+.5)+4}" text-anchor="end" font-size="11" fill="#5E5E66">${esc(r)}</text>`;C.forEach((c,j)=>{const v=M[i][j],t=(v-mn)/(mx-mn||1);g+=`<rect x="${ml+cw*j+1}" y="${mt+ch*i+1}" width="${cw-2}" height="${ch-2}" rx="3" fill="${col(t)}" data-tip="<b>${esc(r)}</b> · ${esc(c)}<br>${nf(v)} cas"/>`;if(cw>34)g+=`<text x="${ml+cw*(j+.5)}" y="${mt+ch*(i+.5)+4}" text-anchor="middle" font-size="9.5" fill="${t>.5?'#fff':'#5B1A80'}" pointer-events="none">${fmtTick(v)}</text>`;});});
+  C.forEach((c,j)=>{g+=`<text x="${ml+cw*(j+.5)}" y="${mt+ch*R.length+14}" text-anchor="middle" font-size="10" fill="#5E5E66">${esc(cw<34?c.slice(0,1):c)}</text>`;});
+  const lw=Math.min(220,W-ml-mr),lx=ml,ly=H-18;g+=`<defs><linearGradient id="hg"><stop offset="0" stop-color="${col(0)}"/><stop offset="1" stop-color="${col(1)}"/></linearGradient></defs><rect x="${lx}" y="${ly}" width="${lw}" height="8" rx="4" fill="url(#hg)"/><text x="${lx}" y="${ly-3}" font-size="10" fill="#9A9AA6">${fmtTick(mn)}</text><text x="${lx+lw}" y="${ly-3}" text-anchor="end" font-size="10" fill="#9A9AA6">${fmtTick(mx)} cas</text>`;
+  return g;
+}
+
+/* =========================================================
+   MODULE 5 (suite) · GALERIE DES GRAPHIQUES
+   ========================================================= */
+(function(){
+  const imp='import pandas as pd\nimport matplotlib.pyplot as plt\n';const sns='import seaborn as sns\n';
+  const MO='ordre_mois = ["Janv.", "Févr.", "Mars", "Avr.", "Mai", "Juin",\n              "Juil.", "Août", "Sept.", "Oct.", "Nov.", "Déc."]\n';
+  const A=DS.agri.rows,S=DS.sante.rows,MM=DS.mm.rows;
+  const sumBy=(rows,k,m)=>{const o={};rows.forEach(r=>o[r[k]]=(o[r[k]]||0)+r[m]);return o;};
+  const mais=sumBy(A.filter(r=>r.culture==='Maïs'&&r.annee==='2025'),'region','production');
+  const cult=Object.entries(sumBy(A.filter(r=>r.annee==='2025'),'culture','production')).sort((a,b)=>b[1]-a[1]);
+  const T3=['Transfert','Retrait','Dépôt'];
+  const grp=T3.map(t=>({name:t,values:REG6.map(R=>sum(MM.filter(r=>r.region===R&&r.type===t).map(r=>r.volume)))}));
+  const pal3=['#8E2BC4','#0F9D8A','#E89B0C'];
+  const lineR=['Savanes','Maritime','Grand Lomé'];
+  const lines=lineR.map((R,j)=>({name:R,values:MOIS.map(M=>sum(S.filter(r=>r.region===R&&r.mois===M).map(r=>r.cas))),color:pal3[j]}));
+  const volM=MOIS.map(M=>sum(MM.filter(r=>r.mois===M).map(r=>r.volume)));
+  const parts=Object.entries(sumBy(MM,'type','nb')).sort((a,b)=>b[1]-a[1]);
+  const rr=mulberry32(808);const amts=[];for(let i=0;i<600;i++)amts.push(Math.round(Math.exp(9.55+0.95*gauss(rr))/100)*100);
+  const bins=[];for(let k=0;k<16;k++)bins.push(amts.filter(a=>a>=k*10000&&a<(k+1)*10000).length);
+  const heat=REG6.map(R=>MOIS.map(M=>sum(S.filter(r=>r.region===R&&r.mois===M).map(r=>r.cas))));
+  const fmtT=v=>nf(v)+' t',fmtM=v=>nf(v)+' M FCFA';
+  const G=[
+    {id:'bar',fam:'Comparer',i:'bar',n:'Barres verticales',role:'Comparer une valeur entre quelques catégories.',ex:'Production de maïs par région en 2025.',use:['Comparer 2 à 10 catégories','Des catégories sans ordre de temps (régions, cultures, opérateurs)'],avoid:['Les noms de catégories sont longs (prends les barres horizontales)','Il y a plus de 12 catégories'],tip:'L\'axe vertical doit toujours commencer à zéro.',
+     spec:()=>({type:'bar',labels:REG5,series:[{name:'Production',values:REG5.map(R=>mais[R])}],fmt:fmtT,yTitle:'Tonnes',showValues:true}),
+     code:imp+'\ndf = pd.read_csv("production_agricole.csv")\n\n# Garder le maïs en 2025, puis additionner par région\nmais = df[(df["culture"] == "Maïs") & (df["annee"] == 2025)]\npar_region = mais.groupby("region")["production"].sum()\n\npar_region.plot(kind="bar", color="#8E2BC4")\nplt.title("Production de maïs par région en 2025")\nplt.ylabel("Tonnes")\nplt.xticks(rotation=0)\nplt.tight_layout()\nplt.show()',alt:'Excel : Insertion, puis Histogramme groupé.'},
+    {id:'hbar',fam:'Comparer',i:'hbar',n:'Barres horizontales',role:'Comparer et classer des catégories, surtout quand leurs noms sont longs.',ex:'Classement des cultures par production en 2025.',use:['Faire un classement (du plus grand au plus petit)','Des noms longs ou nombreux'],avoid:['Montrer une évolution dans le temps'],tip:'Trie toujours les barres : l\'œil lit le classement tout de suite.',
+     spec:()=>({type:'hbar',labels:cult.map(c=>c[0]),series:[{name:'Production',values:cult.map(c=>c[1]),colors:cult.map((_,k)=>k===0?'#0F9D8A':'#A7DDD4')}],fmt:fmtT,showValues:true}),
+     code:imp+'\ndf = pd.read_csv("production_agricole.csv")\n\npar_culture = (df[df["annee"] == 2025]\n               .groupby("culture")["production"].sum()\n               .sort_values())   # du plus petit au plus grand\n\npar_culture.plot(kind="barh", color="#0F9D8A")\nplt.title("Production par culture en 2025")\nplt.xlabel("Tonnes")\nplt.tight_layout()\nplt.show()',alt:'Excel : Insertion, puis Barres groupées.'},
+    {id:'group',fam:'Comparer',i:'group',n:'Barres groupées',role:'Comparer plusieurs séries côte à côte, pour chaque catégorie.',ex:'Volume de transferts, retraits et dépôts dans chaque région.',use:['Comparer 2 ou 3 séries par catégorie','Voir quelle série domine dans chaque catégorie'],avoid:['Plus de 4 séries : le graphique devient illisible'],tip:'Garde les mêmes couleurs pour les mêmes séries dans tout ton rapport.',
+     spec:()=>({type:'bar',labels:REG6,series:grp,colors:pal3,fmt:fmtM,yTitle:'Millions de FCFA'}),
+     code:imp+'\nmm = pd.read_csv("mobile_money.csv")\ntypes = ["Transfert", "Retrait", "Dépôt"]\n\n# Un tableau : une ligne par région, une colonne par type\ntableau = (mm[mm["type"].isin(types)]\n           .pivot_table(index="region", columns="type",\n                        values="volume", aggfunc="sum"))\n\ntableau.plot(kind="bar")\nplt.title("Volume par région et par type d\'opération")\nplt.ylabel("Millions de FCFA")\nplt.xticks(rotation=0)\nplt.legend(title="Type")\nplt.tight_layout()\nplt.show()',alt:'Excel : tableau croisé dynamique, puis Histogramme groupé.'},
+    {id:'stack',fam:'Comparer',i:'stack',n:'Barres empilées',role:'Montrer un total et sa composition, pour chaque catégorie.',ex:'Volume total par région, découpé par type d\'opération.',use:['Comparer des totaux tout en voyant leur composition','Peu de parties (3 ou 4)'],avoid:['Comparer précisément les parties du milieu : elles ne partent pas toutes de zéro'],tip:'Mets la partie la plus importante en bas, sur la ligne de zéro.',
+     spec:()=>({type:'bar',labels:REG6,series:grp,colors:pal3,stacked:true,showValues:true,fmt:fmtM,yTitle:'Millions de FCFA'}),
+     code:imp+'\nmm = pd.read_csv("mobile_money.csv")\ntypes = ["Transfert", "Retrait", "Dépôt"]\n\ntableau = (mm[mm["type"].isin(types)]\n           .pivot_table(index="region", columns="type",\n                        values="volume", aggfunc="sum"))\n\ntableau.plot(kind="bar", stacked=True)   # stacked=True : empiler\nplt.title("Volume total par région, par type d\'opération")\nplt.ylabel("Millions de FCFA")\nplt.xticks(rotation=0)\nplt.tight_layout()\nplt.show()',alt:'Excel : Insertion, puis Histogramme empilé.'},
+    {id:'line',fam:'Évolution',i:'line',n:'Courbe',role:'Suivre l\'évolution d\'une valeur dans le temps.',ex:'Cas de paludisme confirmés chaque mois, dans trois régions.',use:['Des jours, des mois, des années','Repérer une tendance, un pic, une saison','Comparer 2 à 4 évolutions'],avoid:['Les catégories n\'ont pas d\'ordre (régions, produits)'],tip:'Les mois doivent être dans l\'ordre du calendrier, pas dans l\'ordre alphabétique.',
+     spec:()=>({type:'line',labels:MOIS,series:lines,fmt:v=>nf(v)+' cas',yTitle:'Nombre de cas'}),
+     code:imp+'\nsante = pd.read_csv("paludisme.csv")\nregions = ["Savanes", "Maritime", "Grand Lomé"]\n'+MO+'\ncas = (sante[sante["region"].isin(regions)]\n       .pivot_table(index="mois", columns="region",\n                    values="cas", aggfunc="sum")\n       .reindex(ordre_mois))   # remettre les mois dans l\'ordre\n\ncas.plot(marker="o")\nplt.title("Cas de paludisme confirmés par mois")\nplt.ylabel("Nombre de cas")\nplt.tight_layout()\nplt.show()',alt:'Excel : Insertion, puis Courbe avec marques.'},
+    {id:'area',fam:'Évolution',i:'area',n:'Aire',role:'Montrer une évolution en insistant sur la quantité totale.',ex:'Volume mensuel de mobile money dans tout le pays.',use:['Une seule série dans le temps, quand le volume compte','Mettre en valeur la croissance'],avoid:['Plusieurs séries qui se cachent les unes les autres'],tip:'Une aire doit toujours partir de zéro, sinon elle trompe.',
+     spec:()=>({type:'area',labels:MOIS,series:[{name:'Volume',values:volM}],fmt:fmtM,yTitle:'Millions de FCFA'}),
+     code:imp+'\nmm = pd.read_csv("mobile_money.csv")\n'+MO+'\nvolume_mois = mm.groupby("mois")["volume"].sum().reindex(ordre_mois)\n\nvolume_mois.plot(kind="area", alpha=0.4, color="#8E2BC4")\nplt.title("Volume mensuel de mobile money")\nplt.ylabel("Millions de FCFA")\nplt.ylim(0)   # l\'axe commence à zéro\nplt.tight_layout()\nplt.show()',alt:'Excel : Insertion, puis Aires.'},
+    {id:'donut',fam:'Répartition',i:'donut',n:'Anneau (ou camembert)',role:'Montrer comment un total se partage en quelques parts.',ex:'Part de chaque type d\'opération dans le nombre de transactions.',use:['2 à 5 parts, qui font 100 %','Un message simple : « la moitié des opérations sont des transferts »'],avoid:['Plus de 6 parts','Comparer des parts proches (les barres sont plus précises)','Comparer plusieurs camemberts entre eux'],tip:'Affiche les pourcentages et regroupe les petites parts en « Autres ».',
+     spec:()=>({type:'donut',labels:parts.map(p=>p[0]),series:[{name:'Transactions',values:parts.map(p=>p[1])}],fmt:v=>nf(v)+' milliers'}),
+     code:imp+'\nmm = pd.read_csv("mobile_money.csv")\n\nparts = mm.groupby("type")["nb"].sum().sort_values(ascending=False)\n\nplt.pie(parts, labels=parts.index, autopct="%1.0f%%",\n        startangle=90, wedgeprops={"width": 0.4})   # width < 1 : anneau\nplt.title("Répartition des transactions par type")\nplt.axis("equal")\nplt.show()',alt:'Excel : Insertion, puis Anneau.'},
+    {id:'hist',fam:'Distribution',i:'hist',n:'Histogramme',role:'Montrer comment les valeurs d\'une variable numérique se répartissent.',ex:'Montants de 600 transactions : combien entre 0 et 10 000 FCFA, entre 10 000 et 20 000…',use:['Voir où se concentrent les valeurs','Repérer des valeurs extrêmes ou une forme dissymétrique'],avoid:['Des catégories (prends des barres)'],tip:'Teste plusieurs nombres de classes (bins) : trop peu cache les détails, trop en crée du bruit.',
+     spec:()=>({type:'bar',labels:bins.map((_,k)=>`${k*10}-${(k+1)*10}k`),series:[{name:'Transactions',values:bins,color:'#8E2BC4'}],fmt:v=>nf(v)+' transactions',yTitle:'Nombre de transactions',barGap:true}),
+     code:imp+'\ntransactions = pd.read_csv("transactions_mois.csv")\n\ntransactions["montant"].plot(kind="hist", bins=16, range=(0, 160000),\n                             color="#8E2BC4", edgecolor="white")\nplt.title("Distribution des montants des transactions")\nplt.xlabel("Montant (FCFA)")\nplt.ylabel("Nombre de transactions")\nplt.tight_layout()\nplt.show()',alt:'Excel : Insertion, puis Histogramme (graphiques statistiques).'},
+    {id:'box',fam:'Distribution',i:'box',n:'Boîte à moustaches',role:'Comparer la répartition d\'une variable entre plusieurs groupes.',ex:'Rendement du maïs des coopératives, région par région.',use:['Comparer médiane et dispersion entre groupes','Repérer les valeurs extrêmes (les petits ronds)'],avoid:['Un public qui ne connaît pas ce graphique, sans explication'],tip:'Le trait épais est la médiane, la boîte contient la moitié centrale des valeurs, les moustaches vont jusqu\'aux valeurs normales les plus éloignées.',
+     spec:()=>({type:'box',groups:REG5.map(R=>({name:R,values:COOPS.filter(c=>c.region===R).map(c=>c.rendement)})),yTitle:'Rendement (t/ha)'}),
+     code:imp+sns+'\ncoops = pd.read_csv("cooperatives_mais.csv")\n\nsns.boxplot(data=coops, x="region", y="rendement", color="#E4A8FF")\nplt.title("Rendement du maïs par région")\nplt.ylabel("Rendement (t/ha)")\nplt.tight_layout()\nplt.show()',alt:'Excel : Insertion, puis Boîte à moustaches.'},
+    {id:'scatter',fam:'Relation',i:'scatter',n:'Nuage de points',role:'Voir s\'il existe un lien entre deux variables numériques.',ex:'Pluie de la saison et rendement des 40 coopératives.',use:['Chercher une corrélation','Repérer des groupes ou des cas à part'],avoid:['Une seule variable','Des milliers de points superposés (réduis la taille ou la transparence)'],tip:'Une couleur par groupe ajoute une troisième information, ici la région.',
+     spec:()=>({type:'scatter',points:COOPS.map(c=>({x:c.pluie,y:c.rendement,c:PALS.nana[REG5.indexOf(c.region)],r:5.5,tip:`<b>${c.nom}</b><br>${nf(c.pluie)} mm · ${nfx(c.rendement,2)} t/ha`})),xTitle:'Pluie de la saison (mm)',yTitle:'Rendement (t/ha)',legend:REG5.map((R,k)=>({t:R,c:PALS.nana[k],round:true}))}),
+     code:imp+sns+'\ncoops = pd.read_csv("cooperatives_mais.csv")\n\nsns.scatterplot(data=coops, x="pluie", y="rendement", hue="region", s=70)\nplt.title("Plus de pluie, plus de rendement ?")\nplt.xlabel("Pluie de la saison (mm)")\nplt.ylabel("Rendement (t/ha)")\nplt.tight_layout()\nplt.show()',alt:'Excel : Insertion, puis Nuage de points.'},
+    {id:'heat',fam:'Relation',i:'heat',n:'Carte de chaleur',role:'Croiser deux catégories et repérer d\'un coup d\'œil les valeurs fortes.',ex:'Cas de paludisme par région et par mois.',use:['Un tableau à double entrée avec beaucoup de cases','Repérer des saisons, des zones à risque'],avoid:['Quand il faut lire des valeurs exactes (ajoute-les dans les cases)'],tip:'Utilise une seule couleur en dégradé : clair pour peu, foncé pour beaucoup.',
+     spec:()=>({type:'heat',rows:REG6,cols:MOIS,matrix:heat}),
+     code:imp+sns+'\nsante = pd.read_csv("paludisme.csv")\n'+MO+'\ntableau = sante.pivot_table(index="region", columns="mois",\n                            values="cas", aggfunc="sum")[ordre_mois]\n\nsns.heatmap(tableau, cmap="Purples", linewidths=0.5)\nplt.title("Cas de paludisme par région et par mois")\nplt.tight_layout()\nplt.show()',alt:'Excel : Accueil, puis Mise en forme conditionnelle, Nuances de couleurs.'}];
+  const fams=[...new Set(G.map(g=>g.fam))];
+  $('#galNav').innerHTML=fams.map(f=>`<div class="gal-fam">${f}</div>`+G.filter(g=>g.fam===f).map(g=>`<button data-g="${g.id}">${I(g.i)}<span>${g.n}</span></button>`).join('')).join('');
+  function showG(id){const g=G.find(x=>x.id===id);$$('#galNav button').forEach(b=>b.classList.toggle('on',b.dataset.g===id));
+    $('#galView').innerHTML=`<div class="gal-head"><div><span class="chip l1">${g.fam}</span><h4>${g.n}</h4><p class="lead mb0">${g.role}</p></div></div>
+      <div class="gal-body"><div class="gal-chart"><div class="small muted" style="margin-bottom:4px">${I('chart','sm')} Exemple : ${g.ex}</div><div class="chart" id="galChart"></div></div>
+      <div class="gal-info"><div class="gi ok"><b>${I('check','sm')} Utilise-le pour</b><ul>${g.use.map(u=>`<li>${u}</li>`).join('')}</ul></div><div class="gi ko"><b>${I('x','sm')} Évite-le si</b><ul>${g.avoid.map(u=>`<li>${u}</li>`).join('')}</ul></div><div class="gi"><b>${I('bulb','sm')} Conseil</b><p>${g.tip}</p></div></div></div>
+      <div class="gal-code"><div class="gal-code-h"><span>${I('code','sm')} Le code Python</span><button class="btn" id="galCopy">${I('copy','sm')} Copier</button></div><pre class="code">${hl(g.code)}</pre><div class="small muted" style="margin-top:6px">${I('table','sm')} Sans code : ${g.alt}</div></div>`;
+    chart('#galChart',Object.assign({height:300},g.spec()));
+    $('#galCopy').onclick=()=>copyText(g.code,$('#galCopy'));}
+  $('#galNav').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(b)showG(b.dataset.g);});
+  showG('bar');
+})();
+function copyText(t,btn){const done=()=>{const o=btn.innerHTML;btn.innerHTML=I('check','sm')+' Copié';setTimeout(()=>btn.innerHTML=o,1500);};
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(done,()=>fb());else fb();
+  function fb(){const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}ta.remove();}}
+
+/* =========================================================
+   MODULE 12 · IA GÉNÉRATIVE
+   ========================================================= */
+(function(){
+  const RINGS=[
+    {t:'Intelligence artificielle',d:'Tout programme qui imite une capacité humaine : jouer aux échecs, filtrer les spams, comprendre une commande vocale. Certaines IA suivent simplement des règles écrites à la main par des humains.',ex:'Un filtre anti-spam, un GPS qui calcule un itinéraire.'},
+    {t:'Machine learning (apprentissage automatique)',d:'La machine apprend les règles toute seule, à partir d\'exemples. C\'est ce que tu as fait au module 6.',ex:'La détection de fraude mobile money, la prévision du rendement du maïs.'},
+    {t:'Deep learning (apprentissage profond)',d:'Du machine learning avec des « réseaux de neurones » à très nombreuses couches. Très performant pour les images, les sons et les textes, mais il demande beaucoup de données et de calcul.',ex:'Reconnaître une feuille de manioc malade sur une photo, transcrire un message vocal.'},
+    {t:'IA générative',d:'Des modèles de deep learning entraînés pour créer un contenu nouveau : texte, image, son, code, vidéo.',ex:'ChatGPT, Claude, Gemini, les générateurs d\'images, les voix de synthèse.'}];
+  function ring(i){$$('#rings .ring').forEach((b,k)=>b.classList.toggle('on',k===i));const r=RINGS[i];$('#ringOut').innerHTML=`<h4 style="color:var(--violet-d)">${r.t}</h4><p class="small">${r.d}</p><p class="small mb0"><b>Exemples :</b> ${r.ex}</p>`;}
+  $('#rings').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(b){e.stopPropagation();ring(+b.dataset.r);}});
+  ring(3);
+
+  // ---- Jouer au modèle de langage
+  const TREES={
+    sante:{start:'Le paludisme est transmis par',next:[
+      ['la piqûre',.62,1,[['d\'un moustique infecté.',.7,1],['de moustiques femelles anophèles.',.25,1],['d\'une abeille.',.05,0]]],
+      ['les moustiques',.24,1,[['anophèles infectés.',.6,1],['qui piquent surtout la nuit.',.35,1],['qui vivent dans le désert.',.05,0]]],
+      ['un parasite',.08,1,[['appelé Plasmodium, via les moustiques.',.8,1],['présent dans le riz.',.2,0]]],
+      ['l\'eau sale',.04,0,[['que l\'on boit.',.6,0],['des puits.',.4,0]]],
+      ['le vent',.02,0,[['de l\'harmattan.',1,0]]]]},
+    agri:{start:'Au Togo, la saison des pluies',next:[
+      ['commence',.45,1,[['vers avril dans le Sud.',.55,1],['vers mai dans le Nord.',.4,1],['en décembre partout.',.05,0]]],
+      ['favorise',.25,1,[['la culture du maïs.',.6,1],['la croissance des cultures.',.35,1],['la neige en montagne.',.05,0]]],
+      ['dure',.18,1,[['plusieurs mois.',.7,1],['toute l\'année dans le Nord.',.3,0]]],
+      ['est',.1,1,[['très attendue par les producteurs.',.8,1],['interdite par la loi.',.2,0]]],
+      ['chante',.02,0,[['une chanson d\'amour.',1,0]]]]}};
+  let tree='sante',path=[],bad=false;
+  $('#llmStarts').innerHTML=`<button class="btn sel" data-t="sante">${I('health','sm')} Santé</button><button class="btn" data-t="agri">${I('leaf','sm')} Agriculture</button>`;
+  const temp=()=>+$('#llmT').value;
+  function opts(){const T=TREES[tree];if(path.length===0)return T.next.map(o=>({w:o[0],p:o[1],ok:o[2]}));if(path.length===1){const n=T.next.find(o=>o[0]===path[0].w);return n[3].map(o=>({w:o[0],p:o[1],ok:o[2]}));}return null;}
+  function adj(o){const t=temp();const w=o.map(x=>Math.pow(x.p,1/t));const s=sum(w);return o.map((x,i)=>({...x,q:w[i]/s}));}
+  function renderLLM(){$('#llmTv').textContent=nf(temp(),1);
+    $('#llmSent').innerHTML=`<span>${esc(TREES[tree].start)}</span> `+path.map(p=>`<span class="w ${p.ok?'':'bad'}">${esc(p.w)}</span>`).join(' ')+(path.length<2?' <span class="cursor">▍</span>':'');
+    const o=opts();
+    if(!o){$('#llmBars').innerHTML='';$('#llmGo').disabled=true;const fb=$('#llmFb');fb.className='fb show '+(bad?'ko':'ok');
+      fb.innerHTML=I(bad?'warning':'check')+(bad?'<div><b>Hallucination !</b> La phrase est bien construite, mais elle est fausse. Le modèle a pris un mot peu probable, puis a continué avec assurance. C\'est pour cela qu\'il faut toujours vérifier ce que dit une IA. Monte la température et recommence plusieurs fois pour voir.</div>':'<div><b>Phrase plausible.</b> Le modèle a choisi des mots probables. Recommence plusieurs fois : avec la même consigne, la réponse change, car le modèle tire au hasard. Essaie aussi une température très haute.</div>');return;}
+    $('#llmGo').disabled=false;$('#llmFb').className='fb';
+    const a=adj(o);$('#llmBars').innerHTML=`<div class="small" style="font-weight:600;margin:10px 0 6px">Mots suivants possibles (clique pour choisir toi-même)</div>`+a.map((x,i)=>`<button class="pbar" data-i="${i}"><span class="pw">${esc(x.w)}</span><span class="pt"><span style="width:${x.q*100}%"></span></span><span class="pv">${nf(x.q*100,0)} %</span></button>`).join('');}
+  function pick(i){const o=adj(opts());const c=o[i];path.push(c);if(!c.ok)bad=true;renderLLM();}
+  $('#llmGo').addEventListener('click',()=>{const o=adj(opts());let r=Math.random(),k=0;for(;k<o.length-1;k++){r-=o[k].q;if(r<=0)break;}pick(k);});
+  $('#llmBars').addEventListener('click',e=>{const b=e.target.closest('.pbar');if(b)pick(+b.dataset.i);});
+  $('#llmT').addEventListener('input',renderLLM);
+  $('#llmReset').addEventListener('click',()=>{path=[];bad=false;renderLLM();});
+  $('#llmStarts').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tree=b.dataset.t;path=[];bad=false;$$('#llmStarts .btn').forEach(x=>x.classList.toggle('sel',x===b));renderLLM();});
+  renderLLM();
+
+  // ---- Ingrédients et atelier de prompt
+  const ING=[['role','Rôle','users','Dis à l\'IA quel expert jouer.','« Tu es une formatrice en data science. »'],['ctx','Contexte','info','Qui tu es, pour qui, dans quelle situation.','« J\'anime un atelier pour des débutantes à Kara. »'],['task','Tâche précise','target','Un verbe d\'action clair : explique, écris, compare, résume…','« Explique ce qu\'est un modèle de prédiction. »'],['fmt','Format','table','La forme de la réponse : liste, tableau, longueur, plan.','« En 5 points courts, puis un exemple. »'],['ex','Exemples','book','Montre ce que tu attends, ou donne les données utiles.','« Utilise des exemples du mobile money. »'],['lim','Contraintes','shield','Ton, langue, niveau, ce qu\'il faut éviter.','« Langage simple, pas de jargon, 200 mots maximum. »']];
+  $('#ingr').innerHTML=ING.map((g,i)=>`<div class="card"><div class="ic">${I(g[2])}</div><h4>${i+1}. ${g[1]}</h4><p class="small">${g[3]}</p><p class="small mb0" style="color:var(--violet-d)"><i>${g[4]}</i></p></div>`).join('');
+  const SC={
+    atelier:{n:'Préparer un atelier',vague:'Explique la data science.',role:'Tu es une formatrice expérimentée en data science.',ctx:'J\'anime un atelier pour 30 jeunes femmes à Kara ; la plupart n\'ont jamais codé.',task:'Explique ce qu\'est la data science et à quoi elle sert au Togo.',fmt:'Réponds en 5 points courts, puis propose une activité de groupe de 10 minutes.',ex:'Utilise des exemples de la santé, de l\'agriculture et du mobile money.',lim:'Langage simple, sans jargon, 250 mots maximum.'},
+    code:{n:'Écrire du code pandas',vague:'Écris du code pour mon fichier.',role:'Tu es une data scientist experte en Python et pandas.',ctx:'J\'ai un fichier transactions.csv avec les colonnes id, date, heure, type, montant et region.',task:'Écris le code qui calcule le montant total par région et par type d\'opération.',fmt:'Donne le code complet, commenté ligne par ligne en français, puis un exemple du résultat attendu.',ex:'Attention : la colonne region contient des valeurs comme "Kara" et " plateaux" (espaces et minuscules).',lim:'Utilise seulement pandas et explique comme à une débutante.'},
+    analyse:{n:'Analyser des résultats',vague:'Analyse ces chiffres.',role:'Tu es une analyste en santé publique.',ctx:'Voici les cas de paludisme confirmés par mois dans la région des Savanes en 2026 : [colle ici le tableau, sans aucune donnée personnelle].',task:'Identifie la tendance, le pic, et ce qui pourrait l\'expliquer.',fmt:'Présente 3 constats, 2 hypothèses et 2 recommandations.',ex:'Exemple de constat attendu : « Les cas triplent entre mai et août. »',lim:'Sépare clairement ce que montrent les chiffres et ce qui est une hypothèse. Signale s\'il manque des données.'}};
+  let sc='atelier';const on=new Set();
+  $('#pbScen').innerHTML=Object.entries(SC).map(([k,v],i)=>`<button class="btn ${i?'':'sel'}" data-s="${k}">${v.n}</button>`).join('');
+  function renderPB(){const s=SC[sc];
+    $('#pbToggles').innerHTML=ING.map(g=>`<label class="toggle ptog ${on.has(g[0])?'on':''}"><input type="checkbox" data-k="${g[0]}" ${on.has(g[0])?'checked':''}> ${I(g[2],'sm')} ${g[1]}</label>`).join('');
+    const parts=[];ING.forEach(g=>{if(g[0]==='task')parts.push(on.has('task')?`<span class="pp">${esc(s.task)}</span>`:`<span class="pv">${esc(s.vague)}</span>`);else if(on.has(g[0]))parts.push(`<span class="pp">${esc(s[g[0]])}</span>`);});
+    $('#pbOut').innerHTML=parts.join(' ');const n=on.size;$('#pbScore').textContent=`Qualité : ${n} / 6`;$('#pbBar').style.width=(n/6*100)+'%';
+    const miss=ING.filter(g=>!on.has(g[0])).map(g=>g[1].toLowerCase());
+    $('#pbTip').innerHTML=n===0?'Avec ce prompt très vague, l\'IA va deviner ce que tu veux : la réponse sera générale et peu utile.':n<4?`C'est mieux. Il manque encore : ${miss.join(', ')}.`:n<6?`Très bon prompt. Pour aller plus loin, ajoute : ${miss.join(', ')}.`:'<b>Excellent prompt !</b> L\'IA sait qui elle est, pour qui elle travaille, quoi faire, sous quelle forme et avec quelles limites. Tu peux le copier et l\'essayer dans ton assistant préféré.';}
+  $('#pbToggles').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;e.target.checked?on.add(k):on.delete(k);renderPB();});
+  $('#pbScen').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sc=b.dataset.s;$$('#pbScen .btn').forEach(x=>x.classList.toggle('sel',x===b));renderPB();});
+  $('#pbCopy').addEventListener('click',()=>copyText($('#pbOut').innerText,$('#pbCopy')));
+  renderPB();
+
+  quiz('#qPr',[
+    {q:'Tu veux de l\'aide sur une erreur Python. Quel prompt est le meilleur ?',o:['« Ça marche pas. »','« Corrige mon code. »','« En exécutant mon code pandas, j\'ai l\'erreur KeyError: \'Montant\'. Voici mon code : […]. Explique-moi la cause et la correction, simplement. »'],a:2,e:'Il donne le message d\'erreur exact, le code, et ce qu\'on attend : une explication en plus de la correction.'},
+    {q:'Tu veux annoncer l\'atelier sur les réseaux sociaux. Quel prompt est le meilleur ?',o:['« Écris un post. »','« Écris un post LinkedIn de 120 mots maximum, au ton chaleureux, pour annoncer l\'atelier Data Science du Nana Tech Tour à Dapaong, destiné aux jeunes femmes, avec un appel à s\'inscrire. »','« Écris le meilleur post possible sur la data science. »'],a:1,e:'Plateforme, longueur, ton, public, lieu et objectif : l\'IA a tout ce qu\'il faut.'},
+    {q:'Tu veux vraiment comprendre l\'écart-type. Quel prompt est le meilleur ?',o:['« Écart-type ? »','« Donne-moi la définition de l\'écart-type. »','« Explique-moi l\'écart-type comme à une débutante, avec un exemple de notes de classe, puis pose-moi une question pour vérifier que j\'ai compris. »'],a:2,e:'Ce prompt transforme l\'IA en professeur : niveau adapté, exemple concret et vérification de la compréhension.'}
+  ],'#qPrScore');
+
+  classify('#feu',['Feu vert','Prudence','Feu rouge'],[
+    {t:'Demander à l\'IA d\'expliquer un message d\'erreur Python',c:0,w:'Excellent usage : tu apprends et tu gagnes du temps.'},
+    {t:'Coller le fichier des patientes, avec noms et numéros de téléphone, pour obtenir une analyse',c:2,w:'Ce sont des données personnelles de santé : on ne les partage jamais avec un outil public. On anonymise d\'abord.'},
+    {t:'Demander un plan de présentation, puis l\'adapter avec tes propres idées',c:0,w:'L\'IA t\'aide à démarrer, et le travail final reste le tien.'},
+    {t:'Mettre dans un rapport officiel un chiffre donné par l\'IA, sans vérifier la source',c:2,w:'L\'IA peut inventer des chiffres. Un chiffre officiel doit venir d\'une source vérifiée.'},
+    {t:'Faire traduire en éwé une affiche de sensibilisation au paludisme',c:1,w:'Utile pour un premier jet, mais les IA font encore beaucoup d\'erreurs en éwé : fais relire par une personne qui parle la langue.'},
+    {t:'Rendre un devoir entièrement écrit par l\'IA en disant que c\'est ton travail',c:2,w:'C\'est malhonnête, et tu n\'apprends rien. Respecte les règles de ton école.'},
+    {t:'Faire écrire du code pandas, puis le tester sur un petit échantillon avant de l\'utiliser',c:0,w:'C\'est la bonne méthode : l\'IA propose, tu vérifies.'},
+    {t:'Demander à l\'IA quoi faire pour un enfant qui a de la fièvre',c:1,w:'Elle peut donner des informations générales, mais pour un enfant malade il faut consulter un agent de santé ou un centre de santé.'}
+  ],'#feuScore');
+
+  quiz('#qIa',[
+    {q:'Comment un grand modèle de langage produit-il sa réponse ?',o:['Il cherche la réponse exacte dans une grande base de données','Il prédit la suite de texte la plus probable, morceau par morceau','Une équipe humaine écrit chaque réponse'],a:1,e:'C\'est pour cela que ses réponses sont fluides… mais pas toujours vraies.'},
+    {q:'L\'IA te donne un chiffre précis, avec le nom d\'une étude. Que fais-tu ?',o:['Je l\'utilise directement, l\'IA cite une source','Je vérifie que l\'étude existe et dit bien cela avant de l\'utiliser','Je demande à l\'IA si elle est sûre, et je la crois'],a:1,e:'Une IA peut inventer une étude qui n\'existe pas. Seule ta vérification compte.'},
+    {q:'Quelle information ne faut-il jamais coller dans un assistant d\'IA public ?',o:['Un texte de cours','La liste des clientes avec leurs numéros de téléphone','Un message d\'erreur Python'],a:1,e:'Ce sont des données personnelles : leur partage peut nuire aux personnes et être illégal.'},
+    {q:'Laquelle de ces tâches relève de l\'IA générative ?',o:['Détecter si une transaction est une fraude','Prévoir le rendement du maïs','Créer une affiche à partir d\'une description'],a:2,e:'Les deux premières prédisent une catégorie ou un nombre (module 6). La troisième crée un contenu nouveau.'}
+  ],'#qIaScore');
 })();
 
 /* ---------------- Démarrage ---------------- */
