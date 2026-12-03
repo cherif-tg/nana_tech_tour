@@ -1,0 +1,217 @@
+region,mois,tranche_age,consultations,tests_tdr,cas,taux_positivite
+Grand Lomé,Janv.,Moins de 5 ans,1734,962,198,20.6
+Grand Lomé,Janv.,5 à 14 ans,1223,679,117,17.2
+Grand Lomé,Janv.,15 ans et plus,2006,1113,149,13.4
+Grand Lomé,Févr.,Moins de 5 ans,1827,1005,203,20.2
+Grand Lomé,Févr.,5 à 14 ans,1229,676,125,18.5
+Grand Lomé,Févr.,15 ans et plus,2168,1192,158,13.3
+Grand Lomé,Mars,Moins de 5 ans,1857,1040,213,20.5
+Grand Lomé,Mars,5 à 14 ans,1180,661,124,18.8
+Grand Lomé,Mars,15 ans et plus,2370,1327,173,13.0
+Grand Lomé,Avr.,Moins de 5 ans,1871,1085,275,25.3
+Grand Lomé,Avr.,5 à 14 ans,1354,785,162,20.6
+Grand Lomé,Avr.,15 ans et plus,2259,1310,200,15.3
+Grand Lomé,Mai,Moins de 5 ans,2009,1195,328,27.4
+Grand Lomé,Mai,5 à 14 ans,1288,766,184,24.0
+Grand Lomé,Mai,15 ans et plus,2451,1458,254,17.4
+Grand Lomé,Juin,Moins de 5 ans,2086,1252,343,27.4
+Grand Lomé,Juin,5 à 14 ans,1464,878,208,23.7
+Grand Lomé,Juin,15 ans et plus,2593,1556,281,18.1
+Grand Lomé,Juil.,Moins de 5 ans,1956,1154,293,25.4
+Grand Lomé,Juil.,5 à 14 ans,1436,847,181,21.4
+Grand Lomé,Juil.,15 ans et plus,2436,1437,220,15.3
+Grand Lomé,Août,Moins de 5 ans,1789,1029,238,23.1
+Grand Lomé,Août,5 à 14 ans,1407,809,178,22.0
+Grand Lomé,Août,15 ans et plus,2107,1212,183,15.1
+Grand Lomé,Sept.,Moins de 5 ans,1719,1006,255,25.3
+Grand Lomé,Sept.,5 à 14 ans,1296,758,173,22.8
+Grand Lomé,Sept.,15 ans et plus,2276,1331,233,17.5
+Grand Lomé,Oct.,Moins de 5 ans,1983,1170,312,26.7
+Grand Lomé,Oct.,5 à 14 ans,1394,822,164,20.0
+Grand Lomé,Oct.,15 ans et plus,2558,1509,244,16.2
+Grand Lomé,Nov.,Moins de 5 ans,1923,1096,263,24.0
+Grand Lomé,Nov.,5 à 14 ans,1176,670,129,19.3
+Grand Lomé,Nov.,15 ans et plus,2381,1357,211,15.5
+Grand Lomé,Déc.,Moins de 5 ans,1823,1021,240,23.5
+Grand Lomé,Déc.,5 à 14 ans,1340,750,145,19.3
+Grand Lomé,Déc.,15 ans et plus,2475,1386,201,14.5
+Maritime,Janv.,Moins de 5 ans,1387,770,292,37.9
+Maritime,Janv.,5 à 14 ans,918,509,176,34.6
+Maritime,Janv.,15 ans et plus,1795,996,222,22.3
+Maritime,Févr.,Moins de 5 ans,1321,727,274,37.7
+Maritime,Févr.,5 à 14 ans,950,523,173,33.1
+Maritime,Févr.,15 ans et plus,1674,921,203,22.0
+Maritime,Mars,Moins de 5 ans,1422,796,303,38.1
+Maritime,Mars,5 à 14 ans,887,497,159,32.0
+Maritime,Mars,15 ans et plus,1759,985,245,24.9
+Maritime,Avr.,Moins de 5 ans,1336,775,344,44.4
+Maritime,Avr.,5 à 14 ans,1178,683,278,40.7
+Maritime,Avr.,15 ans et plus,1949,1130,311,27.5
+Maritime,Mai,Moins de 5 ans,1568,933,440,47.2
+Maritime,Mai,5 à 14 ans,1099,654,270,41.3
+Maritime,Mai,15 ans et plus,1910,1136,334,29.4
+Maritime,Juin,Moins de 5 ans,1693,1016,482,47.4
+Maritime,Juin,5 à 14 ans,1140,684,269,39.3
+Maritime,Juin,15 ans et plus,1986,1192,378,31.7
+Maritime,Juil.,Moins de 5 ans,1570,926,421,45.5
+Maritime,Juil.,5 à 14 ans,1124,663,279,42.1
+Maritime,Juil.,15 ans et plus,1853,1093,327,29.9
+Maritime,Août,Moins de 5 ans,1551,892,347,38.9
+Maritime,Août,5 à 14 ans,1070,615,219,35.6
+Maritime,Août,15 ans et plus,1878,1080,282,26.1
+Maritime,Sept.,Moins de 5 ans,1438,841,382,45.4
+Maritime,Sept.,5 à 14 ans,1009,590,228,38.6
+Maritime,Sept.,15 ans et plus,1892,1107,321,29.0
+Maritime,Oct.,Moins de 5 ans,1428,843,377,44.7
+Maritime,Oct.,5 à 14 ans,1129,666,292,43.8
+Maritime,Oct.,15 ans et plus,1928,1138,324,28.5
+Maritime,Nov.,Moins de 5 ans,1304,743,283,38.1
+Maritime,Nov.,5 à 14 ans,1079,615,219,35.6
+Maritime,Nov.,15 ans et plus,1592,907,238,26.2
+Maritime,Déc.,Moins de 5 ans,1197,670,273,40.7
+Maritime,Déc.,5 à 14 ans,946,530,171,32.3
+Maritime,Déc.,15 ans et plus,1646,922,215,23.3
+Plateaux,Janv.,Moins de 5 ans,1195,663,225,33.9
+Plateaux,Janv.,5 à 14 ans,957,531,168,31.6
+Plateaux,Janv.,15 ans et plus,1476,819,175,21.4
+Plateaux,Févr.,Moins de 5 ans,1166,641,242,37.8
+Plateaux,Févr.,5 à 14 ans,923,508,158,31.1
+Plateaux,Févr.,15 ans et plus,1498,824,191,23.2
+Plateaux,Mars,Moins de 5 ans,1289,722,287,39.8
+Plateaux,Mars,5 à 14 ans,987,553,199,36.0
+Plateaux,Mars,15 ans et plus,1802,1009,237,23.5
+Plateaux,Avr.,Moins de 5 ans,1387,804,328,40.8
+Plateaux,Avr.,5 à 14 ans,994,577,230,39.9
+Plateaux,Avr.,15 ans et plus,1895,1099,304,27.7
+Plateaux,Mai,Moins de 5 ans,1566,932,439,47.1
+Plateaux,Mai,5 à 14 ans,1086,646,281,43.5
+Plateaux,Mai,15 ans et plus,1838,1094,316,28.9
+Plateaux,Juin,Moins de 5 ans,1575,945,479,50.7
+Plateaux,Juin,5 à 14 ans,1091,655,315,48.1
+Plateaux,Juin,15 ans et plus,1856,1114,355,31.9
+Plateaux,Juil.,Moins de 5 ans,1627,960,464,48.3
+Plateaux,Juil.,5 à 14 ans,1128,666,282,42.3
+Plateaux,Juil.,15 ans et plus,1918,1132,323,28.5
+Plateaux,Août,Moins de 5 ans,1289,741,299,40.4
+Plateaux,Août,5 à 14 ans,997,573,207,36.1
+Plateaux,Août,15 ans et plus,1767,1016,275,27.1
+Plateaux,Sept.,Moins de 5 ans,1410,825,369,44.7
+Plateaux,Sept.,5 à 14 ans,1068,625,229,36.6
+Plateaux,Sept.,15 ans et plus,1812,1060,303,28.6
+Plateaux,Oct.,Moins de 5 ans,1587,936,439,46.9
+Plateaux,Oct.,5 à 14 ans,1016,599,289,48.2
+Plateaux,Oct.,15 ans et plus,1707,1007,301,29.9
+Plateaux,Nov.,Moins de 5 ans,1370,781,322,41.2
+Plateaux,Nov.,5 à 14 ans,1037,591,206,34.9
+Plateaux,Nov.,15 ans et plus,1725,983,267,27.2
+Plateaux,Déc.,Moins de 5 ans,1391,779,277,35.6
+Plateaux,Déc.,5 à 14 ans,938,525,180,34.3
+Plateaux,Déc.,15 ans et plus,1656,927,228,24.6
+Centrale,Janv.,Moins de 5 ans,727,396,139,35.1
+Centrale,Janv.,5 à 14 ans,475,259,73,28.2
+Centrale,Janv.,15 ans et plus,776,423,93,22.0
+Centrale,Févr.,Moins de 5 ans,604,326,112,34.4
+Centrale,Févr.,5 à 14 ans,490,265,78,29.4
+Centrale,Févr.,15 ans et plus,809,437,100,22.9
+Centrale,Mars,Moins de 5 ans,639,348,117,33.6
+Centrale,Mars,5 à 14 ans,472,257,72,28.0
+Centrale,Mars,15 ans et plus,798,435,87,20.0
+Centrale,Avr.,Moins de 5 ans,757,424,157,37.0
+Centrale,Avr.,5 à 14 ans,476,267,91,34.1
+Centrale,Avr.,15 ans et plus,839,470,112,23.8
+Centrale,Mai,Moins de 5 ans,728,420,207,49.3
+Centrale,Mai,5 à 14 ans,530,306,114,37.3
+Centrale,Mai,15 ans et plus,1030,595,145,24.4
+Centrale,Juin,Moins de 5 ans,778,459,209,45.5
+Centrale,Juin,5 à 14 ans,573,338,141,41.7
+Centrale,Juin,15 ans et plus,960,566,153,27.0
+Centrale,Juil.,Moins de 5 ans,786,468,231,49.4
+Centrale,Juil.,5 à 14 ans,526,313,125,39.9
+Centrale,Juil.,15 ans et plus,869,517,164,31.7
+Centrale,Août,Moins de 5 ans,857,510,214,42.0
+Centrale,Août,5 à 14 ans,576,343,137,39.9
+Centrale,Août,15 ans et plus,918,546,166,30.4
+Centrale,Sept.,Moins de 5 ans,846,510,269,52.7
+Centrale,Sept.,5 à 14 ans,575,346,155,44.8
+Centrale,Sept.,15 ans et plus,945,569,191,33.6
+Centrale,Oct.,Moins de 5 ans,804,478,220,46.0
+Centrale,Oct.,5 à 14 ans,548,326,131,40.2
+Centrale,Oct.,15 ans et plus,1012,602,176,29.2
+Centrale,Nov.,Moins de 5 ans,800,454,170,37.4
+Centrale,Nov.,5 à 14 ans,551,313,108,34.5
+Centrale,Nov.,15 ans et plus,943,535,137,25.6
+Centrale,Déc.,Moins de 5 ans,751,415,153,36.9
+Centrale,Déc.,5 à 14 ans,556,307,102,33.2
+Centrale,Déc.,15 ans et plus,814,450,104,23.1
+Kara,Janv.,Moins de 5 ans,755,404,135,33.4
+Kara,Janv.,5 à 14 ans,577,309,90,29.1
+Kara,Janv.,15 ans et plus,1019,545,110,20.2
+Kara,Févr.,Moins de 5 ans,765,405,127,31.4
+Kara,Févr.,5 à 14 ans,529,280,73,26.1
+Kara,Févr.,15 ans et plus,880,466,89,19.1
+Kara,Mars,Moins de 5 ans,796,422,121,28.7
+Kara,Mars,5 à 14 ans,549,291,78,26.8
+Kara,Mars,15 ans et plus,992,526,103,19.6
+Kara,Avr.,Moins de 5 ans,770,416,139,33.4
+Kara,Avr.,5 à 14 ans,598,323,96,29.7
+Kara,Avr.,15 ans et plus,933,504,100,19.8
+Kara,Mai,Moins de 5 ans,719,403,149,37.0
+Kara,Mai,5 à 14 ans,574,321,115,35.8
+Kara,Mai,15 ans et plus,1035,580,133,22.9
+Kara,Juin,Moins de 5 ans,971,563,244,43.3
+Kara,Juin,5 à 14 ans,673,390,142,36.4
+Kara,Juin,15 ans et plus,1021,592,178,30.1
+Kara,Juil.,Moins de 5 ans,951,571,296,51.8
+Kara,Juil.,5 à 14 ans,674,404,170,42.1
+Kara,Juil.,15 ans et plus,1222,733,229,31.2
+Kara,Août,Moins de 5 ans,1155,710,388,54.6
+Kara,Août,5 à 14 ans,792,487,228,46.8
+Kara,Août,15 ans et plus,1237,761,257,33.8
+Kara,Sept.,Moins de 5 ans,997,618,322,52.1
+Kara,Sept.,5 à 14 ans,784,486,252,51.9
+Kara,Sept.,15 ans et plus,1411,875,315,36.0
+Kara,Oct.,Moins de 5 ans,956,574,264,46.0
+Kara,Oct.,5 à 14 ans,628,377,163,43.2
+Kara,Oct.,15 ans et plus,1266,760,238,31.3
+Kara,Nov.,Moins de 5 ans,835,472,175,37.1
+Kara,Nov.,5 à 14 ans,592,334,104,31.1
+Kara,Nov.,15 ans et plus,1037,586,147,25.1
+Kara,Déc.,Moins de 5 ans,861,469,163,34.8
+Kara,Déc.,5 à 14 ans,559,305,90,29.5
+Kara,Déc.,15 ans et plus,968,528,129,24.4
+Savanes,Janv.,Moins de 5 ans,908,486,155,31.9
+Savanes,Janv.,5 à 14 ans,646,346,100,28.9
+Savanes,Janv.,15 ans et plus,1149,615,133,21.6
+Savanes,Févr.,Moins de 5 ans,877,465,139,29.9
+Savanes,Févr.,5 à 14 ans,657,348,100,28.7
+Savanes,Févr.,15 ans et plus,1054,559,120,21.5
+Savanes,Mars,Moins de 5 ans,920,488,156,32.0
+Savanes,Mars,5 à 14 ans,615,326,86,26.4
+Savanes,Mars,15 ans et plus,1094,580,114,19.7
+Savanes,Avr.,Moins de 5 ans,931,503,172,34.2
+Savanes,Avr.,5 à 14 ans,675,365,102,27.9
+Savanes,Avr.,15 ans et plus,1061,573,119,20.8
+Savanes,Mai,Moins de 5 ans,1047,586,216,36.9
+Savanes,Mai,5 à 14 ans,724,405,139,34.3
+Savanes,Mai,15 ans et plus,1279,716,165,23.0
+Savanes,Juin,Moins de 5 ans,1176,682,282,41.3
+Savanes,Juin,5 à 14 ans,799,463,180,38.9
+Savanes,Juin,15 ans et plus,1234,716,189,26.4
+Savanes,Juil.,Moins de 5 ans,1111,667,319,47.8
+Savanes,Juil.,5 à 14 ans,774,464,202,43.5
+Savanes,Juil.,15 ans et plus,1388,833,276,33.1
+Savanes,Août,Moins de 5 ans,1088,669,359,53.7
+Savanes,Août,5 à 14 ans,859,528,258,48.9
+Savanes,Août,15 ans et plus,1549,953,350,36.7
+Savanes,Sept.,Moins de 5 ans,1282,795,432,54.3
+Savanes,Sept.,5 à 14 ans,830,515,248,48.2
+Savanes,Sept.,15 ans et plus,1527,947,306,32.3
+Savanes,Oct.,Moins de 5 ans,1279,767,341,44.5
+Savanes,Oct.,5 à 14 ans,855,513,216,42.1
+Savanes,Oct.,15 ans et plus,1502,901,277,30.7
+Savanes,Nov.,Moins de 5 ans,937,529,210,39.7
+Savanes,Nov.,5 à 14 ans,757,428,145,33.9
+Savanes,Nov.,15 ans et plus,1235,698,164,23.5
+Savanes,Déc.,Moins de 5 ans,995,542,166,30.6
+Savanes,Déc.,5 à 14 ans,653,356,106,29.8
+Savanes,Déc.,15 ans et plus,1083,590,131,22.2

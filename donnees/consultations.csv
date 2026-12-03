@@ -1,0 +1,247 @@
+code,date,region,sexe,age,fievre,tdr_positif
+C0001,08/02/2026,Grand Lomé,F,3,oui,1
+C0002,14/12/2026,Grand Lomé,F,0,oui,0
+C0003,13/02/2026,Savanes,M,5,oui,1
+C0004,02/04/2026,Centrale,F,41,oui,1
+C0005,28/04/2026,Maritime,M,1,non,0
+C0006,08/04/2026,Centrale,M,11,oui,1
+C0007,11/06/2026,Grand Lomé,F,10,oui,0
+C0008,27/02/2026,Savanes,M,50,non,0
+C0009,22/04/2026,Grand Lomé,M,38,non,0
+C0010,15/05/2026,Maritime,M,1,non,0
+C0011,11/09/2026,Kara,F,21,oui,1
+C0012,09/03/2026,Kara,M,46,non,0
+C0013,20/08/2026,Savanes,M,4,oui,0
+C0014,13/01/2026,Savanes,M,12,oui,1
+C0015,07/01/2026,Plateaux,F,51,oui,0
+C0016,28/05/2026,Savanes,M,44,oui,1
+C0017,11/04/2026,Maritime,F,34,non,0
+C0018,02/09/2026,Maritime,F,33,oui,0
+C0019,10/04/2026,Kara,F,8,oui,0
+C0115,12/04/2026,Centrale,M,0,oui,1
+C0020,09/05/2026,Savanes,M,45,non,0
+C0021,13/07/2026,Plateaux,F,2,non,0
+C0022,08/06/2026,Maritime,M,9,oui,1
+C0023,26/08/2026,Savanes,M,2,oui,1
+C0024,19/01/2026,Savanes,M,11,oui,0
+C0025,04/04/2026,Plateaux,F,24,oui,1
+C0069,23/03/2026,Grand Lomé,M,,non,0
+C0026,10/09/2026,Grand Lomé,M,9,oui,0
+C0027,23/04/2026,Plateaux,F,8,oui,1
+C0028,16/07/2026,Grand Lomé,M,21,oui,1
+C0029,08/01/2026,Grand Lomé,M,2,non,0
+C0030,16/02/2026,Plateaux,F,12,oui,1
+C0031,19/12/2026,Savanes,M,2,oui,1
+C0032,28/06/2026,Savanes,M,11,oui,1
+C0033,26/12/2026,Grand Lomé,M,12,oui,0
+C0034,28/09/2026,Plateaux,F,2,oui,1
+C0035,25/07/2026,Grand Lomé,M,8,oui,0
+C0036,09/10/2026,Savanes,F,3,oui,1
+C0037,04/02/2026,Grand Lomé,M,9,oui,1
+C0038,02/09/2026,Kara,M,3,oui,1
+C0039,20/06/2026,Centrale,F,13,oui,1
+C0040,20/10/2026,Plateaux,M,4,oui,1
+C0041,05/10/2026,Plateaux,M,56,oui,0
+C0042,22/12/2026,Savanes,M,1,oui,1
+C0043,07/08/2026,Kara,F,1,oui,1
+C0044,19/05/2026,Plateaux,M,1,non,0
+C0045,02/03/2026,Maritime,M,0,oui,1
+C0046,10/04/2026,Centrale,M,10,oui,1
+C0047,12/02/2026,Savanes,F,25,oui,0
+C0048,20/07/2026,Plateaux,M,2,oui,0
+C0156,24/07/2026,Plateaux,M,5,oui,1
+C0049,21/06/2026,Savanes,F,42,non,0
+C0050,23/12/2026,Savanes,F,0,oui,1
+C0051,23/05/2026,Savanes,M,12,oui,1
+C0052,13/05/2026,Savanes,F,9,non,0
+C0053,19/10/2026,Plateaux,M,5,oui,1
+C0054,18/09/2026,Plateaux,F,14,oui,1
+C0055,13/09/2026,Grand Lomé,M,11,non,0
+C0056,08/04/2026,Grand Lomé,F,1,oui,0
+C0057,23/12/2026,Centrale,F,13,oui,0
+C0058,17/07/2026,Grand Lomé,M,44,oui,0
+C0059,10/07/2026,Centrale,M,7,oui,1
+C0060,16/03/2026,Maritime,F,31,oui,0
+C0061,17/08/2026,Maritime,F,21,oui,0
+C0062,03/10/2026,Grand Lomé,F,1,oui,1
+C0063,12/06/2026,Savanes,F,,non,0
+C0064,08/07/2026,Savanes,F,29,oui,0
+C0065,02/12/2026,Kara,M,53,oui,1
+C0066,19/10/2026,Savanes,M,4,oui,1
+C0067,13/05/2026,Grand Lomé,M,10,oui,0
+C0068,27/09/2026,Grand Lomé,F,0,non,0
+C0069,23/03/2026,Grand Lomé,M,,non,0
+C0070,17/05/2026,Grand Lomé,M,11,non,0
+C0071,28/06/2026,Grand Lomé,M,59,oui,0
+C0072,17/11/2026,Plateaux,M,44,oui,0
+C0073,14/12/2026,Savanes,F,10,oui,0
+C0074,10/10/2026,Centrale,M,,oui,0
+C0075,19/01/2026,Maritime,M,59,oui,1
+C0076,27/07/2026,Grand Lomé,F,11,non,0
+C0077,13/12/2026,Grand Lomé,F,0,non,0
+C0078,21/09/2026,Plateaux,F,3,oui,1
+C0079,01/06/2026,Plateaux,M,5,oui,1
+C0080,05/02/2026,Centrale,M,50,non,0
+C0081,06/12/2026,Centrale,M,56,oui,0
+C0082,10/03/2026,Centrale,F,50,non,0
+C0083,06/08/2026,Plateaux,M,12,non,0
+C0084,01/02/2026,Plateaux,F,1,oui,0
+C0085,22/01/2026,Maritime,F,2,oui,1
+C0086,09/08/2026,Grand Lomé,M,68,non,0
+C0087,07/05/2026,Savanes,F,10,oui,1
+C0088,09/05/2026,Maritime,F,33,oui,0
+C0089,26/04/2026,Maritime,F,0,oui,1
+C0090,14/01/2026,Plateaux,F,8,non,0
+C0091,16/07/2026,Centrale,M,44,oui,1
+C0092,15/03/2026,Grand Lomé,F,,oui,1
+C0093,23/09/2026,Maritime,F,49,oui,1
+C0094,09/11/2026,Plateaux,F,62,oui,0
+C0095,26/06/2026,Savanes,M,58,oui,1
+C0096,06/09/2026,Centrale,M,4,oui,1
+C0097,24/04/2026,Maritime,F,5,non,0
+C0098,10/02/2026,Grand Lomé,M,11,oui,1
+C0099,18/05/2026,Grand Lomé,F,8,non,0
+C0100,19/12/2026,Plateaux,F,12,oui,0
+C0101,28/09/2026,Grand Lomé,F,49,non,0
+C0102,23/02/2026,Maritime,F,8,oui,0
+C0103,18/02/2026,Grand Lomé,F,5,oui,0
+C0104,07/02/2026,Maritime,M,7,oui,1
+C0105,09/11/2026,Kara,M,43,non,0
+C0106,09/01/2026,Kara,F,44,oui,1
+C0107,01/07/2026,Savanes,F,13,non,0
+C0164,01/09/2026,Plateaux,F,53,non,0
+C0108,28/10/2026,Kara,M,2,non,0
+C0109,22/06/2026,Plateaux,F,10,oui,1
+C0110,21/05/2026,Savanes,M,45,non,0
+C0111,07/04/2026,Grand Lomé,M,67,oui,1
+C0112,27/02/2026,Savanes,M,3,oui,1
+C0113,15/03/2026,Savanes,F,3,oui,1
+C0114,05/06/2026,Savanes,M,10,oui,1
+C0115,12/04/2026,Centrale,M,0,oui,1
+C0116,01/12/2026,Kara,M,0,non,0
+C0117,01/08/2026,Savanes,M,26,non,0
+C0118,25/01/2026,Grand Lomé,M,1,oui,0
+C0119,15/07/2026,Plateaux,M,11,oui,1
+C0120,16/01/2026,Savanes,M,53,non,0
+C0121,05/01/2026,Savanes,M,5,oui,1
+C0122,17/11/2026,Savanes,F,12,oui,1
+C0123,08/08/2026,Grand Lomé,F,26,oui,1
+C0124,15/07/2026,Kara,F,8,oui,1
+C0125,05/11/2026,Plateaux,F,,oui,1
+C0126,06/01/2026,Savanes,M,59,oui,1
+C0127,07/02/2026,Savanes,M,7,oui,1
+C0128,22/01/2026,Savanes,M,12,oui,1
+C0129,09/11/2026,Centrale,M,22,oui,0
+C0130,27/01/2026,Centrale,M,23,oui,0
+C0235,20/08/2026,Maritime,M,4,oui,1
+C0131,23/07/2026,Kara,M,,oui,1
+C0132,28/12/2026,Plateaux,M,62,oui,1
+C0133,19/04/2026,Savanes,F,3,non,0
+C0134,27/10/2026,Savanes,M,62,oui,1
+C0135,22/07/2026,Plateaux,F,34,non,0
+C0136,16/09/2026,Maritime,F,13,oui,0
+C0137,26/03/2026,Maritime,F,2,non,0
+C0138,23/08/2026,Plateaux,M,0,non,0
+C0139,03/07/2026,Kara,F,61,non,0
+C0140,11/10/2026,Centrale,F,4,oui,1
+C0141,04/11/2026,Kara,F,13,oui,0
+C0142,26/02/2026,Savanes,F,7,non,0
+C0143,12/02/2026,Plateaux,M,5,oui,1
+C0144,18/12/2026,Grand Lomé,M,1,oui,0
+C0145,05/04/2026,Maritime,M,15,oui,1
+C0146,28/07/2026,Savanes,M,13,oui,0
+C0147,10/05/2026,Grand Lomé,M,3,oui,1
+C0148,20/10/2026,Grand Lomé,M,8,oui,1
+C0149,03/10/2026,Centrale,M,26,oui,1
+C0150,22/10/2026,Maritime,M,4,oui,1
+C0151,28/09/2026,Grand Lomé,M,9,non,0
+C0152,28/11/2026,Maritime,M,28,oui,1
+C0153,26/02/2026,Kara,M,0,non,0
+C0154,14/04/2026,Plateaux,F,10,oui,1
+C0155,10/09/2026,Plateaux,M,4,non,0
+C0156,24/07/2026,Plateaux,M,5,oui,1
+C0157,02/12/2026,Maritime,F,2,oui,0
+C0158,10/11/2026,Maritime,F,0,oui,1
+C0159,08/04/2026,Kara,F,4,non,0
+C0160,13/06/2026,Kara,M,14,non,0
+C0161,03/12/2026,Plateaux,M,10,oui,1
+C0162,17/08/2026,Maritime,F,2,oui,1
+C0163,19/08/2026,Savanes,F,4,oui,1
+C0164,01/09/2026,Plateaux,F,53,non,0
+C0165,14/08/2026,Kara,M,3,oui,1
+C0166,03/07/2026,Plateaux,M,1,oui,1
+C0167,05/01/2026,Plateaux,F,34,oui,0
+C0168,18/08/2026,Centrale,M,9,non,0
+C0169,12/08/2026,Maritime,F,14,oui,0
+C0170,06/05/2026,Savanes,M,2,non,0
+C0171,05/12/2026,Savanes,M,46,oui,1
+C0172,18/09/2026,Centrale,M,7,oui,1
+C0173,11/07/2026,Savanes,M,28,oui,0
+C0174,24/05/2026,Kara,F,0,oui,1
+C0175,05/09/2026,Kara,F,3,oui,1
+C0176,08/03/2026,Savanes,F,7,oui,0
+C0177,01/06/2026,Grand Lomé,F,13,non,0
+C0178,22/10/2026,Kara,F,3,non,0
+C0179,25/05/2026,Maritime,F,13,oui,1
+C0180,19/01/2026,Kara,M,10,oui,1
+C0181,21/10/2026,Plateaux,F,3,non,0
+C0182,18/10/2026,Plateaux,F,4,oui,1
+C0183,14/10/2026,Savanes,M,13,non,0
+C0184,09/01/2026,Plateaux,M,23,oui,0
+C0185,19/03/2026,Grand Lomé,M,21,oui,0
+C0186,21/01/2026,Maritime,M,19,non,0
+C0187,13/09/2026,Savanes,F,1,oui,0
+C0188,06/02/2026,Plateaux,F,45,non,0
+C0189,03/02/2026,Maritime,M,65,oui,1
+C0190,03/02/2026,Plateaux,M,54,oui,0
+C0191,27/11/2026,Plateaux,M,1,oui,1
+C0192,27/03/2026,Savanes,F,7,oui,1
+C0193,18/11/2026,Grand Lomé,M,67,oui,0
+C0171,05/12/2026,Savanes,M,46,oui,1
+C0194,23/10/2026,Maritime,M,66,oui,1
+C0195,24/12/2026,Grand Lomé,M,8,non,0
+C0196,09/09/2026,Plateaux,F,7,oui,0
+C0197,02/12/2026,Maritime,F,11,oui,1
+C0198,12/06/2026,Plateaux,F,14,non,0
+C0199,06/11/2026,Savanes,F,35,oui,1
+C0200,18/07/2026,Savanes,M,9,non,0
+C0201,16/06/2026,Grand Lomé,M,4,oui,1
+C0202,19/03/2026,Savanes,F,43,oui,1
+C0203,08/05/2026,Maritime,M,0,oui,1
+C0204,23/03/2026,Kara,M,2,oui,1
+C0205,15/02/2026,Centrale,F,42,oui,1
+C0206,05/09/2026,Grand Lomé,M,14,non,0
+C0207,05/11/2026,Plateaux,F,1,oui,1
+C0208,17/06/2026,Centrale,M,1,oui,1
+C0209,18/07/2026,Savanes,M,1,oui,1
+C0210,20/06/2026,Savanes,M,59,non,0
+C0211,05/09/2026,Savanes,M,33,oui,1
+C0212,06/02/2026,Grand Lomé,F,25,non,0
+C0213,08/03/2026,Kara,F,5,non,0
+C0214,23/02/2026,Centrale,F,2,oui,1
+C0215,17/09/2026,Plateaux,M,13,oui,1
+C0216,04/02/2026,Plateaux,M,,oui,0
+C0217,16/02/2026,Centrale,M,63,oui,1
+C0218,16/02/2026,Kara,M,67,oui,0
+C0219,13/06/2026,Savanes,M,13,oui,1
+C0220,05/11/2026,Plateaux,M,48,non,0
+C0221,13/05/2026,Centrale,F,5,oui,1
+C0222,18/11/2026,Maritime,F,4,non,0
+C0223,15/04/2026,Grand Lomé,M,59,oui,0
+C0224,22/02/2026,Grand Lomé,M,,non,0
+C0225,07/07/2026,Savanes,M,12,non,0
+C0226,11/05/2026,Maritime,M,4,oui,1
+C0227,03/09/2026,Grand Lomé,F,10,oui,0
+C0228,24/04/2026,Centrale,F,2,oui,1
+C0229,23/03/2026,Grand Lomé,M,,oui,1
+C0230,28/01/2026,Savanes,M,1,non,0
+C0231,28/05/2026,Maritime,F,19,non,0
+C0232,20/09/2026,Savanes,M,2,oui,0
+C0233,05/07/2026,Savanes,F,4,non,0
+C0234,08/05/2026,Maritime,M,56,non,0
+C0235,20/08/2026,Maritime,M,4,oui,1
+C0236,20/09/2026,Kara,F,3,non,0
+C0237,26/04/2026,Kara,M,4,oui,1
+C0238,19/08/2026,Plateaux,M,43,non,0
+C0239,05/05/2026,Grand Lomé,F,,oui,1
+C0240,06/02/2026,Plateaux,M,0,oui,0

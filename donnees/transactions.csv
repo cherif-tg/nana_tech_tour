@@ -1,0 +1,13 @@
+id,date,heure,type,montant,region,nouveau_dest
+TX01,02/12/2026,7,Transfert,15000,Grand Lomé,non
+TX02,02/12/2026,8,Retrait,50000,Kara,non
+TX03,02/12/2026,9,Paiement,3500, plateaux,non
+TX04,02/12/2026,11,Dépôt,100000,Savanes,non
+TX05,02/12/2026,13,Crédit,1000,Centrale,non
+TX06,02/12/2026,2,Transfert,450000,Maritime,oui
+TX07,02/12/2026,14,Retrait,,Kara ,non
+TX08,02/12/2026,3,Transfert,320000,Grand Lomé,oui
+TX09,02/12/2026,16,Paiement,7500,PLATEAUX,non
+TX10,02/12/2026,18,Dépôt,25000,Maritime,non
+TX11,02/12/2026,4,Retrait,280000,savanes,oui
+TX12,02/12/2026,20,Transfert,12000,Grand Lomé,non

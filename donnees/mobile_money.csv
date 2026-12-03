@@ -1,0 +1,433 @@
+region,mois,type,nb,volume,montant_moyen,fraudes
+Grand Lomé,Janv.,Transfert,1280,27380,21391,3
+Grand Lomé,Janv.,Retrait,885,26467,29906,1
+Grand Lomé,Janv.,Dépôt,676,24376,36060,0
+Grand Lomé,Janv.,Paiement marchand,362,2693,7440,0
+Grand Lomé,Janv.,Achat de crédit,364,424,1164,0
+Grand Lomé,Janv.,Paiement de facture,142,2498,17593,0
+Grand Lomé,Févr.,Transfert,1334,24822,18607,2
+Grand Lomé,Févr.,Retrait,862,24173,28043,1
+Grand Lomé,Févr.,Dépôt,678,24517,36160,0
+Grand Lomé,Févr.,Paiement marchand,379,2851,7524,0
+Grand Lomé,Févr.,Achat de crédit,381,460,1207,0
+Grand Lomé,Févr.,Paiement de facture,144,2601,18060,0
+Grand Lomé,Mars,Transfert,1246,26501,21269,3
+Grand Lomé,Mars,Retrait,983,28862,29361,1
+Grand Lomé,Mars,Dépôt,762,27419,35983,0
+Grand Lomé,Mars,Paiement marchand,400,3156,7891,0
+Grand Lomé,Mars,Achat de crédit,402,457,1137,0
+Grand Lomé,Mars,Paiement de facture,149,2376,15945,0
+Grand Lomé,Avr.,Transfert,1318,28248,21432,1
+Grand Lomé,Avr.,Retrait,997,28921,29008,1
+Grand Lomé,Avr.,Dépôt,713,25346,35548,0
+Grand Lomé,Avr.,Paiement marchand,433,3376,7796,0
+Grand Lomé,Avr.,Achat de crédit,402,460,1144,0
+Grand Lomé,Avr.,Paiement de facture,161,2828,17565,0
+Grand Lomé,Mai,Transfert,1418,28745,20272,2
+Grand Lomé,Mai,Retrait,924,25776,27896,1
+Grand Lomé,Mai,Dépôt,792,26201,33083,0
+Grand Lomé,Mai,Paiement marchand,418,3142,7518,0
+Grand Lomé,Mai,Achat de crédit,393,420,1069,0
+Grand Lomé,Mai,Paiement de facture,154,2545,16524,0
+Grand Lomé,Juin,Transfert,1365,26551,19451,3
+Grand Lomé,Juin,Retrait,1050,28432,27078,2
+Grand Lomé,Juin,Dépôt,722,26944,37319,0
+Grand Lomé,Juin,Paiement marchand,422,3233,7661,0
+Grand Lomé,Juin,Achat de crédit,436,532,1221,0
+Grand Lomé,Juin,Paiement de facture,160,2903,18145,0
+Grand Lomé,Juil.,Transfert,1423,32201,22629,3
+Grand Lomé,Juil.,Retrait,1009,30112,29844,2
+Grand Lomé,Juil.,Dépôt,760,28602,37634,0
+Grand Lomé,Juil.,Paiement marchand,430,2969,6904,0
+Grand Lomé,Juil.,Achat de crédit,395,468,1185,0
+Grand Lomé,Juil.,Paiement de facture,174,3239,18614,0
+Grand Lomé,Août,Transfert,1404,28859,20555,3
+Grand Lomé,Août,Retrait,1114,32516,29189,2
+Grand Lomé,Août,Dépôt,813,30397,37388,0
+Grand Lomé,Août,Paiement marchand,430,3173,7379,0
+Grand Lomé,Août,Achat de crédit,432,498,1153,0
+Grand Lomé,Août,Paiement de facture,179,3034,16949,0
+Grand Lomé,Sept.,Transfert,1638,32164,19636,3
+Grand Lomé,Sept.,Retrait,1154,31798,27555,2
+Grand Lomé,Sept.,Dépôt,884,31387,35505,0
+Grand Lomé,Sept.,Paiement marchand,493,3545,7191,0
+Grand Lomé,Sept.,Achat de crédit,426,468,1098,0
+Grand Lomé,Sept.,Paiement de facture,187,3551,18992,0
+Grand Lomé,Oct.,Transfert,1484,28235,19026,3
+Grand Lomé,Oct.,Retrait,967,26852,27768,1
+Grand Lomé,Oct.,Dépôt,811,29064,35837,0
+Grand Lomé,Oct.,Paiement marchand,414,3129,7557,0
+Grand Lomé,Oct.,Achat de crédit,433,494,1142,0
+Grand Lomé,Oct.,Paiement de facture,167,2936,17581,0
+Grand Lomé,Nov.,Transfert,1592,34253,21516,3
+Grand Lomé,Nov.,Retrait,1037,29157,28117,1
+Grand Lomé,Nov.,Dépôt,812,29324,36113,0
+Grand Lomé,Nov.,Paiement marchand,453,3340,7373,0
+Grand Lomé,Nov.,Achat de crédit,479,534,1114,0
+Grand Lomé,Nov.,Paiement de facture,193,3076,15936,0
+Grand Lomé,Déc.,Transfert,1867,38349,20540,3
+Grand Lomé,Déc.,Retrait,1281,35857,27992,2
+Grand Lomé,Déc.,Dépôt,997,34002,34105,0
+Grand Lomé,Déc.,Paiement marchand,545,3879,7118,0
+Grand Lomé,Déc.,Achat de crédit,515,560,1087,0
+Grand Lomé,Déc.,Paiement de facture,234,3658,15633,0
+Maritime,Janv.,Transfert,403,7390,18338,1
+Maritime,Janv.,Retrait,271,6564,24222,0
+Maritime,Janv.,Dépôt,211,6481,30717,0
+Maritime,Janv.,Paiement marchand,114,719,6304,0
+Maritime,Janv.,Achat de crédit,118,109,925,0
+Maritime,Janv.,Paiement de facture,45,695,15444,0
+Maritime,Févr.,Transfert,423,7481,17687,1
+Maritime,Févr.,Retrait,289,7411,25642,0
+Maritime,Févr.,Dépôt,219,6100,27853,0
+Maritime,Févr.,Paiement marchand,120,750,6249,0
+Maritime,Févr.,Achat de crédit,123,120,974,0
+Maritime,Févr.,Paiement de facture,48,676,14079,0
+Maritime,Mars,Transfert,456,7594,16654,1
+Maritime,Mars,Retrait,316,8135,25742,1
+Maritime,Mars,Dépôt,228,7586,33271,0
+Maritime,Mars,Paiement marchand,133,897,6742,0
+Maritime,Mars,Achat de crédit,128,131,1025,0
+Maritime,Mars,Paiement de facture,50,749,14976,0
+Maritime,Avr.,Transfert,446,8487,19030,1
+Maritime,Avr.,Retrait,320,8361,26128,0
+Maritime,Avr.,Dépôt,235,6958,29611,0
+Maritime,Avr.,Paiement marchand,137,953,6955,0
+Maritime,Avr.,Achat de crédit,129,131,1015,0
+Maritime,Avr.,Paiement de facture,54,865,16024,0
+Maritime,Mai,Transfert,481,8813,18322,1
+Maritime,Mai,Retrait,326,8250,25308,0
+Maritime,Mai,Dépôt,241,6869,28500,0
+Maritime,Mai,Paiement marchand,135,907,6718,0
+Maritime,Mai,Achat de crédit,142,142,998,0
+Maritime,Mai,Paiement de facture,54,805,14898,0
+Maritime,Juin,Transfert,444,7662,17256,1
+Maritime,Juin,Retrait,312,8236,26397,0
+Maritime,Juin,Dépôt,242,7248,29949,0
+Maritime,Juin,Paiement marchand,133,908,6827,0
+Maritime,Juin,Achat de crédit,143,154,1077,0
+Maritime,Juin,Paiement de facture,53,693,13069,0
+Maritime,Juil.,Transfert,485,8394,17308,1
+Maritime,Juil.,Retrait,335,8220,24537,0
+Maritime,Juil.,Dépôt,243,7528,30979,0
+Maritime,Juil.,Paiement marchand,149,910,6105,0
+Maritime,Juil.,Achat de crédit,138,138,998,0
+Maritime,Juil.,Paiement de facture,55,838,15238,0
+Maritime,Août,Transfert,484,8346,17243,1
+Maritime,Août,Retrait,356,8460,23765,1
+Maritime,Août,Dépôt,272,7967,29289,0
+Maritime,Août,Paiement marchand,150,962,6414,0
+Maritime,Août,Achat de crédit,150,155,1035,0
+Maritime,Août,Paiement de facture,61,980,16067,0
+Maritime,Sept.,Transfert,539,10108,18754,1
+Maritime,Sept.,Retrait,379,9166,24185,1
+Maritime,Sept.,Dépôt,282,7987,28324,0
+Maritime,Sept.,Paiement marchand,165,1063,6445,0
+Maritime,Sept.,Achat de crédit,157,164,1045,0
+Maritime,Sept.,Paiement de facture,62,919,14816,0
+Maritime,Oct.,Transfert,527,10065,19098,1
+Maritime,Oct.,Retrait,361,9005,24944,0
+Maritime,Oct.,Dépôt,263,8420,32015,0
+Maritime,Oct.,Paiement marchand,148,990,6687,0
+Maritime,Oct.,Achat de crédit,146,143,982,0
+Maritime,Oct.,Paiement de facture,58,956,16482,0
+Maritime,Nov.,Transfert,508,9444,18590,1
+Maritime,Nov.,Retrait,323,7872,24371,0
+Maritime,Nov.,Dépôt,281,8705,30980,0
+Maritime,Nov.,Paiement marchand,145,996,6867,0
+Maritime,Nov.,Achat de crédit,164,156,954,0
+Maritime,Nov.,Paiement de facture,63,887,14086,0
+Maritime,Déc.,Transfert,644,11918,18506,1
+Maritime,Déc.,Retrait,450,11397,25328,1
+Maritime,Déc.,Dépôt,360,11062,30727,0
+Maritime,Déc.,Paiement marchand,184,1130,6144,0
+Maritime,Déc.,Achat de crédit,178,177,993,0
+Maritime,Déc.,Paiement de facture,76,1071,14088,0
+Plateaux,Janv.,Transfert,388,7608,19608,1
+Plateaux,Janv.,Retrait,253,6751,26684,0
+Plateaux,Janv.,Dépôt,185,4963,26825,0
+Plateaux,Janv.,Paiement marchand,111,739,6654,0
+Plateaux,Janv.,Achat de crédit,111,110,994,0
+Plateaux,Janv.,Paiement de facture,46,678,14736,0
+Plateaux,Févr.,Transfert,412,7709,18712,1
+Plateaux,Févr.,Retrait,277,6708,24218,0
+Plateaux,Févr.,Dépôt,206,5784,28079,0
+Plateaux,Févr.,Paiement marchand,122,787,6450,0
+Plateaux,Févr.,Achat de crédit,119,123,1032,0
+Plateaux,Févr.,Paiement de facture,47,700,14897,0
+Plateaux,Mars,Transfert,448,7157,15976,1
+Plateaux,Mars,Retrait,308,7553,24523,0
+Plateaux,Mars,Dépôt,209,5816,27828,0
+Plateaux,Mars,Paiement marchand,125,771,6170,0
+Plateaux,Mars,Achat de crédit,114,125,1096,0
+Plateaux,Mars,Paiement de facture,47,753,16032,0
+Plateaux,Avr.,Transfert,445,8490,19079,1
+Plateaux,Avr.,Retrait,323,8293,25676,0
+Plateaux,Avr.,Dépôt,223,6595,29576,0
+Plateaux,Avr.,Paiement marchand,132,860,6518,0
+Plateaux,Avr.,Achat de crédit,120,119,991,0
+Plateaux,Avr.,Paiement de facture,48,695,14488,0
+Plateaux,Mai,Transfert,424,8023,18922,1
+Plateaux,Mai,Retrait,285,7860,27578,0
+Plateaux,Mai,Dépôt,223,6268,28109,0
+Plateaux,Mai,Paiement marchand,120,838,6980,0
+Plateaux,Mai,Achat de crédit,123,127,1036,0
+Plateaux,Mai,Paiement de facture,52,775,14898,0
+Plateaux,Juin,Transfert,416,8043,19335,1
+Plateaux,Juin,Retrait,320,7756,24237,0
+Plateaux,Juin,Dépôt,232,6325,27264,0
+Plateaux,Juin,Paiement marchand,135,884,6550,0
+Plateaux,Juin,Achat de crédit,125,119,949,0
+Plateaux,Juin,Paiement de facture,49,704,14360,0
+Plateaux,Juil.,Transfert,451,8342,18497,1
+Plateaux,Juil.,Retrait,305,7073,23189,0
+Plateaux,Juil.,Dépôt,229,6598,28812,0
+Plateaux,Juil.,Paiement marchand,133,879,6612,0
+Plateaux,Juil.,Achat de crédit,127,122,960,0
+Plateaux,Juil.,Paiement de facture,52,774,14878,0
+Plateaux,Août,Transfert,465,7845,16871,1
+Plateaux,Août,Retrait,320,7541,23566,1
+Plateaux,Août,Dépôt,236,7011,29708,0
+Plateaux,Août,Paiement marchand,134,850,6346,0
+Plateaux,Août,Achat de crédit,135,130,966,0
+Plateaux,Août,Paiement de facture,58,781,13459,0
+Plateaux,Sept.,Transfert,490,8881,18124,1
+Plateaux,Sept.,Retrait,344,9309,27062,0
+Plateaux,Sept.,Dépôt,256,8110,31679,0
+Plateaux,Sept.,Paiement marchand,141,910,6453,0
+Plateaux,Sept.,Achat de crédit,138,141,1020,0
+Plateaux,Sept.,Paiement de facture,62,849,13699,0
+Plateaux,Oct.,Transfert,488,8201,16805,1
+Plateaux,Oct.,Retrait,336,8915,26533,0
+Plateaux,Oct.,Dépôt,257,6949,27038,0
+Plateaux,Oct.,Paiement marchand,134,842,6280,0
+Plateaux,Oct.,Achat de crédit,138,145,1048,0
+Plateaux,Oct.,Paiement de facture,54,718,13297,0
+Plateaux,Nov.,Transfert,504,9148,18152,2
+Plateaux,Nov.,Retrait,356,8597,24148,0
+Plateaux,Nov.,Dépôt,259,7578,29259,0
+Plateaux,Nov.,Paiement marchand,149,1022,6857,0
+Plateaux,Nov.,Achat de crédit,143,148,1036,0
+Plateaux,Nov.,Paiement de facture,55,731,13289,0
+Plateaux,Déc.,Transfert,566,9903,17496,1
+Plateaux,Déc.,Retrait,392,9915,25294,0
+Plateaux,Déc.,Dépôt,328,9825,29954,0
+Plateaux,Déc.,Paiement marchand,174,1225,7043,0
+Plateaux,Déc.,Achat de crédit,164,163,991,0
+Plateaux,Déc.,Paiement de facture,65,965,14841,0
+Centrale,Janv.,Transfert,269,5400,20073,0
+Centrale,Janv.,Retrait,192,5074,26425,0
+Centrale,Janv.,Dépôt,136,4040,29702,0
+Centrale,Janv.,Paiement marchand,74,493,6658,0
+Centrale,Janv.,Achat de crédit,80,77,959,0
+Centrale,Janv.,Paiement de facture,32,495,15465,0
+Centrale,Févr.,Transfert,254,4704,18518,0
+Centrale,Févr.,Retrait,192,4631,24122,0
+Centrale,Févr.,Dépôt,139,4326,31121,0
+Centrale,Févr.,Paiement marchand,79,538,6815,0
+Centrale,Févr.,Achat de crédit,78,79,1008,0
+Centrale,Févr.,Paiement de facture,33,494,14961,0
+Centrale,Mars,Transfert,286,5416,18937,1
+Centrale,Mars,Retrait,186,4625,24867,0
+Centrale,Mars,Dépôt,150,4429,29529,0
+Centrale,Mars,Paiement marchand,90,620,6884,0
+Centrale,Mars,Achat de crédit,84,90,1066,0
+Centrale,Mars,Paiement de facture,35,529,15107,0
+Centrale,Avr.,Transfert,309,5499,17797,1
+Centrale,Avr.,Retrait,219,5345,24404,0
+Centrale,Avr.,Dépôt,163,4871,29884,0
+Centrale,Avr.,Paiement marchand,85,555,6528,0
+Centrale,Avr.,Achat de crédit,91,98,1074,0
+Centrale,Avr.,Paiement de facture,35,533,15215,0
+Centrale,Mai,Transfert,297,5826,19618,1
+Centrale,Mai,Retrait,204,4925,24145,0
+Centrale,Mai,Dépôt,162,4927,30416,0
+Centrale,Mai,Paiement marchand,83,543,6543,0
+Centrale,Mai,Achat de crédit,88,90,1021,0
+Centrale,Mai,Paiement de facture,32,477,14897,0
+Centrale,Juin,Transfert,319,6180,19374,1
+Centrale,Juin,Retrait,211,5492,26027,0
+Centrale,Juin,Dépôt,157,4584,29199,0
+Centrale,Juin,Paiement marchand,80,551,6892,0
+Centrale,Juin,Achat de crédit,85,89,1046,0
+Centrale,Juin,Paiement de facture,34,517,15197,0
+Centrale,Juil.,Transfert,319,6009,18837,1
+Centrale,Juil.,Retrait,221,5813,26301,0
+Centrale,Juil.,Dépôt,169,4604,27241,0
+Centrale,Juil.,Paiement marchand,84,610,7266,0
+Centrale,Juil.,Achat de crédit,80,76,950,0
+Centrale,Juil.,Paiement de facture,37,558,15075,0
+Centrale,Août,Transfert,309,5548,17953,1
+Centrale,Août,Retrait,234,5466,23358,0
+Centrale,Août,Dépôt,165,5081,30794,0
+Centrale,Août,Paiement marchand,99,644,6502,0
+Centrale,Août,Achat de crédit,92,100,1087,0
+Centrale,Août,Paiement de facture,35,513,14657,0
+Centrale,Sept.,Transfert,347,6668,19217,1
+Centrale,Sept.,Retrait,248,6305,25423,0
+Centrale,Sept.,Dépôt,173,5234,30254,0
+Centrale,Sept.,Paiement marchand,96,636,6629,0
+Centrale,Sept.,Achat de crédit,96,90,935,0
+Centrale,Sept.,Paiement de facture,42,553,13173,0
+Centrale,Oct.,Transfert,335,6091,18183,1
+Centrale,Oct.,Retrait,228,5627,24679,0
+Centrale,Oct.,Dépôt,174,5085,29224,0
+Centrale,Oct.,Paiement marchand,97,607,6263,0
+Centrale,Oct.,Achat de crédit,89,89,998,0
+Centrale,Oct.,Paiement de facture,36,540,14986,0
+Centrale,Nov.,Transfert,317,5495,17334,1
+Centrale,Nov.,Retrait,220,5493,24969,0
+Centrale,Nov.,Dépôt,172,5606,32594,0
+Centrale,Nov.,Paiement marchand,96,661,6890,0
+Centrale,Nov.,Achat de crédit,103,88,855,0
+Centrale,Nov.,Paiement de facture,41,618,15073,0
+Centrale,Déc.,Transfert,388,7198,18553,1
+Centrale,Déc.,Retrait,289,6616,22893,0
+Centrale,Déc.,Dépôt,224,7025,31361,0
+Centrale,Déc.,Paiement marchand,117,739,6316,0
+Centrale,Déc.,Achat de crédit,121,117,964,0
+Centrale,Déc.,Paiement de facture,49,698,14254,0
+Kara,Janv.,Transfert,289,5198,17984,0
+Kara,Janv.,Retrait,194,4710,24276,0
+Kara,Janv.,Dépôt,151,4336,28714,0
+Kara,Janv.,Paiement marchand,85,543,6392,0
+Kara,Janv.,Achat de crédit,86,80,925,0
+Kara,Janv.,Paiement de facture,33,519,15733,0
+Kara,Févr.,Transfert,317,6530,20600,1
+Kara,Févr.,Retrait,217,5604,25825,0
+Kara,Févr.,Dépôt,167,5717,34235,0
+Kara,Févr.,Paiement marchand,87,516,5933,0
+Kara,Févr.,Achat de crédit,87,86,985,0
+Kara,Févr.,Paiement de facture,34,520,15295,0
+Kara,Mars,Transfert,312,5671,18175,1
+Kara,Mars,Retrait,221,5405,24457,0
+Kara,Mars,Dépôt,170,4803,28255,0
+Kara,Mars,Paiement marchand,95,624,6568,0
+Kara,Mars,Achat de crédit,95,90,944,0
+Kara,Mars,Paiement de facture,37,565,15271,0
+Kara,Avr.,Transfert,304,5343,17576,1
+Kara,Avr.,Retrait,228,5689,24952,0
+Kara,Avr.,Dépôt,187,5038,26939,0
+Kara,Avr.,Paiement marchand,98,660,6738,0
+Kara,Avr.,Achat de crédit,97,103,1067,0
+Kara,Avr.,Paiement de facture,39,570,14619,0
+Kara,Mai,Transfert,306,6102,19940,0
+Kara,Mai,Retrait,228,5584,24492,0
+Kara,Mai,Dépôt,184,5320,28911,0
+Kara,Mai,Paiement marchand,94,596,6337,0
+Kara,Mai,Achat de crédit,92,95,1036,0
+Kara,Mai,Paiement de facture,40,553,13833,0
+Kara,Juin,Transfert,332,6363,19165,0
+Kara,Juin,Retrait,241,5491,22784,0
+Kara,Juin,Dépôt,165,4925,29847,0
+Kara,Juin,Paiement marchand,95,618,6501,0
+Kara,Juin,Achat de crédit,87,84,968,0
+Kara,Juin,Paiement de facture,38,566,14899,0
+Kara,Juil.,Transfert,310,5145,16597,1
+Kara,Juil.,Retrait,247,6431,26037,0
+Kara,Juil.,Dépôt,190,5606,29504,0
+Kara,Juil.,Paiement marchand,98,641,6546,0
+Kara,Juil.,Achat de crédit,95,97,1017,0
+Kara,Juil.,Paiement de facture,40,551,13765,0
+Kara,Août,Transfert,361,6614,18321,1
+Kara,Août,Retrait,249,5948,23887,0
+Kara,Août,Dépôt,183,5848,31954,0
+Kara,Août,Paiement marchand,103,759,7366,0
+Kara,Août,Achat de crédit,99,107,1084,0
+Kara,Août,Paiement de facture,43,680,15806,0
+Kara,Sept.,Transfert,391,6961,17803,1
+Kara,Sept.,Retrait,274,7284,26583,0
+Kara,Sept.,Dépôt,208,6269,30138,0
+Kara,Sept.,Paiement marchand,116,766,6604,0
+Kara,Sept.,Achat de crédit,118,119,1009,0
+Kara,Sept.,Paiement de facture,47,635,13503,0
+Kara,Oct.,Transfert,347,6323,18222,1
+Kara,Oct.,Retrait,249,6559,26341,0
+Kara,Oct.,Dépôt,182,5579,30654,0
+Kara,Oct.,Paiement marchand,111,682,6146,0
+Kara,Oct.,Achat de crédit,104,109,1050,0
+Kara,Oct.,Paiement de facture,43,671,15608,0
+Kara,Nov.,Transfert,374,6814,18220,1
+Kara,Nov.,Retrait,264,6928,26243,0
+Kara,Nov.,Dépôt,189,5411,28632,0
+Kara,Nov.,Paiement marchand,117,745,6367,0
+Kara,Nov.,Achat de crédit,110,108,984,0
+Kara,Nov.,Paiement de facture,45,708,15723,0
+Kara,Déc.,Transfert,471,8099,17195,1
+Kara,Déc.,Retrait,331,8183,24723,0
+Kara,Déc.,Dépôt,232,7393,31866,0
+Kara,Déc.,Paiement marchand,135,814,6031,0
+Kara,Déc.,Achat de crédit,132,140,1062,0
+Kara,Déc.,Paiement de facture,53,830,15660,0
+Savanes,Janv.,Transfert,340,5659,16643,1
+Savanes,Janv.,Retrait,239,6286,26301,0
+Savanes,Janv.,Dépôt,192,5515,28725,0
+Savanes,Janv.,Paiement marchand,98,643,6557,0
+Savanes,Janv.,Achat de crédit,103,106,1032,0
+Savanes,Janv.,Paiement de facture,41,592,14432,0
+Savanes,Févr.,Transfert,357,6137,17190,1
+Savanes,Févr.,Retrait,260,6691,25735,0
+Savanes,Févr.,Dépôt,194,5457,28130,0
+Savanes,Févr.,Paiement marchand,106,682,6431,0
+Savanes,Févr.,Achat de crédit,115,119,1034,0
+Savanes,Févr.,Paiement de facture,41,584,14250,0
+Savanes,Mars,Transfert,370,6583,17792,1
+Savanes,Mars,Retrait,272,6478,23817,0
+Savanes,Mars,Dépôt,203,5770,28423,0
+Savanes,Mars,Paiement marchand,107,758,7084,0
+Savanes,Mars,Achat de crédit,104,99,947,0
+Savanes,Mars,Paiement de facture,46,660,14350,0
+Savanes,Avr.,Transfert,407,7032,17278,1
+Savanes,Avr.,Retrait,276,7049,25541,0
+Savanes,Avr.,Dépôt,210,5835,27786,0
+Savanes,Avr.,Paiement marchand,121,827,6831,0
+Savanes,Avr.,Achat de crédit,112,111,993,0
+Savanes,Avr.,Paiement de facture,47,743,15805,0
+Savanes,Mai,Transfert,405,6625,16359,1
+Savanes,Mai,Retrait,267,6864,25706,0
+Savanes,Mai,Dépôt,206,6183,30016,0
+Savanes,Mai,Paiement marchand,99,584,5898,0
+Savanes,Mai,Achat de crédit,114,115,1007,0
+Savanes,Mai,Paiement de facture,46,685,14887,0
+Savanes,Juin,Transfert,387,7538,19479,1
+Savanes,Juin,Retrait,277,6686,24139,0
+Savanes,Juin,Dépôt,205,6357,31009,0
+Savanes,Juin,Paiement marchand,112,774,6915,0
+Savanes,Juin,Achat de crédit,117,113,962,0
+Savanes,Juin,Paiement de facture,48,711,14807,0
+Savanes,Juil.,Transfert,398,6862,17242,1
+Savanes,Juil.,Retrait,289,7258,25115,0
+Savanes,Juil.,Dépôt,223,7000,31388,0
+Savanes,Juil.,Paiement marchand,113,747,6607,0
+Savanes,Juil.,Achat de crédit,115,116,1010,0
+Savanes,Juil.,Paiement de facture,47,731,15550,0
+Savanes,Août,Transfert,409,7287,17816,1
+Savanes,Août,Retrait,320,7967,24896,0
+Savanes,Août,Dépôt,218,6779,31096,0
+Savanes,Août,Paiement marchand,117,696,5947,0
+Savanes,Août,Achat de crédit,125,129,1031,0
+Savanes,Août,Paiement de facture,52,801,15404,0
+Savanes,Sept.,Transfert,435,7991,18370,1
+Savanes,Sept.,Retrait,349,8245,23625,0
+Savanes,Sept.,Dépôt,259,7499,28952,0
+Savanes,Sept.,Paiement marchand,143,874,6109,0
+Savanes,Sept.,Achat de crédit,130,123,946,0
+Savanes,Sept.,Paiement de facture,56,812,14500,0
+Savanes,Oct.,Transfert,417,7737,18553,1
+Savanes,Oct.,Retrait,305,7331,24036,0
+Savanes,Oct.,Dépôt,226,6530,28892,0
+Savanes,Oct.,Paiement marchand,135,853,6315,0
+Savanes,Oct.,Achat de crédit,128,117,915,0
+Savanes,Oct.,Paiement de facture,49,711,14520,0
+Savanes,Nov.,Transfert,448,9127,20373,1
+Savanes,Nov.,Retrait,314,7500,23884,0
+Savanes,Nov.,Dépôt,257,7552,29383,0
+Savanes,Nov.,Paiement marchand,126,837,6646,0
+Savanes,Nov.,Achat de crédit,126,128,1019,0
+Savanes,Nov.,Paiement de facture,52,786,15115,0
+Savanes,Déc.,Transfert,574,11047,19245,1
+Savanes,Déc.,Retrait,371,8853,23863,0
+Savanes,Déc.,Dépôt,306,8624,28183,0
+Savanes,Déc.,Paiement marchand,157,1034,6585,0
+Savanes,Déc.,Achat de crédit,155,154,996,0
+Savanes,Déc.,Paiement de facture,63,950,15082,0

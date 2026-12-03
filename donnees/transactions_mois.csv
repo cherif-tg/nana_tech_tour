@@ -1,0 +1,609 @@
+id,date,heure,type,montant,region,nouveau_dest
+TM0032,01/11/2026,1,Transfert,22900,Plateaux,non
+TM0049,01/11/2026,7,Achat de crédit,2600,Grand Lomé,non
+TM0267,01/11/2026,7,Paiement de facture,20500,Grand Lomé,non
+TM0096,01/11/2026,8,Paiement marchand,9500,Grand Lomé,non
+TM0115,01/11/2026,9,Transfert,8700,Grand Lomé,non
+TM0182,01/11/2026,9,Dépôt,26000,Kara,oui
+TM0021,01/11/2026,11,Dépôt,43700,Plateaux,non
+TM0533,01/11/2026,11,Retrait,2400,Grand Lomé,non
+TM0600,01/11/2026,11,Dépôt,31300,Plateaux,non
+TM0299,01/11/2026,12,Paiement de facture,2300,Plateaux,non
+TM0476,01/11/2026,12,Dépôt,19100,Kara,non
+TM0463,01/11/2026,13,Transfert,19400,Centrale,non
+TM0446,01/11/2026,15,Transfert,24100,Kara,non
+TM0404,01/11/2026,16,Retrait,12500,Grand Lomé,non
+TM0447,01/11/2026,16,Paiement de facture,42900,Grand Lomé,oui
+TM0317,01/11/2026,17,Transfert,15000,Maritime,non
+TM0365,01/11/2026,17,Achat de crédit,118600,Centrale,non
+TM0455,01/11/2026,19,Retrait,14700,Kara,oui
+TM0527,01/11/2026,23,Transfert,15500,Kara,non
+TM0390,02/11/2026,0,Achat de crédit,15100,Grand Lomé,non
+TM0477,02/11/2026,0,Dépôt,4500,Grand Lomé,non
+TM0310,02/11/2026,2,Dépôt,14800,Grand Lomé,non
+TM0491,02/11/2026,2,Transfert,9100,Centrale,non
+TM0604,02/11/2026,2,Transfert,245000,Savanes,oui
+TM0360,02/11/2026,3,Paiement marchand,21800,Centrale,non
+TM0006,02/11/2026,4,Paiement marchand,29400,Centrale,non
+TM0123,02/11/2026,7,Paiement de facture,19400,Grand Lomé,non
+TM0249,02/11/2026,12,Achat de crédit,11300,Centrale,oui
+TM0143,02/11/2026,16,Achat de crédit,12200,Savanes,non
+TM0187,02/11/2026,16,Retrait,11400,Centrale,non
+TM0369,02/11/2026,16,Transfert,13200,Plateaux,non
+TM0481,02/11/2026,17,Retrait,23500,Grand Lomé,non
+TM0364,02/11/2026,19,Retrait,2700,Centrale,non
+TM0396,02/11/2026,19,Transfert,36200,Grand Lomé,non
+TM0071,02/11/2026,21,Dépôt,51600,Plateaux,oui
+TM0053,02/11/2026,23,Retrait,3200,Grand Lomé,oui
+TM0313,02/11/2026,23,Transfert,6200,Plateaux,non
+TM0232,03/11/2026,7,Transfert,34700,Grand Lomé,non
+TM0255,03/11/2026,7,Transfert,24400,Savanes,non
+TM0493,03/11/2026,8,Transfert,1700,Centrale,non
+TM0047,03/11/2026,9,Transfert,14100,Centrale,non
+TM0139,03/11/2026,9,Achat de crédit,14500,Grand Lomé,non
+TM0314,03/11/2026,9,Transfert,4500,Maritime,non
+TM0328,03/11/2026,10,Transfert,10500,Grand Lomé,non
+TM0046,03/11/2026,11,Achat de crédit,18400,Plateaux,non
+TM0203,03/11/2026,11,Transfert,287500,Centrale,non
+TM0400,03/11/2026,11,Transfert,6600,Grand Lomé,non
+TM0462,03/11/2026,11,Transfert,23300,Grand Lomé,non
+TM0574,03/11/2026,11,Achat de crédit,39200,Maritime,non
+TM0445,03/11/2026,13,Retrait,4200,Plateaux,non
+TM0311,03/11/2026,14,Transfert,21500,Savanes,non
+TM0312,03/11/2026,14,Paiement marchand,16700,Grand Lomé,non
+TM0472,03/11/2026,14,Achat de crédit,15400,Grand Lomé,oui
+TM0045,03/11/2026,15,Transfert,3100,Grand Lomé,oui
+TM0276,03/11/2026,16,Achat de crédit,39700,Plateaux,non
+TM0346,03/11/2026,16,Achat de crédit,12400,Maritime,non
+TM0038,03/11/2026,19,Dépôt,6600,Maritime,non
+TM0237,03/11/2026,21,Dépôt,71800,Grand Lomé,non
+TM0333,03/11/2026,21,Retrait,9200,Grand Lomé,non
+TM0097,03/11/2026,22,Dépôt,19600,Grand Lomé,non
+TM0607,04/11/2026,2,Transfert,210000,Grand Lomé,oui
+TM0459,04/11/2026,6,Dépôt,20400,Grand Lomé,oui
+TM0355,04/11/2026,9,Transfert,4700,Maritime,non
+TM0290,04/11/2026,10,Transfert,7600,Kara,oui
+TM0469,04/11/2026,10,Dépôt,2600,Centrale,non
+TM0576,04/11/2026,11,Retrait,13600,Maritime,non
+TM0332,04/11/2026,13,Achat de crédit,5900,Centrale,non
+TM0027,04/11/2026,14,Retrait,8500,Grand Lomé,non
+TM0559,04/11/2026,14,Transfert,45100,Grand Lomé,non
+TM0530,04/11/2026,15,Dépôt,23900,Kara,non
+TM0531,04/11/2026,15,Transfert,5500,Savanes,non
+TM0391,04/11/2026,16,Transfert,2200,Kara,non
+TM0512,04/11/2026,18,Transfert,58800,Grand Lomé,non
+TM0051,04/11/2026,19,Retrait,23700,Grand Lomé,non
+TM0266,04/11/2026,20,Transfert,20700,Grand Lomé,non
+TM0483,04/11/2026,20,Transfert,7700,Grand Lomé,non
+TM0357,05/11/2026,0,Dépôt,64900,Maritime,non
+TM0105,05/11/2026,3,Transfert,21300,Plateaux,oui
+TM0234,05/11/2026,5,Dépôt,34400,Savanes,non
+TM0444,05/11/2026,6,Dépôt,6600,Plateaux,non
+TM0078,05/11/2026,8,Retrait,59000,Grand Lomé,non
+TM0588,05/11/2026,8,Transfert,26200,Grand Lomé,non
+TM0124,05/11/2026,9,Transfert,4000,Maritime,oui
+TM0526,05/11/2026,10,Transfert,23500,Grand Lomé,non
+TM0532,05/11/2026,10,Retrait,5700,Plateaux,non
+TM0030,05/11/2026,12,Paiement marchand,11100,Maritime,oui
+TM0163,05/11/2026,14,Retrait,23200,Savanes,non
+TM0146,05/11/2026,15,Paiement marchand,13800,Grand Lomé,non
+TM0041,05/11/2026,16,Retrait,11500,Grand Lomé,oui
+TM0583,05/11/2026,17,Paiement marchand,6300,Grand Lomé,non
+TM0065,05/11/2026,18,Achat de crédit,10600,Maritime,non
+TM0254,05/11/2026,18,Paiement marchand,9500,Kara,oui
+TM0270,05/11/2026,19,Retrait,2000,Grand Lomé,non
+TM0389,05/11/2026,19,Dépôt,16700,Savanes,non
+TM0377,05/11/2026,20,Transfert,11100,Plateaux,oui
+TM0517,06/11/2026,1,Transfert,22500,Plateaux,oui
+TM0589,06/11/2026,4,Transfert,9800,Maritime,non
+TM0094,06/11/2026,6,Retrait,3300,Plateaux,non
+TM0035,06/11/2026,7,Retrait,23400,Savanes,non
+TM0184,06/11/2026,8,Paiement marchand,43300,Grand Lomé,oui
+TM0523,06/11/2026,8,Achat de crédit,12800,Maritime,non
+TM0315,06/11/2026,10,Transfert,6100,Grand Lomé,oui
+TM0397,06/11/2026,11,Paiement marchand,13400,Grand Lomé,non
+TM0379,06/11/2026,12,Dépôt,23600,Grand Lomé,non
+TM0466,06/11/2026,13,Retrait,7400,Kara,oui
+TM0554,06/11/2026,13,Paiement marchand,8600,Kara,non
+TM0190,06/11/2026,14,Transfert,15200,Centrale,oui
+TM0109,06/11/2026,15,Retrait,16000,Grand Lomé,non
+TM0186,06/11/2026,16,Transfert,14500,Savanes,non
+TM0329,06/11/2026,16,Transfert,12600,Grand Lomé,non
+TM0031,06/11/2026,18,Achat de crédit,28700,Maritime,non
+TM0162,06/11/2026,18,Retrait,6100,Kara,non
+TM0591,06/11/2026,18,Retrait,16400,Grand Lomé,non
+TM0289,06/11/2026,19,Dépôt,1100,Centrale,non
+TM0214,07/11/2026,4,Retrait,7700,Grand Lomé,oui
+TM0192,07/11/2026,8,Achat de crédit,52100,Maritime,non
+TM0204,07/11/2026,8,Dépôt,16600,Centrale,oui
+TM0037,07/11/2026,9,Paiement marchand,5900,Grand Lomé,oui
+TM0368,07/11/2026,9,Retrait,10700,Savanes,oui
+TM0461,07/11/2026,9,Paiement de facture,8200,Grand Lomé,oui
+TM0586,07/11/2026,9,Paiement marchand,7400,Grand Lomé,non
+TM0546,07/11/2026,10,Retrait,18300,Centrale,non
+TM0507,07/11/2026,11,Transfert,44900,Grand Lomé,oui
+TM0170,07/11/2026,12,Achat de crédit,10200,Kara,non
+TM0225,07/11/2026,12,Achat de crédit,17900,Plateaux,non
+TM0293,07/11/2026,13,Dépôt,20400,Grand Lomé,non
+TM0201,07/11/2026,16,Retrait,10800,Centrale,non
+TM0248,07/11/2026,16,Transfert,13600,Plateaux,non
+TM0538,07/11/2026,16,Transfert,8500,Plateaux,non
+TM0195,07/11/2026,17,Transfert,17500,Centrale,non
+TM0258,07/11/2026,17,Retrait,8200,Grand Lomé,non
+TM0393,07/11/2026,17,Retrait,13500,Kara,oui
+TM0513,07/11/2026,17,Retrait,2600,Kara,non
+TM0585,07/11/2026,18,Achat de crédit,19300,Plateaux,non
+TM0226,07/11/2026,19,Transfert,23100,Centrale,oui
+TM0222,07/11/2026,20,Retrait,6400,Plateaux,non
+TM0216,07/11/2026,22,Transfert,218300,Grand Lomé,non
+TM0567,08/11/2026,2,Transfert,1800,Centrale,non
+TM0606,08/11/2026,4,Transfert,380000,Centrale,oui
+TM0066,08/11/2026,5,Transfert,25000,Grand Lomé,non
+TM0544,08/11/2026,5,Dépôt,20200,Kara,non
+TM0014,08/11/2026,7,Paiement marchand,145400,Plateaux,non
+TM0257,08/11/2026,11,Achat de crédit,8900,Grand Lomé,oui
+TM0441,08/11/2026,11,Transfert,30900,Grand Lomé,non
+TM0394,08/11/2026,12,Transfert,24800,Centrale,non
+TM0106,08/11/2026,14,Retrait,31500,Savanes,oui
+TM0358,08/11/2026,14,Transfert,66600,Savanes,oui
+TM0103,08/11/2026,16,Paiement marchand,4400,Grand Lomé,oui
+TM0439,08/11/2026,16,Dépôt,10900,Grand Lomé,oui
+TM0110,08/11/2026,17,Dépôt,9000,Grand Lomé,non
+TM0398,08/11/2026,18,Retrait,16100,Savanes,oui
+TM0280,08/11/2026,21,Paiement marchand,8800,Grand Lomé,oui
+TM0117,08/11/2026,22,Retrait,30100,Grand Lomé,non
+TM0423,09/11/2026,3,Transfert,5200,Grand Lomé,non
+TM0537,09/11/2026,3,Transfert,31000,Plateaux,non
+TM0092,09/11/2026,6,Transfert,2700,Savanes,non
+TM0090,09/11/2026,7,Achat de crédit,8000,Plateaux,non
+TM0456,09/11/2026,8,Transfert,35700,Savanes,non
+TM0076,09/11/2026,9,Transfert,29300,Grand Lomé,non
+TM0194,09/11/2026,9,Paiement de facture,3100,Savanes,oui
+TM0497,09/11/2026,9,Dépôt,42200,Grand Lomé,non
+TM0569,09/11/2026,9,Retrait,3500,Maritime,non
+TM0367,09/11/2026,10,Paiement marchand,6000,Maritime,non
+TM0218,09/11/2026,11,Paiement de facture,2300,Savanes,non
+TM0322,09/11/2026,11,Retrait,21100,Grand Lomé,non
+TM0418,09/11/2026,11,Retrait,31500,Grand Lomé,non
+TM0458,09/11/2026,11,Paiement marchand,3500,Grand Lomé,non
+TM0077,09/11/2026,12,Transfert,7000,Grand Lomé,oui
+TM0305,09/11/2026,12,Dépôt,5900,Grand Lomé,non
+TM0407,09/11/2026,12,Achat de crédit,4700,Maritime,non
+TM0573,09/11/2026,12,Transfert,15700,Grand Lomé,non
+TM0599,09/11/2026,12,Dépôt,77700,Grand Lomé,non
+TM0091,09/11/2026,13,Achat de crédit,23100,Plateaux,non
+TM0189,09/11/2026,14,Transfert,11600,Maritime,oui
+TM0347,09/11/2026,14,Transfert,10400,Savanes,non
+TM0039,09/11/2026,15,Dépôt,3300,Grand Lomé,non
+TM0323,09/11/2026,15,Retrait,13800,Grand Lomé,non
+TM0173,09/11/2026,16,Transfert,20600,Maritime,non
+TM0220,09/11/2026,16,Dépôt,26700,Grand Lomé,non
+TM0457,09/11/2026,16,Transfert,11100,Plateaux,oui
+TM0278,09/11/2026,17,Transfert,8800,Savanes,non
+TM0309,09/11/2026,19,Transfert,59000,Savanes,oui
+TM0005,09/11/2026,20,Dépôt,27200,Maritime,non
+TM0079,09/11/2026,22,Achat de crédit,1600,Grand Lomé,non
+TM0454,10/11/2026,4,Paiement marchand,50500,Grand Lomé,non
+TM0487,10/11/2026,5,Dépôt,5000,Centrale,oui
+TM0141,10/11/2026,6,Transfert,8400,Grand Lomé,oui
+TM0042,10/11/2026,9,Dépôt,12300,Grand Lomé,oui
+TM0306,10/11/2026,9,Transfert,17600,Maritime,non
+TM0492,10/11/2026,9,Transfert,7100,Savanes,non
+TM0033,10/11/2026,10,Retrait,11400,Maritime,non
+TM0340,10/11/2026,11,Transfert,14200,Savanes,non
+TM0121,10/11/2026,12,Dépôt,14900,Maritime,non
+TM0510,10/11/2026,12,Paiement marchand,11300,Grand Lomé,non
+TM0060,10/11/2026,13,Transfert,2600,Grand Lomé,oui
+TM0048,10/11/2026,14,Achat de crédit,11200,Savanes,non
+TM0138,10/11/2026,16,Achat de crédit,1400,Centrale,non
+TM0384,10/11/2026,17,Dépôt,4100,Savanes,non
+TM0339,10/11/2026,18,Transfert,35500,Grand Lomé,non
+TM0598,10/11/2026,18,Achat de crédit,138300,Grand Lomé,non
+TM0063,10/11/2026,19,Transfert,12900,Maritime,oui
+TM0392,10/11/2026,19,Achat de crédit,30500,Grand Lomé,oui
+TM0402,10/11/2026,19,Retrait,77700,Grand Lomé,non
+TM0422,10/11/2026,19,Transfert,15700,Grand Lomé,non
+TM0086,11/11/2026,7,Achat de crédit,7200,Grand Lomé,non
+TM0480,11/11/2026,7,Dépôt,21900,Grand Lomé,non
+TM0062,11/11/2026,8,Dépôt,147800,Plateaux,non
+TM0087,11/11/2026,9,Dépôt,3400,Plateaux,non
+TM0413,11/11/2026,10,Dépôt,4500,Savanes,non
+TM0058,11/11/2026,11,Transfert,15000,Centrale,non
+TM0160,11/11/2026,13,Transfert,20300,Grand Lomé,non
+TM0443,11/11/2026,13,Paiement marchand,14500,Grand Lomé,non
+TM0467,11/11/2026,13,Paiement marchand,24600,Grand Lomé,oui
+TM0089,11/11/2026,14,Retrait,10900,Maritime,non
+TM0529,11/11/2026,14,Retrait,36200,Savanes,non
+TM0301,11/11/2026,15,Transfert,59900,Grand Lomé,non
+TM0308,11/11/2026,16,Dépôt,2100,Centrale,non
+TM0486,11/11/2026,16,Retrait,47600,Centrale,oui
+TM0064,11/11/2026,17,Dépôt,16400,Grand Lomé,non
+TM0219,11/11/2026,19,Paiement marchand,28200,Grand Lomé,oui
+TM0386,11/11/2026,21,Dépôt,8300,Plateaux,non
+TM0093,12/11/2026,0,Dépôt,9300,Grand Lomé,non
+TM0602,12/11/2026,1,Transfert,475000,Maritime,oui
+TM0324,12/11/2026,4,Dépôt,20000,Savanes,non
+TM0605,12/11/2026,4,Transfert,485000,Plateaux,oui
+TM0004,12/11/2026,5,Achat de crédit,5400,Grand Lomé,oui
+TM0111,12/11/2026,6,Retrait,26700,Savanes,non
+TM0419,12/11/2026,8,Dépôt,13300,Grand Lomé,non
+TM0434,12/11/2026,9,Transfert,39200,Grand Lomé,non
+TM0151,12/11/2026,10,Retrait,13300,Centrale,non
+TM0001,12/11/2026,12,Transfert,25700,Centrale,non
+TM0020,12/11/2026,16,Transfert,17600,Savanes,oui
+TM0207,12/11/2026,17,Transfert,10500,Kara,non
+TM0551,12/11/2026,17,Transfert,8700,Savanes,non
+TM0098,12/11/2026,18,Transfert,19200,Grand Lomé,oui
+TM0288,12/11/2026,18,Dépôt,172900,Maritime,oui
+TM0363,12/11/2026,18,Retrait,80100,Maritime,non
+TM0072,12/11/2026,19,Paiement marchand,40900,Grand Lomé,oui
+TM0271,12/11/2026,19,Paiement de facture,10200,Maritime,non
+TM0572,13/11/2026,1,Retrait,16300,Grand Lomé,non
+TM0562,13/11/2026,6,Dépôt,4500,Grand Lomé,non
+TM0524,13/11/2026,8,Achat de crédit,10800,Maritime,non
+TM0175,13/11/2026,9,Retrait,2600,Plateaux,oui
+TM0594,13/11/2026,9,Retrait,5300,Grand Lomé,non
+TM0296,13/11/2026,10,Retrait,8200,Kara,non
+TM0571,13/11/2026,10,Dépôt,48200,Grand Lomé,non
+TM0068,13/11/2026,11,Transfert,52200,Grand Lomé,non
+TM0371,13/11/2026,11,Transfert,700,Maritime,oui
+TM0468,13/11/2026,12,Dépôt,2400,Savanes,non
+TM0410,13/11/2026,14,Dépôt,27800,Maritime,non
+TM0235,13/11/2026,18,Transfert,4400,Kara,non
+TM0450,13/11/2026,18,Transfert,23900,Plateaux,non
+TM0412,13/11/2026,19,Achat de crédit,46500,Grand Lomé,non
+TM0084,13/11/2026,20,Retrait,5300,Centrale,oui
+TM0099,13/11/2026,20,Dépôt,15700,Grand Lomé,non
+TM0297,13/11/2026,21,Retrait,4200,Grand Lomé,non
+TM0130,14/11/2026,7,Paiement marchand,8700,Savanes,non
+TM0411,14/11/2026,7,Retrait,9400,Grand Lomé,non
+TM0179,14/11/2026,8,Transfert,10700,Grand Lomé,non
+TM0215,14/11/2026,8,Transfert,8500,Grand Lomé,non
+TM0352,14/11/2026,8,Transfert,29500,Maritime,non
+TM0424,14/11/2026,9,Paiement marchand,117200,Maritime,non
+TM0231,14/11/2026,10,Achat de crédit,9100,Savanes,oui
+TM0356,14/11/2026,12,Achat de crédit,11300,Plateaux,non
+TM0210,14/11/2026,13,Retrait,20300,Grand Lomé,non
+TM0287,14/11/2026,13,Dépôt,11800,Maritime,non
+TM0432,14/11/2026,17,Transfert,11900,Grand Lomé,oui
+TM0518,14/11/2026,18,Dépôt,35900,Grand Lomé,non
+TM0547,14/11/2026,18,Retrait,9800,Kara,non
+TM0430,14/11/2026,20,Transfert,10500,Plateaux,oui
+TM0303,15/11/2026,1,Achat de crédit,7200,Maritime,non
+TM0603,15/11/2026,2,Transfert,415000,Kara,oui
+TM0421,15/11/2026,5,Transfert,14700,Maritime,non
+TM0176,15/11/2026,6,Transfert,20600,Centrale,non
+TM0552,15/11/2026,8,Paiement marchand,4200,Maritime,oui
+TM0279,15/11/2026,9,Dépôt,26300,Grand Lomé,non
+TM0596,15/11/2026,9,Retrait,42600,Plateaux,non
+TM0515,15/11/2026,10,Transfert,65600,Plateaux,non
+TM0197,15/11/2026,11,Achat de crédit,11300,Plateaux,non
+TM0052,15/11/2026,12,Retrait,9500,Maritime,non
+TM0149,15/11/2026,14,Dépôt,16700,Grand Lomé,non
+TM0338,15/11/2026,15,Retrait,26800,Savanes,non
+TM0251,15/11/2026,16,Transfert,3900,Grand Lomé,non
+TM0568,15/11/2026,18,Dépôt,9000,Grand Lomé,non
+TM0157,15/11/2026,19,Transfert,85900,Maritime,non
+TM0511,15/11/2026,19,Achat de crédit,29900,Centrale,oui
+TM0489,16/11/2026,3,Transfert,6900,Centrale,non
+TM0224,16/11/2026,6,Transfert,9400,Grand Lomé,non
+TM0595,16/11/2026,7,Dépôt,8700,Grand Lomé,non
+TM0017,16/11/2026,8,Retrait,18800,Kara,oui
+TM0536,16/11/2026,8,Achat de crédit,46200,Maritime,non
+TM0259,16/11/2026,9,Paiement marchand,21000,Savanes,non
+TM0330,16/11/2026,9,Transfert,6100,Centrale,non
+TM0409,16/11/2026,9,Paiement marchand,25600,Maritime,non
+TM0435,16/11/2026,9,Transfert,114200,Grand Lomé,non
+TM0236,16/11/2026,10,Dépôt,2600,Plateaux,non
+TM0570,16/11/2026,11,Retrait,23000,Savanes,non
+TM0587,16/11/2026,11,Transfert,19300,Grand Lomé,non
+TM0059,16/11/2026,12,Transfert,19000,Centrale,non
+TM0242,16/11/2026,12,Retrait,10200,Kara,non
+TM0263,16/11/2026,12,Retrait,7700,Maritime,non
+TM0490,16/11/2026,13,Retrait,23100,Centrale,non
+TM0233,16/11/2026,15,Achat de crédit,17400,Grand Lomé,non
+TM0253,16/11/2026,15,Transfert,24300,Grand Lomé,non
+TM0275,16/11/2026,15,Retrait,8500,Savanes,non
+TM0026,16/11/2026,18,Retrait,31700,Grand Lomé,non
+TM0243,16/11/2026,18,Retrait,52000,Maritime,non
+TM0343,16/11/2026,18,Retrait,10300,Savanes,non
+TM0438,16/11/2026,18,Transfert,10900,Maritime,oui
+TM0581,16/11/2026,19,Retrait,13600,Maritime,non
+TM0067,16/11/2026,21,Transfert,6200,Grand Lomé,oui
+TM0319,17/11/2026,3,Paiement marchand,13000,Grand Lomé,non
+TM0307,17/11/2026,6,Achat de crédit,3800,Grand Lomé,non
+TM0325,17/11/2026,6,Dépôt,12500,Grand Lomé,non
+TM0425,17/11/2026,6,Paiement marchand,5100,Grand Lomé,non
+TM0264,17/11/2026,7,Retrait,18200,Grand Lomé,oui
+TM0147,17/11/2026,9,Achat de crédit,24600,Savanes,non
+TM0420,17/11/2026,12,Achat de crédit,6000,Grand Lomé,non
+TM0025,17/11/2026,13,Transfert,14400,Grand Lomé,non
+TM0114,17/11/2026,13,Dépôt,162300,Plateaux,non
+TM0136,17/11/2026,13,Transfert,6100,Kara,non
+TM0382,17/11/2026,13,Dépôt,20900,Maritime,non
+TM0022,17/11/2026,16,Dépôt,16000,Grand Lomé,non
+TM0522,17/11/2026,16,Dépôt,3000,Plateaux,non
+TM0161,17/11/2026,17,Transfert,7700,Grand Lomé,non
+TM0337,17/11/2026,17,Transfert,5000,Maritime,oui
+TM0380,17/11/2026,17,Dépôt,10900,Grand Lomé,non
+TM0519,17/11/2026,18,Retrait,43200,Maritime,non
+TM0107,17/11/2026,19,Transfert,34500,Centrale,oui
+TM0495,17/11/2026,19,Retrait,48300,Grand Lomé,non
+TM0152,17/11/2026,21,Transfert,9000,Grand Lomé,non
+TM0426,17/11/2026,21,Retrait,8600,Grand Lomé,non
+TM0075,18/11/2026,7,Transfert,6600,Savanes,non
+TM0464,18/11/2026,7,Dépôt,17000,Grand Lomé,non
+TM0158,18/11/2026,8,Retrait,1700,Centrale,non
+TM0168,18/11/2026,9,Achat de crédit,19200,Kara,non
+TM0274,18/11/2026,9,Transfert,17300,Grand Lomé,non
+TM0366,18/11/2026,9,Dépôt,13000,Plateaux,non
+TM0465,18/11/2026,9,Dépôt,10400,Savanes,non
+TM0331,18/11/2026,10,Paiement de facture,19100,Grand Lomé,non
+TM0050,18/11/2026,11,Dépôt,13200,Grand Lomé,non
+TM0414,18/11/2026,11,Transfert,30600,Grand Lomé,oui
+TM0013,18/11/2026,12,Transfert,10400,Grand Lomé,non
+TM0428,18/11/2026,12,Transfert,8400,Maritime,non
+TM0475,18/11/2026,12,Achat de crédit,3200,Savanes,non
+TM0246,18/11/2026,13,Dépôt,25200,Savanes,non
+TM0560,18/11/2026,13,Dépôt,4100,Grand Lomé,non
+TM0348,18/11/2026,14,Transfert,3800,Plateaux,non
+TM0521,18/11/2026,14,Paiement de facture,15300,Grand Lomé,oui
+TM0003,18/11/2026,15,Transfert,7600,Centrale,non
+TM0180,18/11/2026,15,Transfert,18500,Grand Lomé,oui
+TM0185,18/11/2026,17,Transfert,10000,Maritime,oui
+TM0057,18/11/2026,18,Dépôt,13600,Plateaux,non
+TM0181,18/11/2026,18,Retrait,49600,Grand Lomé,oui
+TM0205,18/11/2026,18,Paiement de facture,5600,Grand Lomé,oui
+TM0223,18/11/2026,18,Dépôt,15500,Centrale,non
+TM0316,18/11/2026,18,Transfert,25800,Plateaux,non
+TM0395,18/11/2026,19,Paiement marchand,9600,Savanes,oui
+TM0500,18/11/2026,19,Achat de crédit,33700,Maritime,non
+TM0073,18/11/2026,20,Achat de crédit,224000,Savanes,oui
+TM0327,18/11/2026,20,Retrait,12300,Savanes,non
+TM0442,18/11/2026,21,Retrait,3200,Kara,non
+TM0484,18/11/2026,21,Dépôt,23600,Grand Lomé,non
+TM0159,19/11/2026,5,Transfert,3000,Maritime,non
+TM0555,19/11/2026,7,Achat de crédit,60200,Centrale,non
+TM0129,19/11/2026,8,Transfert,2700,Savanes,non
+TM0341,19/11/2026,8,Paiement marchand,3300,Centrale,non
+TM0321,19/11/2026,9,Dépôt,35000,Grand Lomé,non
+TM0399,19/11/2026,9,Transfert,58100,Maritime,oui
+TM0561,19/11/2026,10,Transfert,14300,Kara,non
+TM0199,19/11/2026,11,Transfert,10600,Grand Lomé,non
+TM0131,19/11/2026,12,Paiement marchand,9800,Maritime,non
+TM0135,19/11/2026,12,Transfert,20900,Grand Lomé,non
+TM0550,19/11/2026,12,Retrait,6200,Grand Lomé,non
+TM0378,19/11/2026,14,Dépôt,6900,Grand Lomé,non
+TM0055,19/11/2026,15,Paiement marchand,27000,Grand Lomé,non
+TM0269,19/11/2026,15,Paiement de facture,16600,Maritime,non
+TM0104,19/11/2026,16,Transfert,13000,Savanes,non
+TM0252,19/11/2026,16,Transfert,41500,Plateaux,non
+TM0408,19/11/2026,17,Transfert,140300,Grand Lomé,non
+TM0284,19/11/2026,18,Dépôt,17500,Kara,oui
+TM0007,19/11/2026,19,Achat de crédit,6900,Plateaux,oui
+TM0011,19/11/2026,19,Retrait,27800,Maritime,non
+TM0070,19/11/2026,20,Retrait,9200,Grand Lomé,non
+TM0244,19/11/2026,20,Transfert,5400,Centrale,oui
+TM0336,19/11/2026,20,Dépôt,7500,Kara,non
+TM0528,19/11/2026,21,Paiement marchand,46400,Kara,non
+TM0601,20/11/2026,3,Transfert,445000,Grand Lomé,oui
+TM0320,20/11/2026,4,Achat de crédit,31700,Grand Lomé,oui
+TM0482,20/11/2026,8,Dépôt,8300,Plateaux,non
+TM0015,20/11/2026,10,Paiement marchand,1500,Grand Lomé,non
+TM0034,20/11/2026,11,Dépôt,9100,Grand Lomé,non
+TM0056,20/11/2026,12,Paiement marchand,5600,Savanes,oui
+TM0388,20/11/2026,12,Transfert,2300,Plateaux,non
+TM0520,20/11/2026,14,Dépôt,65100,Centrale,non
+TM0540,20/11/2026,14,Dépôt,9200,Grand Lomé,non
+TM0029,20/11/2026,15,Paiement marchand,4100,Grand Lomé,oui
+TM0433,20/11/2026,16,Retrait,17200,Kara,non
+TM0208,20/11/2026,17,Transfert,45300,Maritime,non
+TM0212,21/11/2026,2,Transfert,17800,Kara,oui
+TM0134,21/11/2026,9,Transfert,2500,Maritime,non
+TM0137,21/11/2026,9,Retrait,16100,Grand Lomé,non
+TM0453,21/11/2026,9,Retrait,4600,Savanes,non
+TM0593,21/11/2026,9,Transfert,8400,Centrale,non
+TM0177,21/11/2026,10,Achat de crédit,7100,Kara,non
+TM0250,21/11/2026,10,Dépôt,14500,Plateaux,non
+TM0436,21/11/2026,10,Transfert,13700,Grand Lomé,non
+TM0273,21/11/2026,11,Transfert,4700,Grand Lomé,non
+TM0548,21/11/2026,11,Retrait,58700,Grand Lomé,non
+TM0565,21/11/2026,11,Retrait,56800,Grand Lomé,non
+TM0496,21/11/2026,13,Dépôt,2000,Maritime,non
+TM0044,21/11/2026,14,Paiement marchand,23800,Grand Lomé,non
+TM0256,21/11/2026,15,Transfert,3700,Savanes,non
+TM0429,21/11/2026,15,Transfert,9400,Grand Lomé,non
+TM0227,21/11/2026,16,Transfert,6900,Centrale,non
+TM0016,21/11/2026,18,Retrait,4400,Grand Lomé,non
+TM0485,21/11/2026,20,Dépôt,29500,Grand Lomé,oui
+TM0119,21/11/2026,22,Dépôt,15500,Kara,non
+TM0239,22/11/2026,7,Paiement de facture,6300,Grand Lomé,oui
+TM0437,22/11/2026,7,Transfert,43600,Grand Lomé,non
+TM0095,22/11/2026,8,Transfert,22400,Grand Lomé,non
+TM0381,22/11/2026,8,Achat de crédit,11400,Grand Lomé,non
+TM0193,22/11/2026,9,Retrait,29600,Savanes,non
+TM0229,22/11/2026,9,Transfert,2500,Grand Lomé,oui
+TM0359,22/11/2026,9,Paiement marchand,4400,Kara,non
+TM0191,22/11/2026,10,Retrait,21800,Plateaux,oui
+TM0553,22/11/2026,10,Transfert,25900,Savanes,oui
+TM0579,22/11/2026,11,Transfert,557500,Plateaux,non
+TM0353,22/11/2026,12,Dépôt,15900,Grand Lomé,non
+TM0292,22/11/2026,14,Transfert,5900,Grand Lomé,oui
+TM0140,22/11/2026,15,Transfert,80100,Maritime,non
+TM0362,22/11/2026,15,Paiement marchand,9300,Grand Lomé,non
+TM0374,22/11/2026,15,Transfert,22600,Grand Lomé,non
+TM0401,22/11/2026,15,Retrait,2700,Kara,oui
+TM0326,22/11/2026,18,Transfert,13300,Centrale,non
+TM0102,22/11/2026,22,Dépôt,28900,Plateaux,non
+TM0085,23/11/2026,0,Dépôt,4500,Maritime,oui
+TM0451,23/11/2026,3,Transfert,6000,Grand Lomé,non
+TM0145,23/11/2026,7,Paiement de facture,33900,Maritime,non
+TM0172,23/11/2026,8,Paiement marchand,17900,Maritime,non
+TM0349,23/11/2026,9,Achat de crédit,5200,Grand Lomé,non
+TM0156,23/11/2026,10,Dépôt,5400,Grand Lomé,non
+TM0024,23/11/2026,11,Transfert,23400,Grand Lomé,non
+TM0040,23/11/2026,11,Retrait,3500,Maritime,non
+TM0300,23/11/2026,13,Transfert,14800,Centrale,oui
+TM0354,23/11/2026,13,Transfert,10800,Maritime,non
+TM0383,23/11/2026,13,Transfert,9200,Kara,oui
+TM0449,23/11/2026,13,Retrait,14000,Grand Lomé,non
+TM0494,23/11/2026,13,Transfert,45000,Kara,non
+TM0228,23/11/2026,15,Transfert,18600,Maritime,non
+TM0535,23/11/2026,15,Paiement marchand,39300,Maritime,oui
+TM0575,23/11/2026,16,Retrait,6000,Maritime,non
+TM0083,23/11/2026,17,Achat de crédit,97400,Savanes,non
+TM0142,23/11/2026,17,Dépôt,14300,Savanes,non
+TM0247,23/11/2026,17,Dépôt,42200,Grand Lomé,non
+TM0282,23/11/2026,17,Transfert,27200,Centrale,non
+TM0403,23/11/2026,17,Retrait,9200,Plateaux,oui
+TM0516,23/11/2026,17,Transfert,162700,Savanes,oui
+TM0549,23/11/2026,17,Retrait,4300,Kara,non
+TM0148,23/11/2026,18,Transfert,6000,Savanes,non
+TM0100,23/11/2026,19,Paiement de facture,15500,Centrale,oui
+TM0427,23/11/2026,19,Transfert,6300,Savanes,oui
+TM0488,23/11/2026,19,Transfert,19400,Grand Lomé,oui
+TM0580,23/11/2026,19,Retrait,3100,Grand Lomé,non
+TM0238,23/11/2026,20,Retrait,4700,Grand Lomé,non
+TM0416,23/11/2026,20,Achat de crédit,12200,Maritime,non
+TM0608,24/11/2026,2,Transfert,340000,Maritime,oui
+TM0043,24/11/2026,3,Achat de crédit,42100,Grand Lomé,oui
+TM0542,24/11/2026,6,Transfert,36300,Kara,non
+TM0019,24/11/2026,7,Retrait,31000,Grand Lomé,oui
+TM0221,24/11/2026,7,Retrait,33200,Kara,non
+TM0345,24/11/2026,7,Achat de crédit,9400,Grand Lomé,non
+TM0144,24/11/2026,8,Paiement marchand,19100,Maritime,non
+TM0452,24/11/2026,8,Dépôt,12100,Centrale,non
+TM0268,24/11/2026,9,Achat de crédit,5800,Grand Lomé,non
+TM0165,24/11/2026,10,Retrait,3600,Grand Lomé,non
+TM0112,24/11/2026,11,Transfert,54700,Grand Lomé,non
+TM0126,24/11/2026,11,Transfert,9300,Plateaux,non
+TM0543,24/11/2026,11,Retrait,13300,Maritime,oui
+TM0262,24/11/2026,12,Dépôt,4000,Maritime,non
+TM0286,24/11/2026,13,Retrait,44200,Grand Lomé,oui
+TM0504,24/11/2026,16,Transfert,40400,Kara,non
+TM0361,24/11/2026,17,Transfert,6000,Grand Lomé,non
+TM0080,24/11/2026,19,Achat de crédit,8700,Maritime,non
+TM0150,24/11/2026,19,Transfert,60500,Maritime,non
+TM0171,24/11/2026,19,Retrait,17700,Grand Lomé,non
+TM0417,24/11/2026,19,Retrait,9200,Grand Lomé,non
+TM0597,24/11/2026,19,Transfert,28300,Grand Lomé,non
+TM0525,24/11/2026,20,Transfert,8100,Maritime,non
+TM0036,24/11/2026,23,Paiement marchand,10000,Kara,non
+TM0294,25/11/2026,7,Dépôt,3400,Maritime,oui
+TM0200,25/11/2026,8,Dépôt,4900,Grand Lomé,oui
+TM0002,25/11/2026,9,Retrait,10500,Grand Lomé,non
+TM0196,25/11/2026,10,Transfert,1200,Plateaux,non
+TM0564,25/11/2026,10,Dépôt,14200,Grand Lomé,non
+TM0009,25/11/2026,11,Dépôt,8100,Savanes,non
+TM0241,25/11/2026,11,Dépôt,100100,Kara,non
+TM0509,25/11/2026,11,Transfert,41200,Centrale,non
+TM0577,25/11/2026,11,Achat de crédit,8400,Maritime,non
+TM0350,25/11/2026,12,Achat de crédit,45400,Grand Lomé,non
+TM0334,25/11/2026,14,Retrait,25500,Grand Lomé,non
+TM0277,25/11/2026,15,Achat de crédit,1900,Grand Lomé,non
+TM0061,25/11/2026,16,Transfert,50900,Centrale,non
+TM0514,25/11/2026,16,Paiement marchand,3200,Centrale,non
+TM0563,25/11/2026,16,Retrait,14900,Plateaux,non
+TM0505,25/11/2026,18,Dépôt,6300,Grand Lomé,non
+TM0082,25/11/2026,19,Dépôt,43700,Grand Lomé,non
+TM0440,25/11/2026,19,Transfert,14300,Grand Lomé,oui
+TM0211,25/11/2026,20,Transfert,4900,Centrale,non
+TM0415,25/11/2026,20,Transfert,17700,Grand Lomé,oui
+TM0153,25/11/2026,21,Dépôt,4200,Maritime,non
+TM0473,26/11/2026,0,Achat de crédit,16700,Grand Lomé,oui
+TM0318,26/11/2026,7,Retrait,16200,Centrale,non
+TM0018,26/11/2026,8,Transfert,4800,Kara,non
+TM0081,26/11/2026,9,Retrait,9900,Plateaux,oui
+TM0539,26/11/2026,9,Retrait,8600,Grand Lomé,non
+TM0592,26/11/2026,9,Paiement marchand,41300,Grand Lomé,non
+TM0342,26/11/2026,10,Achat de crédit,33300,Maritime,non
+TM0578,26/11/2026,11,Paiement marchand,5100,Grand Lomé,non
+TM0008,26/11/2026,13,Transfert,5100,Savanes,oui
+TM0012,26/11/2026,13,Retrait,4000,Grand Lomé,non
+TM0209,26/11/2026,13,Transfert,40000,Grand Lomé,non
+TM0534,26/11/2026,13,Paiement marchand,10000,Maritime,oui
+TM0582,26/11/2026,15,Retrait,14500,Plateaux,non
+TM0188,26/11/2026,17,Transfert,17300,Grand Lomé,oui
+TM0545,26/11/2026,17,Retrait,39200,Kara,non
+TM0261,26/11/2026,19,Dépôt,9900,Kara,non
+TM0373,26/11/2026,19,Transfert,4300,Grand Lomé,non
+TM0127,26/11/2026,23,Retrait,6600,Maritime,non
+TM0285,27/11/2026,4,Dépôt,1300,Grand Lomé,non
+TM0164,27/11/2026,6,Achat de crédit,4000,Grand Lomé,non
+TM0245,27/11/2026,6,Paiement marchand,6600,Savanes,non
+TM0108,27/11/2026,7,Retrait,16200,Grand Lomé,non
+TM0479,27/11/2026,8,Paiement marchand,12800,Grand Lomé,non
+TM0298,27/11/2026,9,Dépôt,33700,Grand Lomé,non
+TM0166,27/11/2026,10,Transfert,14800,Grand Lomé,non
+TM0506,27/11/2026,10,Retrait,27000,Plateaux,non
+TM0167,27/11/2026,11,Transfert,16100,Grand Lomé,non
+TM0344,27/11/2026,11,Transfert,6700,Grand Lomé,non
+TM0372,27/11/2026,11,Transfert,11600,Kara,non
+TM0503,27/11/2026,12,Retrait,22200,Kara,non
+TM0302,27/11/2026,14,Retrait,9800,Grand Lomé,non
+TM0028,27/11/2026,16,Transfert,5100,Grand Lomé,non
+TM0113,27/11/2026,16,Achat de crédit,9100,Grand Lomé,non
+TM0198,27/11/2026,16,Achat de crédit,4400,Maritime,non
+TM0335,27/11/2026,16,Dépôt,36900,Kara,non
+TM0375,27/11/2026,16,Retrait,8900,Grand Lomé,non
+TM0069,27/11/2026,17,Dépôt,6200,Savanes,non
+TM0132,27/11/2026,18,Transfert,51800,Maritime,non
+TM0566,27/11/2026,18,Retrait,6500,Kara,non
+TM0178,27/11/2026,20,Dépôt,72100,Grand Lomé,oui
+TM0074,27/11/2026,21,Transfert,15400,Savanes,non
+TM0260,28/11/2026,0,Paiement marchand,15600,Plateaux,non
+TM0217,28/11/2026,4,Achat de crédit,26100,Grand Lomé,oui
+TM0169,28/11/2026,7,Dépôt,3500,Maritime,oui
+TM0474,28/11/2026,7,Dépôt,41800,Grand Lomé,oui
+TM0558,28/11/2026,7,Dépôt,11900,Plateaux,oui
+TM0101,28/11/2026,8,Paiement marchand,18200,Grand Lomé,non
+TM0174,28/11/2026,8,Paiement marchand,10500,Grand Lomé,non
+TM0283,28/11/2026,8,Achat de crédit,18200,Grand Lomé,non
+TM0304,28/11/2026,8,Paiement marchand,4000,Plateaux,non
+TM0202,28/11/2026,10,Transfert,8900,Plateaux,non
+TM0272,28/11/2026,10,Transfert,13500,Plateaux,non
+TM0406,28/11/2026,11,Retrait,11600,Maritime,oui
+TM0133,28/11/2026,13,Dépôt,15700,Grand Lomé,non
+TM0499,28/11/2026,14,Dépôt,18300,Savanes,non
+TM0590,28/11/2026,14,Transfert,4500,Grand Lomé,oui
+TM0116,28/11/2026,15,Transfert,135000,Plateaux,oui
+TM0478,28/11/2026,18,Retrait,10700,Kara,non
+TM0501,28/11/2026,18,Dépôt,30600,Grand Lomé,non
+TM0023,28/11/2026,19,Transfert,2000,Maritime,non
+TM0128,28/11/2026,19,Transfert,5300,Kara,non
+TM0291,28/11/2026,19,Dépôt,14800,Savanes,oui
+TM0376,28/11/2026,19,Dépôt,14800,Plateaux,non
+TM0154,29/11/2026,2,Retrait,13300,Maritime,non
+TM0206,29/11/2026,6,Dépôt,2900,Maritime,oui
+TM0088,29/11/2026,7,Transfert,20100,Kara,non
+TM0281,29/11/2026,7,Retrait,11500,Maritime,oui
+TM0387,29/11/2026,7,Dépôt,82200,Grand Lomé,non
+TM0213,29/11/2026,9,Achat de crédit,8900,Savanes,non
+TM0351,29/11/2026,9,Dépôt,4800,Centrale,non
+TM0431,29/11/2026,9,Transfert,22800,Plateaux,non
+TM0448,29/11/2026,10,Dépôt,23900,Savanes,non
+TM0118,29/11/2026,11,Paiement marchand,76100,Savanes,oui
+TM0122,29/11/2026,11,Retrait,65400,Grand Lomé,non
+TM0120,29/11/2026,12,Transfert,30300,Grand Lomé,non
+TM0183,29/11/2026,12,Retrait,16100,Grand Lomé,non
+TM0471,29/11/2026,12,Paiement marchand,9100,Maritime,non
+TM0240,29/11/2026,16,Transfert,25800,Plateaux,non
+TM0460,29/11/2026,17,Transfert,5600,Kara,non
+TM0230,29/11/2026,20,Dépôt,40200,Savanes,non
+TM0584,29/11/2026,20,Transfert,20200,Maritime,non
+TM0556,30/11/2026,6,Retrait,7200,Kara,non
+TM0125,30/11/2026,10,Achat de crédit,19500,Grand Lomé,oui
+TM0508,30/11/2026,10,Transfert,26900,Plateaux,non
+TM0470,30/11/2026,11,Dépôt,18000,Kara,oui
+TM0498,30/11/2026,11,Transfert,13100,Kara,non
+TM0502,30/11/2026,11,Transfert,9200,Savanes,non
+TM0557,30/11/2026,12,Retrait,21400,Savanes,non
+TM0155,30/11/2026,13,Dépôt,40300,Grand Lomé,non
+TM0295,30/11/2026,15,Dépôt,64200,Grand Lomé,non
+TM0385,30/11/2026,15,Paiement marchand,28000,Kara,oui
+TM0054,30/11/2026,16,Retrait,18600,Plateaux,non
+TM0541,30/11/2026,16,Paiement marchand,27200,Grand Lomé,non
+TM0265,30/11/2026,18,Retrait,20900,Grand Lomé,oui
+TM0010,30/11/2026,20,Retrait,4900,Grand Lomé,oui
+TM0370,30/11/2026,20,Dépôt,19900,Grand Lomé,non
+TM0405,30/11/2026,20,Retrait,9200,Grand Lomé,non
