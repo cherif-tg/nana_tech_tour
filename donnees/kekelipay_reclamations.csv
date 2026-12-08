@@ -1,0 +1,1040 @@
+reclamation_id,client_id,date_reclamation,motif,statut,delai_resolution_jours
+R-00001,KP-00001,2026-02-02,Compte bloqué,résolue,2
+R-00002,KP-00001,2026-05-14,Retrait impossible chez l'agent,résolue,2
+R-00003,KP-00003,2026-02-27,Transaction échouée,résolue,1
+R-00004,KP-00006,2026-05-04,Tentative d'arnaque,en cours,
+R-00005,KP-00011,2026-06-23,Transaction échouée,résolue,5
+R-00006,KP-00012,2026-03-22,Transaction échouée,résolue,2
+R-00007,KP-00012,2026-02-10,Frais trop élevés,résolue,1
+R-00008,KP-00014,2026-05-04,Frais trop élevés,résolue,2
+R-00009,KP-00015,2026-06-20,Transaction échouée,résolue,4
+R-00010,KP-00015,2026-05-23,Transaction échouée,résolue,5
+R-00011,KP-00020,2026-05-14,Tentative d'arnaque,résolue,1
+R-00012,KP-00021,2026-04-21,Compte bloqué,résolue,3
+R-00013,KP-00030,2026-04-16,Tentative d'arnaque,résolue,1
+R-00014,KP-00034,2026-04-21,Transaction échouée,résolue,2
+R-00015,KP-00034,2026-02-02,Frais trop élevés,résolue,3
+R-00016,KP-00034,2026-04-17,Transaction échouée,résolue,1
+R-00017,KP-00035,2026-03-08,Frais trop élevés,résolue,6
+R-00018,KP-00038,2026-02-04,Transaction échouée,résolue,5
+R-00019,KP-00040,2026-05-12,Tentative d'arnaque,résolue,17
+R-00020,KP-00043,2026-01-26,Frais trop élevés,en cours,
+R-00021,KP-00044,2026-02-14,Transaction échouée,résolue,1
+R-00022,KP-00045,2026-04-27,Transaction échouée,résolue,1
+R-00023,KP-00051,2026-03-01,Retrait impossible chez l'agent,résolue,6
+R-00024,KP-00052,2026-06-20,Compte bloqué,résolue,4
+R-00025,KP-00053,2026-04-17,Retrait impossible chez l'agent,en cours,
+R-00026,KP-00053,2026-04-08,Tentative d'arnaque,résolue,5
+R-00027,KP-00055,2026-03-14,Retrait impossible chez l'agent,résolue,8
+R-00028,KP-00056,2026-01-28,Frais trop élevés,résolue,6
+R-00029,KP-00060,2026-05-22,Tentative d'arnaque,résolue,12
+R-00030,KP-00062,2026-01-03,Frais trop élevés,en cours,
+R-00031,KP-00066,2026-02-27,Transaction échouée,résolue,3
+R-00032,KP-00069,2026-04-17,Transaction échouée,résolue,1
+R-00033,KP-00071,2026-04-08,Frais trop élevés,résolue,2
+R-00034,KP-00072,2026-01-14,Frais trop élevés,résolue,19
+R-00035,KP-00073,2026-06-26,Tentative d'arnaque,résolue,5
+R-00036,KP-00080,2026-06-17,Compte bloqué,résolue,5
+R-00037,KP-00080,2026-03-28,Transaction échouée,résolue,12
+R-00038,KP-00081,2026-01-07,Transaction échouée,en cours,
+R-00039,KP-00082,2026-04-17,Compte bloqué,résolue,5
+R-00040,KP-00084,2026-04-06,Transaction échouée,résolue,6
+R-00041,KP-00088,2026-03-18,Transaction échouée,résolue,4
+R-00042,KP-00091,2026-03-28,Transaction échouée,résolue,3
+R-00043,KP-00095,2026-04-10,Tentative d'arnaque,résolue,6
+R-00044,KP-00095,2026-05-01,Transaction échouée,résolue,1
+R-00045,KP-00097,2026-06-23,Retrait impossible chez l'agent,résolue,2
+R-00046,KP-00097,2026-06-15,Tentative d'arnaque,en cours,
+R-00047,KP-00098,2026-06-30,Frais trop élevés,résolue,15
+R-00048,KP-00101,2026-05-21,Frais trop élevés,résolue,8
+R-00049,KP-00102,2026-05-25,Frais trop élevés,résolue,14
+R-00050,KP-00107,2026-02-28,Compte bloqué,résolue,2
+R-00051,KP-00107,2026-03-26,Compte bloqué,résolue,2
+R-00052,KP-00107,2026-05-21,Transaction échouée,résolue,2
+R-00053,KP-00112,2026-05-10,Transaction échouée,résolue,2
+R-00054,KP-00117,2026-02-26,Frais trop élevés,résolue,2
+R-00055,KP-00122,2026-06-26,Transaction échouée,résolue,1
+R-00056,KP-00123,2026-01-12,Transaction échouée,résolue,18
+R-00057,KP-00126,2026-01-21,Retrait impossible chez l'agent,résolue,3
+R-00058,KP-00128,2026-01-19,Transaction échouée,résolue,6
+R-00059,KP-00129,2026-01-03,Compte bloqué,résolue,4
+R-00060,KP-00129,2026-05-12,Transaction échouée,en cours,
+R-00061,KP-00130,2026-05-20,Frais trop élevés,résolue,2
+R-00062,KP-00130,2026-02-09,Tentative d'arnaque,résolue,1
+R-00063,KP-00137,2026-05-04,Transaction échouée,résolue,7
+R-00064,KP-00138,2026-06-25,Transaction échouée,résolue,1
+R-00065,KP-00138,2026-05-31,Frais trop élevés,en cours,
+R-00066,KP-00139,2026-06-26,Retrait impossible chez l'agent,résolue,6
+R-00067,KP-00139,2026-06-10,Frais trop élevés,résolue,10
+R-00068,KP-00141,2026-04-10,Tentative d'arnaque,résolue,3
+R-00069,KP-00145,2026-05-07,Compte bloqué,résolue,2
+R-00070,KP-00149,2026-03-17,Retrait impossible chez l'agent,résolue,2
+R-00071,KP-00150,2026-05-25,Transaction échouée,résolue,2
+R-00072,KP-00151,2026-01-16,Retrait impossible chez l'agent,résolue,7
+R-00073,KP-00158,2026-04-06,Tentative d'arnaque,résolue,1
+R-00074,KP-00158,2026-05-09,Tentative d'arnaque,résolue,7
+R-00075,KP-00162,2026-06-08,Retrait impossible chez l'agent,résolue,4
+R-00076,KP-00164,2026-06-20,Retrait impossible chez l'agent,résolue,1
+R-00077,KP-00165,2026-03-26,Retrait impossible chez l'agent,résolue,2
+R-00078,KP-00165,2026-06-13,Compte bloqué,résolue,4
+R-00079,KP-00167,2026-03-24,Retrait impossible chez l'agent,résolue,13
+R-00080,KP-00167,2026-03-04,Transaction échouée,résolue,9
+R-00081,KP-00174,2026-01-04,Compte bloqué,résolue,5
+R-00082,KP-00174,2026-03-05,Frais trop élevés,en cours,
+R-00083,KP-00176,2026-06-25,Retrait impossible chez l'agent,résolue,10
+R-00084,KP-00177,2026-04-01,Tentative d'arnaque,résolue,3
+R-00085,KP-00178,2026-03-13,Compte bloqué,résolue,5
+R-00086,KP-00178,2026-01-15,Compte bloqué,résolue,1
+R-00087,KP-00179,2026-01-03,Tentative d'arnaque,résolue,7
+R-00088,KP-00181,2026-04-08,Tentative d'arnaque,en cours,
+R-00089,KP-00184,2026-05-30,Compte bloqué,résolue,3
+R-00090,KP-00185,2026-02-13,Transaction échouée,résolue,7
+R-00091,KP-00186,2026-02-24,Compte bloqué,en cours,
+R-00092,KP-00187,2026-06-18,Retrait impossible chez l'agent,résolue,2
+R-00093,KP-00191,2026-05-22,Compte bloqué,en cours,
+R-00094,KP-00192,2026-03-23,Tentative d'arnaque,résolue,2
+R-00095,KP-00194,2026-06-27,Retrait impossible chez l'agent,résolue,3
+R-00096,KP-00195,2026-02-16,Retrait impossible chez l'agent,en cours,
+R-00097,KP-00204,2026-06-13,Frais trop élevés,résolue,2
+R-00098,KP-00204,2026-01-02,Transaction échouée,résolue,6
+R-00099,KP-00205,2026-01-16,Transaction échouée,résolue,1
+R-00100,KP-00207,2026-02-04,Compte bloqué,résolue,2
+R-00101,KP-00207,2026-04-14,Tentative d'arnaque,en cours,
+R-00102,KP-00214,2026-06-23,Transaction échouée,résolue,4
+R-00103,KP-00220,2026-04-10,Retrait impossible chez l'agent,résolue,7
+R-00104,KP-00220,2026-04-09,Frais trop élevés,en cours,
+R-00105,KP-00220,2026-02-26,Frais trop élevés,en cours,
+R-00106,KP-00221,2026-02-20,Retrait impossible chez l'agent,en cours,
+R-00107,KP-00222,2026-01-31,Transaction échouée,résolue,2
+R-00108,KP-00223,2026-05-16,Frais trop élevés,en cours,
+R-00109,KP-00224,2026-05-03,Frais trop élevés,résolue,3
+R-00110,KP-00227,2026-01-01,Transaction échouée,résolue,9
+R-00111,KP-00227,2026-02-06,Retrait impossible chez l'agent,résolue,5
+R-00112,KP-00229,2026-03-30,Retrait impossible chez l'agent,résolue,1
+R-00113,KP-00230,2026-03-14,Compte bloqué,résolue,7
+R-00114,KP-00233,2026-05-17,Frais trop élevés,résolue,4
+R-00115,KP-00235,2026-06-26,Frais trop élevés,résolue,1
+R-00116,KP-00235,2026-06-16,Transaction échouée,résolue,7
+R-00117,KP-00238,2026-01-04,Tentative d'arnaque,résolue,1
+R-00118,KP-00240,2026-05-03,Transaction échouée,résolue,21
+R-00119,KP-00240,2026-03-15,Frais trop élevés,en cours,
+R-00120,KP-00241,2026-05-17,Retrait impossible chez l'agent,résolue,9
+R-00121,KP-00241,2026-01-20,Retrait impossible chez l'agent,résolue,6
+R-00122,KP-00242,2026-06-09,Compte bloqué,en cours,
+R-00123,KP-00242,2026-05-01,Transaction échouée,résolue,1
+R-00124,KP-00244,2026-04-27,Transaction échouée,résolue,3
+R-00125,KP-00247,2026-02-28,Retrait impossible chez l'agent,résolue,2
+R-00126,KP-00251,2026-05-03,Tentative d'arnaque,résolue,2
+R-00127,KP-00254,2026-03-07,Tentative d'arnaque,résolue,2
+R-00128,KP-00254,2026-05-22,Transaction échouée,résolue,8
+R-00129,KP-00257,2026-03-01,Frais trop élevés,résolue,9
+R-00130,KP-00259,2026-03-04,Frais trop élevés,résolue,4
+R-00131,KP-00259,2026-04-14,Transaction échouée,résolue,3
+R-00132,KP-00261,2026-05-18,Frais trop élevés,résolue,1
+R-00133,KP-00264,2026-04-14,Retrait impossible chez l'agent,résolue,1
+R-00134,KP-00266,2026-01-09,Retrait impossible chez l'agent,résolue,5
+R-00135,KP-00268,2026-01-03,Tentative d'arnaque,en cours,
+R-00136,KP-00269,2026-06-27,Frais trop élevés,résolue,1
+R-00137,KP-00273,2026-04-22,Retrait impossible chez l'agent,résolue,12
+R-00138,KP-00273,2026-01-01,Compte bloqué,résolue,2
+R-00139,KP-00276,2026-05-29,Frais trop élevés,résolue,1
+R-00140,KP-00277,2026-02-10,Retrait impossible chez l'agent,résolue,9
+R-00141,KP-00278,2026-04-15,Tentative d'arnaque,résolue,1
+R-00142,KP-00283,2026-02-25,Retrait impossible chez l'agent,résolue,4
+R-00143,KP-00288,2026-05-28,Frais trop élevés,résolue,6
+R-00144,KP-00294,2026-01-29,Frais trop élevés,résolue,6
+R-00145,KP-00295,2026-03-25,Tentative d'arnaque,résolue,1
+R-00146,KP-00295,2026-01-26,Retrait impossible chez l'agent,résolue,1
+R-00147,KP-00297,2026-01-10,Retrait impossible chez l'agent,résolue,1
+R-00148,KP-00300,2026-03-15,Frais trop élevés,résolue,1
+R-00149,KP-00302,2026-03-27,Transaction échouée,résolue,10
+R-00150,KP-00304,2026-05-16,Frais trop élevés,résolue,1
+R-00151,KP-00305,2026-06-23,Transaction échouée,résolue,18
+R-00152,KP-00306,2026-05-01,Retrait impossible chez l'agent,résolue,4
+R-00153,KP-00306,2026-06-23,Retrait impossible chez l'agent,résolue,8
+R-00154,KP-00307,2026-01-23,Transaction échouée,résolue,3
+R-00155,KP-00310,2026-03-22,Transaction échouée,résolue,1
+R-00156,KP-00311,2026-04-10,Retrait impossible chez l'agent,résolue,1
+R-00157,KP-00313,2026-03-11,Transaction échouée,résolue,2
+R-00158,KP-00317,2026-01-26,Transaction échouée,résolue,2
+R-00159,KP-00317,2026-06-26,Frais trop élevés,résolue,1
+R-00160,KP-00318,2026-02-18,Frais trop élevés,résolue,1
+R-00161,KP-00322,2026-06-01,Compte bloqué,en cours,
+R-00162,KP-00324,2026-01-30,Tentative d'arnaque,résolue,14
+R-00163,KP-00325,2026-02-22,Transaction échouée,résolue,1
+R-00164,KP-00330,2026-02-21,Tentative d'arnaque,résolue,9
+R-00165,KP-00333,2026-05-01,Compte bloqué,résolue,1
+R-00166,KP-00335,2026-02-19,Transaction échouée,résolue,1
+R-00167,KP-00338,2026-05-06,Transaction échouée,résolue,5
+R-00168,KP-00339,2026-03-02,Retrait impossible chez l'agent,résolue,8
+R-00169,KP-00341,2026-01-04,Tentative d'arnaque,résolue,3
+R-00170,KP-00342,2026-04-03,Frais trop élevés,résolue,6
+R-00171,KP-00343,2026-05-17,Frais trop élevés,résolue,1
+R-00172,KP-00344,2026-04-10,Compte bloqué,résolue,26
+R-00173,KP-00345,2026-06-01,Frais trop élevés,résolue,1
+R-00174,KP-00346,2026-05-29,Retrait impossible chez l'agent,en cours,
+R-00175,KP-00349,2026-02-06,Compte bloqué,résolue,2
+R-00176,KP-00349,2026-04-07,Transaction échouée,résolue,14
+R-00177,KP-00352,2026-03-25,Compte bloqué,résolue,2
+R-00178,KP-00355,2026-03-09,Retrait impossible chez l'agent,résolue,5
+R-00179,KP-00362,2026-06-12,Frais trop élevés,résolue,11
+R-00180,KP-00362,2026-04-29,Retrait impossible chez l'agent,résolue,9
+R-00181,KP-00363,2026-06-28,Compte bloqué,résolue,1
+R-00182,KP-00365,2026-04-13,Retrait impossible chez l'agent,résolue,10
+R-00183,KP-00365,2026-05-27,Transaction échouée,résolue,7
+R-00184,KP-00366,2026-04-19,Retrait impossible chez l'agent,en cours,
+R-00185,KP-00368,2026-03-16,Frais trop élevés,résolue,1
+R-00186,KP-00369,2026-02-07,Tentative d'arnaque,résolue,5
+R-00187,KP-00369,2026-01-31,Frais trop élevés,résolue,4
+R-00188,KP-00372,2026-06-15,Frais trop élevés,résolue,4
+R-00189,KP-00374,2026-06-22,Transaction échouée,résolue,3
+R-00190,KP-00377,2026-05-30,Retrait impossible chez l'agent,résolue,10
+R-00191,KP-00382,2026-05-28,Retrait impossible chez l'agent,en cours,
+R-00192,KP-00384,2026-05-19,Retrait impossible chez l'agent,résolue,5
+R-00193,KP-00384,2026-05-25,Transaction échouée,résolue,3
+R-00194,KP-00385,2026-05-25,Transaction échouée,résolue,12
+R-00195,KP-00385,2026-01-04,Frais trop élevés,résolue,6
+R-00196,KP-00387,2026-06-11,Transaction échouée,résolue,1
+R-00197,KP-00388,2026-03-06,Retrait impossible chez l'agent,résolue,2
+R-00198,KP-00396,2026-03-31,Transaction échouée,résolue,8
+R-00199,KP-00399,2026-06-04,Transaction échouée,résolue,6
+R-00200,KP-00400,2026-02-10,Transaction échouée,résolue,2
+R-00201,KP-00404,2026-03-03,Tentative d'arnaque,résolue,6
+R-00202,KP-00405,2026-02-25,Transaction échouée,résolue,2
+R-00203,KP-00405,2026-02-05,Frais trop élevés,résolue,5
+R-00204,KP-00411,2026-05-08,Transaction échouée,résolue,3
+R-00205,KP-00413,2026-05-15,Frais trop élevés,résolue,1
+R-00206,KP-00413,2026-02-05,Transaction échouée,résolue,18
+R-00207,KP-00413,2026-04-10,Transaction échouée,résolue,6
+R-00208,KP-00422,2026-03-03,Frais trop élevés,résolue,7
+R-00209,KP-00427,2026-01-31,Transaction échouée,résolue,4
+R-00210,KP-00430,2026-03-06,Transaction échouée,en cours,
+R-00211,KP-00432,2026-02-10,Retrait impossible chez l'agent,résolue,4
+R-00212,KP-00432,2026-01-29,Transaction échouée,résolue,1
+R-00213,KP-00436,2026-06-30,Transaction échouée,résolue,8
+R-00214,KP-00437,2026-02-13,Frais trop élevés,résolue,6
+R-00215,KP-00442,2026-04-26,Transaction échouée,résolue,12
+R-00216,KP-00444,2026-04-26,Frais trop élevés,résolue,5
+R-00217,KP-00444,2026-03-29,Retrait impossible chez l'agent,résolue,3
+R-00218,KP-00444,2026-03-29,Frais trop élevés,résolue,6
+R-00219,KP-00444,2026-05-22,Frais trop élevés,résolue,2
+R-00220,KP-00449,2026-03-27,Tentative d'arnaque,résolue,1
+R-00221,KP-00450,2026-02-13,Frais trop élevés,résolue,1
+R-00222,KP-00451,2026-02-11,Transaction échouée,résolue,6
+R-00223,KP-00452,2026-02-05,Compte bloqué,résolue,4
+R-00224,KP-00455,2026-02-06,Frais trop élevés,résolue,1
+R-00225,KP-00457,2026-02-28,Tentative d'arnaque,résolue,10
+R-00226,KP-00458,2026-05-08,Tentative d'arnaque,résolue,1
+R-00227,KP-00461,2026-01-14,Retrait impossible chez l'agent,résolue,5
+R-00228,KP-00462,2026-04-09,Tentative d'arnaque,résolue,2
+R-00229,KP-00462,2026-02-16,Retrait impossible chez l'agent,résolue,27
+R-00230,KP-00466,2026-02-27,Retrait impossible chez l'agent,résolue,2
+R-00231,KP-00467,2026-02-12,Retrait impossible chez l'agent,résolue,2
+R-00232,KP-00467,2026-01-27,Compte bloqué,résolue,3
+R-00233,KP-00467,2026-06-08,Transaction échouée,résolue,3
+R-00234,KP-00467,2026-02-18,Frais trop élevés,résolue,3
+R-00235,KP-00472,2026-02-19,Transaction échouée,résolue,14
+R-00236,KP-00474,2026-01-04,Tentative d'arnaque,résolue,3
+R-00237,KP-00475,2026-06-27,Compte bloqué,résolue,2
+R-00238,KP-00477,2026-03-23,Frais trop élevés,résolue,3
+R-00239,KP-00477,2026-03-19,Compte bloqué,en cours,
+R-00240,KP-00479,2026-03-11,Frais trop élevés,résolue,6
+R-00241,KP-00481,2026-04-19,Compte bloqué,résolue,2
+R-00242,KP-00482,2026-06-11,Frais trop élevés,en cours,
+R-00243,KP-00483,2026-04-04,Transaction échouée,résolue,11
+R-00244,KP-00484,2026-01-17,Transaction échouée,résolue,12
+R-00245,KP-00485,2026-05-05,Tentative d'arnaque,résolue,9
+R-00246,KP-00487,2026-04-10,Compte bloqué,résolue,1
+R-00247,KP-00493,2026-01-11,Transaction échouée,résolue,11
+R-00248,KP-00494,2026-05-03,Compte bloqué,en cours,
+R-00249,KP-00495,2026-01-23,Frais trop élevés,résolue,5
+R-00250,KP-00496,2026-04-28,Frais trop élevés,résolue,4
+R-00251,KP-00504,2026-02-01,Transaction échouée,résolue,1
+R-00252,KP-00508,2026-06-01,Transaction échouée,résolue,1
+R-00253,KP-00508,2026-04-28,Frais trop élevés,résolue,1
+R-00254,KP-00508,2026-05-04,Transaction échouée,résolue,1
+R-00255,KP-00510,2026-04-14,Tentative d'arnaque,résolue,1
+R-00256,KP-00514,2026-04-28,Retrait impossible chez l'agent,résolue,1
+R-00257,KP-00515,2026-01-21,Tentative d'arnaque,résolue,1
+R-00258,KP-00515,2026-05-11,Frais trop élevés,résolue,1
+R-00259,KP-00517,2026-06-08,Transaction échouée,en cours,
+R-00260,KP-00523,2026-06-28,Frais trop élevés,résolue,2
+R-00261,KP-00524,2026-01-17,Compte bloqué,résolue,5
+R-00262,KP-00525,2026-04-29,Frais trop élevés,en cours,
+R-00263,KP-00528,2026-02-14,Retrait impossible chez l'agent,résolue,5
+R-00264,KP-00528,2026-01-05,Tentative d'arnaque,résolue,3
+R-00265,KP-00528,2026-03-26,Retrait impossible chez l'agent,résolue,2
+R-00266,KP-00529,2026-04-23,Frais trop élevés,résolue,9
+R-00267,KP-00530,2026-06-29,Retrait impossible chez l'agent,en cours,
+R-00268,KP-00531,2026-01-06,Retrait impossible chez l'agent,résolue,1
+R-00269,KP-00531,2026-05-15,Frais trop élevés,résolue,6
+R-00270,KP-00534,2026-03-05,Transaction échouée,résolue,1
+R-00271,KP-00536,2026-01-04,Retrait impossible chez l'agent,résolue,3
+R-00272,KP-00543,2026-03-27,Transaction échouée,résolue,3
+R-00273,KP-00546,2026-02-18,Frais trop élevés,en cours,
+R-00274,KP-00551,2026-03-31,Frais trop élevés,résolue,14
+R-00275,KP-00552,2026-06-29,Transaction échouée,résolue,1
+R-00276,KP-00553,2026-05-22,Retrait impossible chez l'agent,résolue,11
+R-00277,KP-00553,2026-05-07,Transaction échouée,résolue,3
+R-00278,KP-00554,2026-04-27,Transaction échouée,résolue,4
+R-00279,KP-00555,2026-01-14,Frais trop élevés,résolue,1
+R-00280,KP-00555,2026-02-02,Tentative d'arnaque,résolue,3
+R-00281,KP-00556,2026-04-24,Transaction échouée,résolue,1
+R-00282,KP-00556,2026-01-03,Transaction échouée,résolue,12
+R-00283,KP-00557,2026-03-09,Transaction échouée,résolue,2
+R-00284,KP-00558,2026-04-19,Frais trop élevés,résolue,10
+R-00285,KP-00562,2026-04-11,Tentative d'arnaque,résolue,6
+R-00286,KP-00568,2026-05-29,Compte bloqué,résolue,6
+R-00287,KP-00570,2026-03-31,Transaction échouée,résolue,2
+R-00288,KP-00571,2026-02-20,Frais trop élevés,en cours,
+R-00289,KP-00575,2026-03-31,Transaction échouée,résolue,11
+R-00290,KP-00575,2026-01-14,Frais trop élevés,résolue,7
+R-00291,KP-00575,2026-04-21,Compte bloqué,résolue,10
+R-00292,KP-00575,2026-02-22,Retrait impossible chez l'agent,résolue,1
+R-00293,KP-00575,2026-03-02,Compte bloqué,résolue,6
+R-00294,KP-00576,2026-03-29,Transaction échouée,résolue,1
+R-00295,KP-00579,2026-05-20,Frais trop élevés,résolue,7
+R-00296,KP-00582,2026-05-07,Transaction échouée,résolue,1
+R-00297,KP-00583,2026-05-21,Retrait impossible chez l'agent,résolue,5
+R-00298,KP-00583,2026-03-14,Frais trop élevés,résolue,5
+R-00299,KP-00584,2026-01-23,Compte bloqué,résolue,1
+R-00300,KP-00587,2026-01-18,Frais trop élevés,résolue,8
+R-00301,KP-00588,2026-01-21,Frais trop élevés,résolue,4
+R-00302,KP-00589,2026-01-14,Transaction échouée,résolue,2
+R-00303,KP-00591,2026-05-28,Frais trop élevés,résolue,2
+R-00304,KP-00593,2026-04-15,Compte bloqué,en cours,
+R-00305,KP-00594,2026-06-19,Compte bloqué,résolue,4
+R-00306,KP-00594,2026-04-11,Compte bloqué,en cours,
+R-00307,KP-00595,2026-04-15,Tentative d'arnaque,en cours,
+R-00308,KP-00596,2026-02-03,Frais trop élevés,résolue,2
+R-00309,KP-00597,2026-02-25,Frais trop élevés,résolue,5
+R-00310,KP-00597,2026-06-02,Retrait impossible chez l'agent,résolue,7
+R-00311,KP-00597,2026-01-03,Frais trop élevés,résolue,1
+R-00312,KP-00598,2026-03-21,Compte bloqué,résolue,2
+R-00313,KP-00599,2026-02-11,Frais trop élevés,résolue,7
+R-00314,KP-00603,2026-04-03,Transaction échouée,en cours,
+R-00315,KP-00603,2026-05-27,Frais trop élevés,en cours,
+R-00316,KP-00607,2026-05-31,Compte bloqué,résolue,20
+R-00317,KP-00607,2026-01-01,Transaction échouée,résolue,3
+R-00318,KP-00617,2026-02-02,Frais trop élevés,résolue,4
+R-00319,KP-00622,2026-03-17,Retrait impossible chez l'agent,résolue,1
+R-00320,KP-00623,2026-01-16,Transaction échouée,résolue,1
+R-00321,KP-00625,2026-03-03,Frais trop élevés,résolue,9
+R-00322,KP-00627,2026-02-19,Tentative d'arnaque,résolue,9
+R-00323,KP-00628,2026-01-30,Compte bloqué,en cours,
+R-00324,KP-00634,2026-03-29,Tentative d'arnaque,résolue,1
+R-00325,KP-00636,2026-05-14,Frais trop élevés,résolue,7
+R-00326,KP-00639,2026-03-04,Retrait impossible chez l'agent,résolue,6
+R-00327,KP-00640,2026-04-01,Retrait impossible chez l'agent,résolue,6
+R-00328,KP-00640,2026-04-21,Compte bloqué,résolue,8
+R-00329,KP-00642,2026-01-12,Transaction échouée,résolue,3
+R-00330,KP-00645,2026-03-28,Transaction échouée,résolue,15
+R-00331,KP-00649,2026-04-24,Compte bloqué,résolue,1
+R-00332,KP-00649,2026-06-27,Frais trop élevés,résolue,8
+R-00333,KP-00650,2026-06-23,Transaction échouée,en cours,
+R-00334,KP-00651,2026-05-28,Transaction échouée,résolue,14
+R-00335,KP-00653,2026-05-31,Transaction échouée,en cours,
+R-00336,KP-00655,2026-05-05,Transaction échouée,résolue,6
+R-00337,KP-00655,2026-05-08,Transaction échouée,résolue,4
+R-00338,KP-00657,2026-06-14,Transaction échouée,résolue,1
+R-00339,KP-00658,2026-03-04,Compte bloqué,résolue,1
+R-00340,KP-00661,2026-06-07,Frais trop élevés,résolue,13
+R-00341,KP-00664,2026-04-05,Frais trop élevés,résolue,7
+R-00342,KP-00665,2026-06-01,Frais trop élevés,résolue,11
+R-00343,KP-00665,2026-06-15,Frais trop élevés,résolue,8
+R-00344,KP-00666,2026-03-16,Transaction échouée,résolue,1
+R-00345,KP-00667,2026-06-30,Frais trop élevés,en cours,
+R-00346,KP-00667,2026-04-28,Compte bloqué,résolue,6
+R-00347,KP-00669,2026-03-18,Frais trop élevés,résolue,2
+R-00348,KP-00670,2026-05-07,Transaction échouée,résolue,1
+R-00349,KP-00671,2026-04-22,Frais trop élevés,résolue,5
+R-00350,KP-00672,2026-06-18,Transaction échouée,résolue,1
+R-00351,KP-00673,2026-03-10,Frais trop élevés,résolue,1
+R-00352,KP-00677,2026-03-31,Frais trop élevés,résolue,5
+R-00353,KP-00679,2026-04-13,Frais trop élevés,résolue,8
+R-00354,KP-00680,2026-06-18,Compte bloqué,résolue,1
+R-00355,KP-00681,2026-06-09,Frais trop élevés,en cours,
+R-00356,KP-00682,2026-04-19,Transaction échouée,résolue,5
+R-00357,KP-00682,2026-03-23,Compte bloqué,résolue,5
+R-00358,KP-00682,2026-01-01,Transaction échouée,résolue,1
+R-00359,KP-00686,2026-02-15,Tentative d'arnaque,en cours,
+R-00360,KP-00690,2026-01-19,Compte bloqué,résolue,3
+R-00361,KP-00693,2026-03-11,Transaction échouée,résolue,2
+R-00362,KP-00693,2026-05-31,Transaction échouée,résolue,1
+R-00363,KP-00695,2026-06-17,Tentative d'arnaque,en cours,
+R-00364,KP-00697,2026-01-01,Transaction échouée,résolue,6
+R-00365,KP-00697,2026-03-01,Compte bloqué,résolue,11
+R-00366,KP-00698,2026-04-08,Transaction échouée,résolue,1
+R-00367,KP-00702,2026-04-13,Transaction échouée,résolue,2
+R-00368,KP-00704,2026-01-20,Frais trop élevés,résolue,1
+R-00369,KP-00710,2026-01-13,Transaction échouée,résolue,5
+R-00370,KP-00710,2026-02-27,Transaction échouée,résolue,21
+R-00371,KP-00711,2026-01-10,Frais trop élevés,en cours,
+R-00372,KP-00712,2026-04-28,Transaction échouée,résolue,8
+R-00373,KP-00714,2026-02-24,Retrait impossible chez l'agent,en cours,
+R-00374,KP-00715,2026-02-16,Tentative d'arnaque,résolue,3
+R-00375,KP-00716,2026-02-06,Transaction échouée,résolue,3
+R-00376,KP-00717,2026-05-03,Frais trop élevés,résolue,1
+R-00377,KP-00719,2026-04-26,Tentative d'arnaque,résolue,13
+R-00378,KP-00719,2026-04-29,Tentative d'arnaque,résolue,3
+R-00379,KP-00720,2026-01-26,Transaction échouée,en cours,
+R-00380,KP-00721,2026-03-31,Retrait impossible chez l'agent,résolue,2
+R-00381,KP-00723,2026-01-04,Tentative d'arnaque,résolue,4
+R-00382,KP-00724,2026-02-08,Transaction échouée,résolue,6
+R-00383,KP-00726,2026-01-21,Tentative d'arnaque,résolue,3
+R-00384,KP-00726,2026-01-04,Tentative d'arnaque,résolue,6
+R-00385,KP-00727,2026-02-08,Retrait impossible chez l'agent,résolue,1
+R-00386,KP-00733,2026-01-27,Frais trop élevés,résolue,4
+R-00387,KP-00733,2026-02-25,Frais trop élevés,résolue,2
+R-00388,KP-00733,2026-04-15,Retrait impossible chez l'agent,en cours,
+R-00389,KP-00737,2026-03-03,Frais trop élevés,résolue,2
+R-00390,KP-00738,2026-03-27,Retrait impossible chez l'agent,en cours,
+R-00391,KP-00738,2026-05-08,Frais trop élevés,résolue,8
+R-00392,KP-00739,2026-01-08,Compte bloqué,résolue,7
+R-00393,KP-00739,2026-04-29,Frais trop élevés,en cours,
+R-00394,KP-00740,2026-05-02,Frais trop élevés,résolue,5
+R-00395,KP-00741,2026-02-27,Compte bloqué,en cours,
+R-00396,KP-00743,2026-05-10,Frais trop élevés,résolue,5
+R-00397,KP-00745,2026-05-21,Transaction échouée,résolue,4
+R-00398,KP-00749,2026-03-30,Transaction échouée,résolue,1
+R-00399,KP-00749,2026-05-22,Frais trop élevés,résolue,8
+R-00400,KP-00750,2026-01-09,Transaction échouée,résolue,1
+R-00401,KP-00751,2026-04-25,Transaction échouée,résolue,1
+R-00402,KP-00755,2026-06-14,Frais trop élevés,résolue,1
+R-00403,KP-00756,2026-03-16,Frais trop élevés,résolue,4
+R-00404,KP-00756,2026-06-14,Tentative d'arnaque,résolue,2
+R-00405,KP-00756,2026-03-02,Transaction échouée,résolue,2
+R-00406,KP-00758,2026-05-12,Transaction échouée,résolue,4
+R-00407,KP-00758,2026-03-03,Compte bloqué,résolue,3
+R-00408,KP-00759,2026-04-16,Tentative d'arnaque,en cours,
+R-00409,KP-00760,2026-06-23,Frais trop élevés,résolue,4
+R-00410,KP-00766,2026-04-22,Frais trop élevés,résolue,1
+R-00411,KP-00767,2026-02-18,Frais trop élevés,résolue,1
+R-00412,KP-00767,2026-02-25,Transaction échouée,résolue,1
+R-00413,KP-00767,2026-01-07,Frais trop élevés,résolue,3
+R-00414,KP-00767,2026-06-08,Compte bloqué,résolue,1
+R-00415,KP-00768,2026-02-10,Frais trop élevés,résolue,7
+R-00416,KP-00770,2026-01-26,Compte bloqué,résolue,1
+R-00417,KP-00771,2026-04-25,Tentative d'arnaque,résolue,1
+R-00418,KP-00774,2026-04-24,Retrait impossible chez l'agent,résolue,1
+R-00419,KP-00775,2026-06-14,Frais trop élevés,résolue,5
+R-00420,KP-00779,2026-02-14,Transaction échouée,résolue,3
+R-00421,KP-00780,2026-01-24,Transaction échouée,résolue,2
+R-00422,KP-00781,2026-04-23,Frais trop élevés,résolue,3
+R-00423,KP-00782,2026-02-27,Compte bloqué,résolue,21
+R-00424,KP-00783,2026-06-09,Retrait impossible chez l'agent,résolue,1
+R-00425,KP-00785,2026-01-01,Compte bloqué,résolue,2
+R-00426,KP-00785,2026-05-26,Tentative d'arnaque,résolue,1
+R-00427,KP-00786,2026-04-25,Transaction échouée,résolue,6
+R-00428,KP-00788,2026-03-03,Frais trop élevés,résolue,4
+R-00429,KP-00790,2026-03-31,Transaction échouée,résolue,2
+R-00430,KP-00793,2026-03-29,Transaction échouée,en cours,
+R-00431,KP-00794,2026-06-24,Tentative d'arnaque,résolue,1
+R-00432,KP-00795,2026-05-14,Frais trop élevés,résolue,3
+R-00433,KP-00798,2026-04-01,Frais trop élevés,résolue,3
+R-00434,KP-00804,2026-06-08,Frais trop élevés,résolue,3
+R-00435,KP-00805,2026-05-26,Compte bloqué,résolue,19
+R-00436,KP-00807,2026-05-11,Retrait impossible chez l'agent,résolue,7
+R-00437,KP-00809,2026-03-02,Tentative d'arnaque,en cours,
+R-00438,KP-00813,2026-04-14,Retrait impossible chez l'agent,résolue,13
+R-00439,KP-00813,2026-01-14,Frais trop élevés,résolue,15
+R-00440,KP-00813,2026-04-25,Retrait impossible chez l'agent,résolue,5
+R-00441,KP-00813,2026-06-22,Frais trop élevés,résolue,4
+R-00442,KP-00813,2026-03-10,Retrait impossible chez l'agent,résolue,2
+R-00443,KP-00816,2026-06-07,Transaction échouée,résolue,1
+R-00444,KP-00816,2026-05-01,Frais trop élevés,résolue,3
+R-00445,KP-00817,2026-01-27,Transaction échouée,résolue,8
+R-00446,KP-00817,2026-04-11,Frais trop élevés,résolue,2
+R-00447,KP-00829,2026-05-14,Compte bloqué,résolue,3
+R-00448,KP-00829,2026-03-16,Transaction échouée,résolue,2
+R-00449,KP-00833,2026-01-05,Retrait impossible chez l'agent,résolue,6
+R-00450,KP-00838,2026-06-21,Frais trop élevés,résolue,11
+R-00451,KP-00840,2026-04-10,Transaction échouée,résolue,5
+R-00452,KP-00840,2026-05-17,Transaction échouée,résolue,1
+R-00453,KP-00841,2026-01-01,Transaction échouée,en cours,
+R-00454,KP-00847,2026-02-16,Tentative d'arnaque,résolue,1
+R-00455,KP-00849,2026-06-27,Frais trop élevés,résolue,10
+R-00456,KP-00856,2026-03-18,Transaction échouée,résolue,1
+R-00457,KP-00858,2026-02-19,Tentative d'arnaque,résolue,7
+R-00458,KP-00861,2026-04-29,Retrait impossible chez l'agent,résolue,2
+R-00459,KP-00862,2026-04-17,Tentative d'arnaque,résolue,4
+R-00460,KP-00866,2026-01-15,Tentative d'arnaque,résolue,3
+R-00461,KP-00872,2026-05-15,Retrait impossible chez l'agent,résolue,7
+R-00462,KP-00873,2026-06-27,Transaction échouée,résolue,4
+R-00463,KP-00877,2026-06-10,Retrait impossible chez l'agent,résolue,7
+R-00464,KP-00878,2026-04-05,Frais trop élevés,résolue,2
+R-00465,KP-00879,2026-04-11,Transaction échouée,résolue,5
+R-00466,KP-00885,2026-05-29,Transaction échouée,résolue,2
+R-00467,KP-00888,2026-04-05,Frais trop élevés,résolue,6
+R-00468,KP-00891,2026-05-28,Retrait impossible chez l'agent,en cours,
+R-00469,KP-00892,2026-01-25,Transaction échouée,en cours,
+R-00470,KP-00899,2026-05-08,Frais trop élevés,résolue,1
+R-00471,KP-00901,2026-02-19,Retrait impossible chez l'agent,résolue,8
+R-00472,KP-00902,2026-01-28,Tentative d'arnaque,en cours,
+R-00473,KP-00903,2026-01-02,Transaction échouée,résolue,1
+R-00474,KP-00905,2026-04-28,Frais trop élevés,résolue,3
+R-00475,KP-00909,2026-03-17,Retrait impossible chez l'agent,résolue,1
+R-00476,KP-00909,2026-05-23,Frais trop élevés,résolue,2
+R-00477,KP-00910,2026-02-18,Transaction échouée,résolue,3
+R-00478,KP-00911,2026-03-31,Tentative d'arnaque,en cours,
+R-00479,KP-00913,2026-06-17,Transaction échouée,résolue,7
+R-00480,KP-00913,2026-05-04,Transaction échouée,résolue,3
+R-00481,KP-00915,2026-06-25,Frais trop élevés,résolue,1
+R-00482,KP-00919,2026-01-04,Compte bloqué,résolue,1
+R-00483,KP-00920,2026-04-08,Retrait impossible chez l'agent,résolue,2
+R-00484,KP-00923,2026-02-26,Tentative d'arnaque,en cours,
+R-00485,KP-00924,2026-06-14,Transaction échouée,résolue,7
+R-00486,KP-00925,2026-06-19,Transaction échouée,résolue,1
+R-00487,KP-00925,2026-05-30,Tentative d'arnaque,en cours,
+R-00488,KP-00926,2026-02-22,Frais trop élevés,résolue,1
+R-00489,KP-00927,2026-06-02,Frais trop élevés,résolue,11
+R-00490,KP-00929,2026-05-16,Compte bloqué,résolue,9
+R-00491,KP-00930,2026-01-18,Transaction échouée,résolue,3
+R-00492,KP-00937,2026-06-05,Transaction échouée,en cours,
+R-00493,KP-00938,2026-04-03,Retrait impossible chez l'agent,résolue,6
+R-00494,KP-00944,2026-05-05,Transaction échouée,résolue,3
+R-00495,KP-00945,2026-02-23,Frais trop élevés,résolue,6
+R-00496,KP-00945,2026-04-28,Transaction échouée,résolue,7
+R-00497,KP-00947,2026-02-09,Compte bloqué,résolue,4
+R-00498,KP-00950,2026-03-01,Frais trop élevés,résolue,10
+R-00499,KP-00956,2026-05-23,Transaction échouée,résolue,3
+R-00500,KP-00957,2026-05-04,Transaction échouée,résolue,8
+R-00501,KP-00957,2026-05-29,Tentative d'arnaque,résolue,3
+R-00502,KP-00957,2026-01-23,Frais trop élevés,résolue,3
+R-00503,KP-00961,2026-01-31,Retrait impossible chez l'agent,résolue,9
+R-00504,KP-00966,2026-05-11,Transaction échouée,résolue,1
+R-00505,KP-00967,2026-03-16,Retrait impossible chez l'agent,résolue,6
+R-00506,KP-00972,2026-02-21,Transaction échouée,résolue,2
+R-00507,KP-00973,2026-01-26,Tentative d'arnaque,en cours,
+R-00508,KP-00974,2026-04-30,Tentative d'arnaque,résolue,1
+R-00509,KP-00974,2026-05-29,Compte bloqué,en cours,
+R-00510,KP-00975,2026-04-11,Retrait impossible chez l'agent,résolue,2
+R-00511,KP-00976,2026-04-13,Tentative d'arnaque,résolue,3
+R-00512,KP-00976,2026-02-09,Transaction échouée,résolue,1
+R-00513,KP-00980,2026-06-02,Retrait impossible chez l'agent,résolue,1
+R-00514,KP-00980,2026-04-26,Transaction échouée,résolue,4
+R-00515,KP-00983,2026-03-06,Retrait impossible chez l'agent,résolue,3
+R-00516,KP-00987,2026-05-12,Retrait impossible chez l'agent,en cours,
+R-00517,KP-00991,2026-02-03,Transaction échouée,résolue,15
+R-00518,KP-00994,2026-06-11,Frais trop élevés,résolue,3
+R-00519,KP-00998,2026-06-16,Transaction échouée,résolue,6
+R-00520,KP-00998,2026-04-09,Compte bloqué,résolue,8
+R-00521,KP-00999,2026-02-05,Compte bloqué,résolue,5
+R-00522,KP-00999,2026-02-04,Tentative d'arnaque,résolue,4
+R-00523,KP-01001,2026-06-16,Retrait impossible chez l'agent,résolue,4
+R-00524,KP-01003,2026-06-14,Transaction échouée,résolue,3
+R-00525,KP-01003,2026-06-24,Tentative d'arnaque,en cours,
+R-00526,KP-01004,2026-03-03,Frais trop élevés,résolue,10
+R-00527,KP-01007,2026-06-12,Compte bloqué,résolue,5
+R-00528,KP-01013,2026-03-09,Transaction échouée,en cours,
+R-00529,KP-01015,2026-04-15,Tentative d'arnaque,résolue,1
+R-00530,KP-01015,2026-03-23,Transaction échouée,résolue,17
+R-00531,KP-01017,2026-03-07,Transaction échouée,résolue,3
+R-00532,KP-01019,2026-06-02,Transaction échouée,résolue,7
+R-00533,KP-01019,2026-04-09,Transaction échouée,résolue,1
+R-00534,KP-01020,2026-03-18,Retrait impossible chez l'agent,résolue,5
+R-00535,KP-01024,2026-01-26,Transaction échouée,résolue,18
+R-00536,KP-01031,2026-01-05,Transaction échouée,résolue,4
+R-00537,KP-01034,2026-06-12,Compte bloqué,en cours,
+R-00538,KP-01035,2026-05-02,Frais trop élevés,résolue,2
+R-00539,KP-01036,2026-03-15,Transaction échouée,résolue,2
+R-00540,KP-01038,2026-04-21,Frais trop élevés,résolue,6
+R-00541,KP-01038,2026-04-13,Frais trop élevés,résolue,6
+R-00542,KP-01038,2026-05-30,Retrait impossible chez l'agent,résolue,10
+R-00543,KP-01039,2026-02-04,Retrait impossible chez l'agent,résolue,8
+R-00544,KP-01039,2026-06-27,Retrait impossible chez l'agent,résolue,12
+R-00545,KP-01040,2026-01-30,Compte bloqué,résolue,1
+R-00546,KP-01041,2026-02-09,Retrait impossible chez l'agent,résolue,2
+R-00547,KP-01041,2026-01-17,Transaction échouée,résolue,2
+R-00548,KP-01041,2026-01-26,Retrait impossible chez l'agent,résolue,1
+R-00549,KP-01043,2026-03-10,Retrait impossible chez l'agent,résolue,4
+R-00550,KP-01048,2026-04-06,Tentative d'arnaque,résolue,1
+R-00551,KP-01050,2026-05-04,Tentative d'arnaque,résolue,4
+R-00552,KP-01051,2026-06-12,Tentative d'arnaque,résolue,1
+R-00553,KP-01052,2026-05-25,Frais trop élevés,résolue,5
+R-00554,KP-01058,2026-06-27,Transaction échouée,résolue,3
+R-00555,KP-01060,2026-05-07,Frais trop élevés,résolue,3
+R-00556,KP-01062,2026-02-09,Transaction échouée,résolue,11
+R-00557,KP-01063,2026-04-01,Frais trop élevés,résolue,1
+R-00558,KP-01063,2026-06-15,Retrait impossible chez l'agent,résolue,1
+R-00559,KP-01065,2026-03-01,Transaction échouée,résolue,7
+R-00560,KP-01066,2026-03-24,Retrait impossible chez l'agent,en cours,
+R-00561,KP-01069,2026-02-05,Transaction échouée,résolue,5
+R-00562,KP-01069,2026-02-25,Frais trop élevés,résolue,1
+R-00563,KP-01081,2026-04-29,Frais trop élevés,résolue,9
+R-00564,KP-01084,2026-04-25,Tentative d'arnaque,résolue,4
+R-00565,KP-01084,2026-01-28,Transaction échouée,résolue,5
+R-00566,KP-01088,2026-01-01,Retrait impossible chez l'agent,résolue,7
+R-00567,KP-01089,2026-02-06,Retrait impossible chez l'agent,en cours,
+R-00568,KP-01090,2026-04-19,Retrait impossible chez l'agent,résolue,3
+R-00569,KP-01093,2026-05-06,Tentative d'arnaque,résolue,3
+R-00570,KP-01094,2026-02-09,Retrait impossible chez l'agent,résolue,7
+R-00571,KP-01094,2026-02-16,Transaction échouée,résolue,6
+R-00572,KP-01098,2026-05-08,Transaction échouée,résolue,3
+R-00573,KP-01099,2026-02-20,Transaction échouée,résolue,1
+R-00574,KP-01101,2026-01-31,Compte bloqué,résolue,3
+R-00575,KP-01103,2026-06-25,Compte bloqué,résolue,1
+R-00576,KP-01103,2026-02-22,Transaction échouée,en cours,
+R-00577,KP-01105,2026-06-03,Transaction échouée,résolue,7
+R-00578,KP-01108,2026-01-02,Frais trop élevés,résolue,6
+R-00579,KP-01110,2026-06-27,Frais trop élevés,résolue,4
+R-00580,KP-01110,2026-01-17,Retrait impossible chez l'agent,résolue,5
+R-00581,KP-01110,2026-01-12,Transaction échouée,résolue,1
+R-00582,KP-01113,2026-03-28,Retrait impossible chez l'agent,résolue,6
+R-00583,KP-01117,2026-01-25,Transaction échouée,résolue,1
+R-00584,KP-01118,2026-02-19,Frais trop élevés,en cours,
+R-00585,KP-01118,2026-02-16,Compte bloqué,résolue,4
+R-00586,KP-01119,2026-03-27,Tentative d'arnaque,en cours,
+R-00587,KP-01124,2026-05-16,Frais trop élevés,résolue,10
+R-00588,KP-01127,2026-06-05,Frais trop élevés,résolue,1
+R-00589,KP-01127,2026-06-20,Compte bloqué,en cours,
+R-00590,KP-01129,2026-01-08,Frais trop élevés,résolue,7
+R-00591,KP-01130,2026-06-07,Compte bloqué,résolue,2
+R-00592,KP-01131,2026-04-23,Transaction échouée,résolue,7
+R-00593,KP-01133,2026-05-19,Frais trop élevés,résolue,1
+R-00594,KP-01136,2026-04-14,Retrait impossible chez l'agent,résolue,2
+R-00595,KP-01137,2026-01-29,Compte bloqué,résolue,1
+R-00596,KP-01139,2026-05-05,Compte bloqué,résolue,1
+R-00597,KP-01145,2026-05-02,Frais trop élevés,résolue,3
+R-00598,KP-01147,2026-01-21,Retrait impossible chez l'agent,en cours,
+R-00599,KP-01148,2026-06-13,Transaction échouée,résolue,21
+R-00600,KP-01148,2026-05-05,Transaction échouée,résolue,5
+R-00601,KP-01149,2026-03-31,Transaction échouée,résolue,2
+R-00602,KP-01151,2026-03-24,Transaction échouée,en cours,
+R-00603,KP-01151,2026-05-19,Retrait impossible chez l'agent,résolue,16
+R-00604,KP-01154,2026-02-21,Tentative d'arnaque,résolue,10
+R-00605,KP-01162,2026-03-22,Tentative d'arnaque,résolue,3
+R-00606,KP-01163,2026-05-02,Tentative d'arnaque,en cours,
+R-00607,KP-01165,2026-04-07,Frais trop élevés,résolue,1
+R-00608,KP-01166,2026-01-01,Transaction échouée,résolue,10
+R-00609,KP-01166,2026-05-20,Frais trop élevés,résolue,7
+R-00610,KP-01167,2026-05-16,Frais trop élevés,résolue,1
+R-00611,KP-01170,2026-01-14,Transaction échouée,résolue,6
+R-00612,KP-01176,2026-06-25,Transaction échouée,résolue,8
+R-00613,KP-01178,2026-05-20,Frais trop élevés,résolue,2
+R-00614,KP-01178,2026-03-27,Frais trop élevés,résolue,1
+R-00615,KP-01180,2026-05-08,Transaction échouée,résolue,5
+R-00616,KP-01181,2026-05-16,Transaction échouée,en cours,
+R-00617,KP-01181,2026-03-03,Retrait impossible chez l'agent,résolue,4
+R-00618,KP-01182,2026-01-25,Transaction échouée,résolue,3
+R-00619,KP-01182,2026-04-19,Transaction échouée,résolue,1
+R-00620,KP-01183,2026-02-19,Retrait impossible chez l'agent,en cours,
+R-00621,KP-01185,2026-06-04,Compte bloqué,en cours,
+R-00622,KP-01185,2026-05-22,Frais trop élevés,résolue,5
+R-00623,KP-01186,2026-01-07,Frais trop élevés,résolue,5
+R-00624,KP-01189,2026-04-06,Tentative d'arnaque,résolue,1
+R-00625,KP-01189,2026-05-19,Frais trop élevés,résolue,3
+R-00626,KP-01190,2026-05-08,Frais trop élevés,résolue,4
+R-00627,KP-01196,2026-06-19,Frais trop élevés,résolue,6
+R-00628,KP-01197,2026-03-05,Transaction échouée,résolue,2
+R-00629,KP-01197,2026-01-13,Compte bloqué,résolue,1
+R-00630,KP-01199,2026-05-03,Retrait impossible chez l'agent,résolue,15
+R-00631,KP-01201,2026-02-06,Retrait impossible chez l'agent,résolue,3
+R-00632,KP-01201,2026-01-18,Retrait impossible chez l'agent,en cours,
+R-00633,KP-01202,2026-06-13,Transaction échouée,résolue,3
+R-00634,KP-01211,2026-01-13,Frais trop élevés,résolue,4
+R-00635,KP-01211,2026-03-16,Retrait impossible chez l'agent,résolue,5
+R-00636,KP-01211,2026-01-19,Transaction échouée,résolue,3
+R-00637,KP-01221,2026-05-24,Frais trop élevés,résolue,3
+R-00638,KP-01221,2026-03-25,Frais trop élevés,résolue,6
+R-00639,KP-01223,2026-04-10,Frais trop élevés,résolue,1
+R-00640,KP-01223,2026-06-16,Retrait impossible chez l'agent,résolue,1
+R-00641,KP-01225,2026-02-14,Tentative d'arnaque,résolue,4
+R-00642,KP-01229,2026-04-12,Frais trop élevés,résolue,10
+R-00643,KP-01231,2026-05-01,Transaction échouée,résolue,1
+R-00644,KP-01232,2026-06-15,Frais trop élevés,résolue,5
+R-00645,KP-01232,2026-01-08,Compte bloqué,résolue,6
+R-00646,KP-01234,2026-04-10,Frais trop élevés,résolue,1
+R-00647,KP-01237,2026-01-20,Tentative d'arnaque,résolue,13
+R-00648,KP-01242,2026-02-09,Frais trop élevés,résolue,6
+R-00649,KP-01242,2026-05-21,Transaction échouée,résolue,7
+R-00650,KP-01250,2026-03-08,Frais trop élevés,résolue,6
+R-00651,KP-01251,2026-01-29,Retrait impossible chez l'agent,résolue,1
+R-00652,KP-01252,2026-04-17,Tentative d'arnaque,résolue,1
+R-00653,KP-01254,2026-02-02,Tentative d'arnaque,en cours,
+R-00654,KP-01259,2026-05-04,Retrait impossible chez l'agent,résolue,8
+R-00655,KP-01260,2026-06-27,Frais trop élevés,en cours,
+R-00656,KP-01261,2026-06-19,Tentative d'arnaque,résolue,5
+R-00657,KP-01261,2026-06-11,Compte bloqué,résolue,5
+R-00658,KP-01261,2026-04-25,Transaction échouée,en cours,
+R-00659,KP-01262,2026-06-03,Frais trop élevés,résolue,1
+R-00660,KP-01263,2026-05-26,Retrait impossible chez l'agent,résolue,12
+R-00661,KP-01265,2026-02-12,Compte bloqué,en cours,
+R-00662,KP-01267,2026-04-06,Transaction échouée,résolue,4
+R-00663,KP-01268,2026-03-03,Transaction échouée,résolue,15
+R-00664,KP-01268,2026-04-13,Frais trop élevés,résolue,5
+R-00665,KP-01271,2026-05-01,Transaction échouée,résolue,2
+R-00666,KP-01274,2026-01-18,Frais trop élevés,résolue,3
+R-00667,KP-01275,2026-06-27,Retrait impossible chez l'agent,en cours,
+R-00668,KP-01275,2026-02-01,Tentative d'arnaque,résolue,10
+R-00669,KP-01276,2026-04-19,Retrait impossible chez l'agent,résolue,21
+R-00670,KP-01277,2026-02-06,Tentative d'arnaque,résolue,1
+R-00671,KP-01278,2026-03-09,Transaction échouée,résolue,1
+R-00672,KP-01278,2026-02-25,Retrait impossible chez l'agent,résolue,1
+R-00673,KP-01284,2026-04-13,Transaction échouée,résolue,13
+R-00674,KP-01285,2026-01-02,Transaction échouée,en cours,
+R-00675,KP-01288,2026-05-26,Compte bloqué,résolue,4
+R-00676,KP-01289,2026-06-13,Retrait impossible chez l'agent,résolue,1
+R-00677,KP-01289,2026-06-05,Retrait impossible chez l'agent,résolue,1
+R-00678,KP-01292,2026-04-25,Transaction échouée,résolue,2
+R-00679,KP-01293,2026-05-03,Transaction échouée,résolue,1
+R-00680,KP-01294,2026-06-27,Tentative d'arnaque,résolue,1
+R-00681,KP-01294,2026-05-11,Transaction échouée,résolue,1
+R-00682,KP-01296,2026-03-29,Frais trop élevés,résolue,5
+R-00683,KP-01297,2026-01-12,Retrait impossible chez l'agent,résolue,2
+R-00684,KP-01297,2026-01-21,Compte bloqué,résolue,3
+R-00685,KP-01299,2026-04-23,Transaction échouée,en cours,
+R-00686,KP-01300,2026-02-21,Retrait impossible chez l'agent,résolue,7
+R-00687,KP-01303,2026-06-14,Transaction échouée,en cours,
+R-00688,KP-01304,2026-05-16,Compte bloqué,résolue,13
+R-00689,KP-01311,2026-04-13,Compte bloqué,résolue,2
+R-00690,KP-01311,2026-03-15,Tentative d'arnaque,résolue,2
+R-00691,KP-01315,2026-01-18,Tentative d'arnaque,en cours,
+R-00692,KP-01317,2026-02-21,Transaction échouée,résolue,4
+R-00693,KP-01320,2026-03-28,Compte bloqué,résolue,8
+R-00694,KP-01321,2026-01-08,Transaction échouée,résolue,6
+R-00695,KP-01322,2026-04-10,Frais trop élevés,résolue,10
+R-00696,KP-01324,2026-03-01,Transaction échouée,résolue,3
+R-00697,KP-01326,2026-02-22,Transaction échouée,résolue,1
+R-00698,KP-01327,2026-04-21,Retrait impossible chez l'agent,résolue,1
+R-00699,KP-01330,2026-01-12,Tentative d'arnaque,résolue,3
+R-00700,KP-01332,2026-05-29,Transaction échouée,résolue,8
+R-00701,KP-01333,2026-06-16,Compte bloqué,résolue,3
+R-00702,KP-01334,2026-03-19,Tentative d'arnaque,en cours,
+R-00703,KP-01336,2026-03-26,Tentative d'arnaque,résolue,5
+R-00704,KP-01339,2026-05-27,Retrait impossible chez l'agent,en cours,
+R-00705,KP-01344,2026-06-22,Transaction échouée,résolue,1
+R-00706,KP-01345,2026-03-21,Transaction échouée,en cours,
+R-00707,KP-01347,2026-05-11,Compte bloqué,résolue,2
+R-00708,KP-01347,2026-01-10,Retrait impossible chez l'agent,résolue,2
+R-00709,KP-01349,2026-04-16,Retrait impossible chez l'agent,résolue,3
+R-00710,KP-01355,2026-06-05,Frais trop élevés,résolue,2
+R-00711,KP-01356,2026-04-02,Tentative d'arnaque,résolue,6
+R-00712,KP-01361,2026-06-05,Frais trop élevés,en cours,
+R-00713,KP-01364,2026-02-27,Retrait impossible chez l'agent,résolue,6
+R-00714,KP-01365,2026-05-06,Tentative d'arnaque,résolue,7
+R-00715,KP-01365,2026-01-12,Transaction échouée,résolue,4
+R-00716,KP-01366,2026-01-03,Retrait impossible chez l'agent,résolue,2
+R-00717,KP-01371,2026-03-08,Retrait impossible chez l'agent,résolue,6
+R-00718,KP-01372,2026-05-14,Transaction échouée,résolue,1
+R-00719,KP-01372,2026-04-15,Transaction échouée,résolue,1
+R-00720,KP-01373,2026-01-05,Compte bloqué,résolue,2
+R-00721,KP-01375,2026-06-29,Frais trop élevés,résolue,2
+R-00722,KP-01375,2026-04-24,Frais trop élevés,résolue,2
+R-00723,KP-01379,2026-04-30,Compte bloqué,résolue,4
+R-00724,KP-01381,2026-05-25,Tentative d'arnaque,résolue,12
+R-00725,KP-01383,2026-05-17,Retrait impossible chez l'agent,en cours,
+R-00726,KP-01386,2026-01-03,Tentative d'arnaque,en cours,
+R-00727,KP-01387,2026-04-08,Transaction échouée,résolue,1
+R-00728,KP-01387,2026-04-16,Transaction échouée,en cours,
+R-00729,KP-01387,2026-02-19,Frais trop élevés,résolue,6
+R-00730,KP-01389,2026-06-01,Retrait impossible chez l'agent,résolue,8
+R-00731,KP-01390,2026-06-22,Frais trop élevés,résolue,1
+R-00732,KP-01394,2026-04-16,Compte bloqué,en cours,
+R-00733,KP-01394,2026-01-07,Transaction échouée,résolue,4
+R-00734,KP-01394,2026-01-10,Frais trop élevés,résolue,1
+R-00735,KP-01398,2026-05-30,Frais trop élevés,résolue,2
+R-00736,KP-01398,2026-06-15,Frais trop élevés,résolue,12
+R-00737,KP-01399,2026-06-20,Transaction échouée,résolue,2
+R-00738,KP-01399,2026-05-20,Transaction échouée,résolue,1
+R-00739,KP-01401,2026-05-24,Transaction échouée,résolue,1
+R-00740,KP-01401,2026-06-20,Compte bloqué,résolue,7
+R-00741,KP-01401,2026-01-16,Retrait impossible chez l'agent,résolue,19
+R-00742,KP-01402,2026-06-19,Retrait impossible chez l'agent,en cours,
+R-00743,KP-01402,2026-03-27,Retrait impossible chez l'agent,en cours,
+R-00744,KP-01402,2026-06-16,Transaction échouée,résolue,9
+R-00745,KP-01402,2026-03-04,Frais trop élevés,en cours,
+R-00746,KP-01404,2026-04-22,Tentative d'arnaque,résolue,1
+R-00747,KP-01405,2026-05-18,Retrait impossible chez l'agent,résolue,11
+R-00748,KP-01410,2026-04-24,Tentative d'arnaque,résolue,17
+R-00749,KP-01411,2026-01-15,Tentative d'arnaque,résolue,1
+R-00750,KP-01412,2026-02-04,Frais trop élevés,résolue,6
+R-00751,KP-01414,2026-05-02,Retrait impossible chez l'agent,résolue,5
+R-00752,KP-01414,2026-02-03,Frais trop élevés,résolue,2
+R-00753,KP-01417,2026-04-15,Transaction échouée,résolue,1
+R-00754,KP-01430,2026-02-26,Compte bloqué,résolue,3
+R-00755,KP-01432,2026-06-24,Transaction échouée,résolue,1
+R-00756,KP-01432,2026-02-24,Tentative d'arnaque,résolue,2
+R-00757,KP-01441,2026-06-26,Frais trop élevés,résolue,3
+R-00758,KP-01442,2026-05-27,Transaction échouée,en cours,
+R-00759,KP-01443,2026-05-18,Frais trop élevés,résolue,22
+R-00760,KP-01449,2026-03-31,Retrait impossible chez l'agent,résolue,1
+R-00761,KP-01449,2026-06-25,Transaction échouée,résolue,6
+R-00762,KP-01450,2026-04-30,Transaction échouée,en cours,
+R-00763,KP-01450,2026-01-02,Retrait impossible chez l'agent,résolue,3
+R-00764,KP-01450,2026-05-03,Tentative d'arnaque,résolue,1
+R-00765,KP-01451,2026-05-21,Compte bloqué,résolue,1
+R-00766,KP-01453,2026-03-27,Transaction échouée,résolue,9
+R-00767,KP-01454,2026-05-25,Retrait impossible chez l'agent,en cours,
+R-00768,KP-01458,2026-01-26,Tentative d'arnaque,résolue,4
+R-00769,KP-01458,2026-04-11,Retrait impossible chez l'agent,résolue,2
+R-00770,KP-01459,2026-05-22,Tentative d'arnaque,en cours,
+R-00771,KP-01459,2026-04-16,Tentative d'arnaque,résolue,7
+R-00772,KP-01463,2026-03-18,Transaction échouée,résolue,5
+R-00773,KP-01470,2026-06-01,Tentative d'arnaque,résolue,2
+R-00774,KP-01472,2026-05-30,Transaction échouée,résolue,6
+R-00775,KP-01476,2026-02-07,Frais trop élevés,résolue,1
+R-00776,KP-01476,2026-06-04,Frais trop élevés,en cours,
+R-00777,KP-01479,2026-04-05,Retrait impossible chez l'agent,résolue,2
+R-00778,KP-01481,2026-03-07,Tentative d'arnaque,résolue,1
+R-00779,KP-01482,2026-03-19,Retrait impossible chez l'agent,résolue,1
+R-00780,KP-01482,2026-06-20,Retrait impossible chez l'agent,résolue,6
+R-00781,KP-01487,2026-02-06,Compte bloqué,résolue,7
+R-00782,KP-01488,2026-01-11,Retrait impossible chez l'agent,résolue,4
+R-00783,KP-01488,2026-02-27,Frais trop élevés,résolue,10
+R-00784,KP-01491,2026-06-29,Transaction échouée,résolue,5
+R-00785,KP-01497,2026-05-19,Transaction échouée,résolue,2
+R-00786,KP-01500,2026-01-29,Retrait impossible chez l'agent,résolue,10
+R-00787,KP-01504,2026-06-14,Retrait impossible chez l'agent,résolue,7
+R-00788,KP-01505,2026-01-07,Frais trop élevés,résolue,7
+R-00789,KP-01506,2026-02-02,Frais trop élevés,résolue,6
+R-00790,KP-01507,2026-03-14,Compte bloqué,résolue,2
+R-00791,KP-01510,2026-04-09,Transaction échouée,résolue,1
+R-00792,KP-01512,2026-01-06,Frais trop élevés,résolue,10
+R-00793,KP-01513,2026-01-17,Tentative d'arnaque,résolue,12
+R-00794,KP-01514,2026-01-26,Transaction échouée,résolue,1
+R-00795,KP-01514,2026-05-29,Compte bloqué,résolue,1
+R-00796,KP-01517,2026-02-02,Frais trop élevés,résolue,1
+R-00797,KP-01517,2026-06-03,Compte bloqué,résolue,5
+R-00798,KP-01519,2026-02-15,Compte bloqué,résolue,10
+R-00799,KP-01519,2026-06-30,Retrait impossible chez l'agent,résolue,1
+R-00800,KP-01519,2026-04-06,Retrait impossible chez l'agent,résolue,5
+R-00801,KP-01521,2026-01-19,Frais trop élevés,résolue,2
+R-00802,KP-01522,2026-03-23,Retrait impossible chez l'agent,résolue,6
+R-00803,KP-01524,2026-06-05,Frais trop élevés,en cours,
+R-00804,KP-01525,2026-04-20,Retrait impossible chez l'agent,résolue,4
+R-00805,KP-01531,2026-01-01,Compte bloqué,résolue,4
+R-00806,KP-01531,2026-01-24,Compte bloqué,résolue,9
+R-00807,KP-01534,2026-06-25,Transaction échouée,résolue,8
+R-00808,KP-01536,2026-05-16,Frais trop élevés,résolue,11
+R-00809,KP-01538,2026-01-02,Transaction échouée,résolue,2
+R-00810,KP-01542,2026-04-02,Transaction échouée,résolue,6
+R-00811,KP-01544,2026-03-25,Retrait impossible chez l'agent,résolue,1
+R-00812,KP-01544,2026-04-08,Frais trop élevés,résolue,5
+R-00813,KP-01545,2026-06-05,Transaction échouée,en cours,
+R-00814,KP-01549,2026-06-27,Retrait impossible chez l'agent,résolue,3
+R-00815,KP-01550,2026-05-16,Transaction échouée,résolue,2
+R-00816,KP-01553,2026-03-10,Frais trop élevés,en cours,
+R-00817,KP-01560,2026-03-06,Transaction échouée,en cours,
+R-00818,KP-01561,2026-02-13,Tentative d'arnaque,en cours,
+R-00819,KP-01562,2026-04-15,Transaction échouée,résolue,9
+R-00820,KP-01562,2026-02-17,Transaction échouée,résolue,8
+R-00821,KP-01565,2026-01-13,Compte bloqué,en cours,
+R-00822,KP-01566,2026-04-02,Tentative d'arnaque,résolue,15
+R-00823,KP-01568,2026-02-28,Compte bloqué,résolue,8
+R-00824,KP-01569,2026-05-06,Tentative d'arnaque,résolue,6
+R-00825,KP-01571,2026-03-25,Transaction échouée,résolue,3
+R-00826,KP-01571,2026-03-04,Retrait impossible chez l'agent,résolue,11
+R-00827,KP-01575,2026-03-16,Transaction échouée,résolue,1
+R-00828,KP-01575,2026-01-15,Transaction échouée,résolue,15
+R-00829,KP-01577,2026-04-14,Transaction échouée,résolue,2
+R-00830,KP-01577,2026-06-15,Retrait impossible chez l'agent,résolue,1
+R-00831,KP-01581,2026-02-11,Frais trop élevés,en cours,
+R-00832,KP-01584,2026-05-03,Frais trop élevés,résolue,10
+R-00833,KP-01589,2026-06-18,Transaction échouée,résolue,2
+R-00834,KP-01592,2026-05-27,Compte bloqué,résolue,7
+R-00835,KP-01597,2026-05-27,Frais trop élevés,résolue,8
+R-00836,KP-01598,2026-05-12,Frais trop élevés,résolue,3
+R-00837,KP-01601,2026-02-20,Retrait impossible chez l'agent,en cours,
+R-00838,KP-01601,2026-06-11,Transaction échouée,résolue,10
+R-00839,KP-01606,2026-01-21,Tentative d'arnaque,résolue,3
+R-00840,KP-01608,2026-02-17,Frais trop élevés,résolue,13
+R-00841,KP-01609,2026-03-27,Frais trop élevés,résolue,2
+R-00842,KP-01609,2026-02-05,Retrait impossible chez l'agent,résolue,12
+R-00843,KP-01610,2026-05-09,Compte bloqué,résolue,1
+R-00844,KP-01611,2026-03-23,Tentative d'arnaque,résolue,4
+R-00845,KP-01612,2026-04-04,Transaction échouée,résolue,14
+R-00846,KP-01613,2026-01-14,Transaction échouée,résolue,9
+R-00847,KP-01614,2026-04-28,Transaction échouée,résolue,5
+R-00848,KP-01614,2026-06-15,Retrait impossible chez l'agent,résolue,2
+R-00849,KP-01620,2026-05-12,Transaction échouée,résolue,9
+R-00850,KP-01620,2026-06-12,Frais trop élevés,en cours,
+R-00851,KP-01624,2026-05-02,Transaction échouée,résolue,8
+R-00852,KP-01624,2026-06-17,Frais trop élevés,résolue,1
+R-00853,KP-01626,2026-06-06,Frais trop élevés,résolue,6
+R-00854,KP-01627,2026-02-23,Frais trop élevés,résolue,1
+R-00855,KP-01629,2026-04-20,Transaction échouée,résolue,6
+R-00856,KP-01634,2026-04-25,Frais trop élevés,en cours,
+R-00857,KP-01634,2026-03-16,Transaction échouée,résolue,2
+R-00858,KP-01637,2026-05-18,Frais trop élevés,résolue,9
+R-00859,KP-01639,2026-06-12,Frais trop élevés,résolue,5
+R-00860,KP-01644,2026-06-27,Frais trop élevés,résolue,2
+R-00861,KP-01644,2026-05-28,Transaction échouée,résolue,2
+R-00862,KP-01645,2026-02-14,Tentative d'arnaque,résolue,3
+R-00863,KP-01647,2026-03-04,Compte bloqué,résolue,7
+R-00864,KP-01647,2026-01-22,Tentative d'arnaque,résolue,2
+R-00865,KP-01647,2026-04-06,Transaction échouée,résolue,1
+R-00866,KP-01650,2026-06-09,Retrait impossible chez l'agent,résolue,7
+R-00867,KP-01652,2026-04-05,Transaction échouée,résolue,12
+R-00868,KP-01653,2026-02-23,Transaction échouée,résolue,1
+R-00869,KP-01654,2026-05-03,Transaction échouée,résolue,6
+R-00870,KP-01655,2026-06-13,Transaction échouée,résolue,13
+R-00871,KP-01659,2026-06-04,Tentative d'arnaque,résolue,4
+R-00872,KP-01660,2026-06-18,Transaction échouée,résolue,1
+R-00873,KP-01660,2026-02-17,Transaction échouée,résolue,2
+R-00874,KP-01663,2026-04-21,Retrait impossible chez l'agent,résolue,6
+R-00875,KP-01664,2026-03-08,Frais trop élevés,résolue,2
+R-00876,KP-01664,2026-05-07,Tentative d'arnaque,résolue,2
+R-00877,KP-01666,2026-04-08,Retrait impossible chez l'agent,résolue,1
+R-00878,KP-01682,2026-06-20,Transaction échouée,en cours,
+R-00879,KP-01682,2026-06-07,Frais trop élevés,résolue,5
+R-00880,KP-01684,2026-01-07,Compte bloqué,résolue,14
+R-00881,KP-01684,2026-03-05,Transaction échouée,résolue,9
+R-00882,KP-01687,2026-04-20,Frais trop élevés,résolue,5
+R-00883,KP-01688,2026-03-29,Retrait impossible chez l'agent,résolue,4
+R-00884,KP-01688,2026-01-25,Compte bloqué,résolue,8
+R-00885,KP-01689,2026-06-25,Compte bloqué,résolue,2
+R-00886,KP-01692,2026-02-11,Tentative d'arnaque,résolue,4
+R-00887,KP-01693,2026-03-09,Frais trop élevés,en cours,
+R-00888,KP-01695,2026-05-23,Transaction échouée,en cours,
+R-00889,KP-01697,2026-02-02,Transaction échouée,résolue,2
+R-00890,KP-01698,2026-05-20,Transaction échouée,résolue,1
+R-00891,KP-01699,2026-05-02,Tentative d'arnaque,en cours,
+R-00892,KP-01700,2026-02-16,Retrait impossible chez l'agent,résolue,7
+R-00893,KP-01705,2026-03-17,Compte bloqué,en cours,
+R-00894,KP-01706,2026-02-07,Frais trop élevés,en cours,
+R-00895,KP-01709,2026-02-01,Retrait impossible chez l'agent,résolue,4
+R-00896,KP-01710,2026-05-05,Tentative d'arnaque,résolue,4
+R-00897,KP-01712,2026-02-14,Frais trop élevés,en cours,
+R-00898,KP-01712,2026-04-24,Retrait impossible chez l'agent,résolue,4
+R-00899,KP-01715,2026-02-24,Retrait impossible chez l'agent,en cours,
+R-00900,KP-01720,2026-06-28,Transaction échouée,en cours,
+R-00901,KP-01720,2026-05-18,Tentative d'arnaque,résolue,1
+R-00902,KP-01723,2026-05-08,Tentative d'arnaque,résolue,6
+R-00903,KP-01723,2026-05-06,Frais trop élevés,résolue,2
+R-00904,KP-01723,2026-05-15,Frais trop élevés,résolue,2
+R-00905,KP-01725,2026-02-23,Frais trop élevés,résolue,1
+R-00906,KP-01731,2026-01-27,Transaction échouée,résolue,14
+R-00907,KP-01733,2026-04-22,Compte bloqué,résolue,2
+R-00908,KP-01734,2026-04-27,Transaction échouée,résolue,2
+R-00909,KP-01737,2026-02-26,Transaction échouée,résolue,8
+R-00910,KP-01738,2026-06-02,Compte bloqué,résolue,1
+R-00911,KP-01740,2026-05-22,Frais trop élevés,résolue,4
+R-00912,KP-01742,2026-01-20,Transaction échouée,en cours,
+R-00913,KP-01742,2026-03-25,Retrait impossible chez l'agent,résolue,2
+R-00914,KP-01745,2026-03-10,Transaction échouée,résolue,3
+R-00915,KP-01748,2026-02-16,Retrait impossible chez l'agent,en cours,
+R-00916,KP-01748,2026-06-27,Compte bloqué,résolue,2
+R-00917,KP-01749,2026-03-04,Frais trop élevés,résolue,3
+R-00918,KP-01750,2026-02-18,Transaction échouée,résolue,2
+R-00919,KP-01752,2026-06-24,Transaction échouée,résolue,12
+R-00920,KP-01763,2026-01-17,Tentative d'arnaque,résolue,4
+R-00921,KP-01765,2026-06-21,Tentative d'arnaque,résolue,10
+R-00922,KP-01766,2026-06-05,Frais trop élevés,résolue,4
+R-00923,KP-01766,2026-04-11,Transaction échouée,résolue,5
+R-00924,KP-01768,2026-05-06,Frais trop élevés,résolue,4
+R-00925,KP-01772,2026-06-05,Compte bloqué,résolue,1
+R-00926,KP-01774,2026-02-01,Transaction échouée,résolue,3
+R-00927,KP-01774,2026-02-16,Transaction échouée,résolue,2
+R-00928,KP-01775,2026-06-04,Compte bloqué,résolue,4
+R-00929,KP-01779,2026-01-02,Transaction échouée,résolue,12
+R-00930,KP-01779,2026-06-14,Retrait impossible chez l'agent,résolue,1
+R-00931,KP-01779,2026-04-13,Frais trop élevés,en cours,
+R-00932,KP-01782,2026-05-20,Frais trop élevés,résolue,7
+R-00933,KP-01783,2026-06-11,Transaction échouée,résolue,12
+R-00934,KP-01787,2026-06-18,Frais trop élevés,résolue,11
+R-00935,KP-01790,2026-05-15,Compte bloqué,résolue,4
+R-00936,KP-01790,2026-03-08,Transaction échouée,résolue,2
+R-00937,KP-01793,2026-06-28,Compte bloqué,résolue,1
+R-00938,KP-01796,2026-01-31,Frais trop élevés,résolue,6
+R-00939,KP-01797,2026-06-01,Compte bloqué,en cours,
+R-00940,KP-01801,2026-01-23,Transaction échouée,résolue,2
+R-00941,KP-01801,2026-04-23,Tentative d'arnaque,résolue,6
+R-00942,KP-01802,2026-02-02,Transaction échouée,résolue,2
+R-00943,KP-01803,2026-03-24,Retrait impossible chez l'agent,résolue,2
+R-00944,KP-01806,2026-04-04,Frais trop élevés,résolue,1
+R-00945,KP-01806,2026-01-09,Transaction échouée,résolue,1
+R-00946,KP-01807,2026-03-09,Retrait impossible chez l'agent,résolue,7
+R-00947,KP-01809,2026-05-22,Transaction échouée,résolue,2
+R-00948,KP-01813,2026-05-06,Tentative d'arnaque,résolue,6
+R-00949,KP-01816,2026-05-13,Compte bloqué,en cours,
+R-00950,KP-01829,2026-04-02,Transaction échouée,résolue,7
+R-00951,KP-01829,2026-05-09,Compte bloqué,résolue,3
+R-00952,KP-01829,2026-06-10,Retrait impossible chez l'agent,résolue,8
+R-00953,KP-01829,2026-06-01,Retrait impossible chez l'agent,résolue,5
+R-00954,KP-01830,2026-01-13,Tentative d'arnaque,résolue,7
+R-00955,KP-01831,2026-06-26,Frais trop élevés,en cours,
+R-00956,KP-01836,2026-02-04,Frais trop élevés,résolue,11
+R-00957,KP-01838,2026-05-10,Frais trop élevés,en cours,
+R-00958,KP-01838,2026-06-05,Compte bloqué,résolue,1
+R-00959,KP-01840,2026-01-10,Transaction échouée,résolue,2
+R-00960,KP-01842,2026-02-14,Transaction échouée,résolue,4
+R-00961,KP-01847,2026-06-08,Transaction échouée,résolue,5
+R-00962,KP-01848,2026-02-24,Compte bloqué,résolue,2
+R-00963,KP-01851,2026-05-04,Tentative d'arnaque,résolue,9
+R-00964,KP-01851,2026-04-02,Compte bloqué,résolue,12
+R-00965,KP-01851,2026-03-26,Transaction échouée,résolue,1
+R-00966,KP-01853,2026-01-13,Frais trop élevés,résolue,7
+R-00967,KP-01856,2026-06-02,Tentative d'arnaque,en cours,
+R-00968,KP-01858,2026-06-02,Transaction échouée,en cours,
+R-00969,KP-01860,2026-01-19,Retrait impossible chez l'agent,en cours,
+R-00970,KP-01860,2026-06-28,Retrait impossible chez l'agent,résolue,2
+R-00971,KP-01860,2026-05-13,Frais trop élevés,résolue,10
+R-00972,KP-01861,2026-05-26,Tentative d'arnaque,résolue,2
+R-00973,KP-01862,2026-06-05,Frais trop élevés,résolue,1
+R-00974,KP-01864,2026-03-30,Frais trop élevés,résolue,11
+R-00975,KP-01866,2026-06-12,Transaction échouée,résolue,8
+R-00976,KP-01866,2026-03-11,Retrait impossible chez l'agent,résolue,3
+R-00977,KP-01869,2026-06-25,Retrait impossible chez l'agent,résolue,4
+R-00978,KP-01871,2026-05-26,Tentative d'arnaque,résolue,6
+R-00979,KP-01872,2026-02-03,Retrait impossible chez l'agent,en cours,
+R-00980,KP-01875,2026-05-30,Retrait impossible chez l'agent,résolue,2
+R-00981,KP-01877,2026-02-06,Transaction échouée,résolue,6
+R-00982,KP-01880,2026-04-27,Transaction échouée,résolue,6
+R-00983,KP-01880,2026-03-17,Retrait impossible chez l'agent,en cours,
+R-00984,KP-01881,2026-01-31,Transaction échouée,résolue,12
+R-00985,KP-01883,2026-03-23,Transaction échouée,en cours,
+R-00986,KP-01884,2026-02-19,Frais trop élevés,résolue,7
+R-00987,KP-01884,2026-02-28,Retrait impossible chez l'agent,résolue,9
+R-00988,KP-01887,2026-04-13,Transaction échouée,résolue,6
+R-00989,KP-01888,2026-02-18,Transaction échouée,résolue,5
+R-00990,KP-01891,2026-01-18,Compte bloqué,résolue,3
+R-00991,KP-01894,2026-05-17,Frais trop élevés,résolue,8
+R-00992,KP-01895,2026-03-28,Frais trop élevés,résolue,6
+R-00993,KP-01898,2026-01-17,Frais trop élevés,résolue,5
+R-00994,KP-01898,2026-05-26,Transaction échouée,résolue,1
+R-00995,KP-01900,2026-01-09,Frais trop élevés,résolue,1
+R-00996,KP-01903,2026-06-09,Frais trop élevés,en cours,
+R-00997,KP-01908,2026-05-27,Transaction échouée,résolue,1
+R-00998,KP-01910,2026-01-16,Compte bloqué,résolue,9
+R-00999,KP-01911,2026-03-25,Frais trop élevés,en cours,
+R-01000,KP-01915,2026-01-17,Transaction échouée,résolue,4
+R-01001,KP-01915,2026-02-27,Transaction échouée,en cours,
+R-01002,KP-01916,2026-06-21,Transaction échouée,résolue,8
+R-01003,KP-01919,2026-06-12,Transaction échouée,résolue,1
+R-01004,KP-01920,2026-04-26,Compte bloqué,résolue,1
+R-01005,KP-01928,2026-03-29,Transaction échouée,résolue,6
+R-01006,KP-01930,2026-05-06,Transaction échouée,résolue,3
+R-01007,KP-01930,2026-04-27,Frais trop élevés,résolue,6
+R-01008,KP-01933,2026-01-10,Frais trop élevés,résolue,1
+R-01009,KP-01935,2026-05-22,Compte bloqué,résolue,2
+R-01010,KP-01935,2026-02-02,Transaction échouée,résolue,1
+R-01011,KP-01936,2026-05-02,Retrait impossible chez l'agent,résolue,4
+R-01012,KP-01937,2026-01-29,Compte bloqué,résolue,3
+R-01013,KP-01940,2026-02-26,Frais trop élevés,résolue,10
+R-01014,KP-01943,2026-06-04,Compte bloqué,résolue,7
+R-01015,KP-01948,2026-03-21,Compte bloqué,en cours,
+R-01016,KP-01951,2026-05-12,Transaction échouée,résolue,10
+R-01017,KP-01951,2026-02-11,Retrait impossible chez l'agent,résolue,9
+R-01018,KP-01952,2026-06-17,Frais trop élevés,résolue,1
+R-01019,KP-01955,2026-06-04,Transaction échouée,résolue,12
+R-01020,KP-01958,2026-03-21,Retrait impossible chez l'agent,résolue,4
+R-01021,KP-01959,2026-04-25,Tentative d'arnaque,résolue,4
+R-01022,KP-01959,2026-04-14,Retrait impossible chez l'agent,résolue,7
+R-01023,KP-01959,2026-01-13,Compte bloqué,résolue,2
+R-01024,KP-01960,2026-04-10,Compte bloqué,résolue,8
+R-01025,KP-01962,2026-05-06,Transaction échouée,en cours,
+R-01026,KP-01973,2026-03-22,Transaction échouée,résolue,3
+R-01027,KP-01973,2026-06-12,Transaction échouée,en cours,
+R-01028,KP-01973,2026-04-27,Transaction échouée,résolue,9
+R-01029,KP-01976,2026-06-06,Transaction échouée,résolue,3
+R-01030,KP-01981,2026-04-22,Transaction échouée,résolue,4
+R-01031,KP-01983,2026-06-03,Frais trop élevés,en cours,
+R-01032,KP-01983,2026-02-03,Transaction échouée,en cours,
+R-01033,KP-01983,2026-01-14,Transaction échouée,en cours,
+R-01034,KP-01985,2026-04-18,Tentative d'arnaque,résolue,1
+R-01035,KP-01985,2026-03-28,Frais trop élevés,résolue,7
+R-01036,KP-01990,2026-01-10,Tentative d'arnaque,en cours,
+R-01037,KP-01991,2026-06-17,Tentative d'arnaque,résolue,3
+R-01038,KP-01998,2026-02-13,Retrait impossible chez l'agent,résolue,6
+R-01039,KP-02000,2026-04-04,Frais trop élevés,résolue,6

@@ -13,6 +13,13 @@ Ce sont les mêmes que celles utilisées sur le site https://nanatechtour.vercel
 | `production_agricole.csv` | 150 | region, culture, annee, surface, rendement, production | Barres, barres horizontales, tableau de bord |
 | `mobile_money.csv` | 432 | region, mois, type, nb, volume, montant_moyen, fraudes | Barres groupées et empilées, aire, anneau, tableau de bord |
 
+| `kekelipay_clients.csv` | 2 035 | client_id, date_inscription, region, sexe, age, telephone, utilise_appli, distance_agent_km, statut_compte, a_quitte | Étude de cas KekeliPay (avec 35 doublons, régions mal écrites, âges manquants ou impossibles, dates en 3 formats, incohérences) |
+| `kekelipay_transactions.csv` | 11 234 | client_id, mois, nb_transactions, montant_total_fcfa | Étude de cas (448 montants écrits comme du texte, 28 lignes de clients inconnus) |
+| `kekelipay_reclamations.csv` | 1 039 | reclamation_id, client_id, date_reclamation, motif, statut, delai_resolution_jours | Étude de cas (150 réclamations non résolues, délai vide) |
+
+Piège de l'étude de cas : la colonne `statut_compte` est mise à jour après le départ du client. L'utiliser dans un modèle est une **fuite de données**.
+Le notebook `Etude_de_cas_KekeliPay.ipynb` suit toutes les étapes de l'étude de cas.
+
 Unités : `pluie` en mm, `engrais` en kg/ha, `surface` en hectares, `rendement` en t/ha, `production` en tonnes,
 `montant` en FCFA, `nb` en milliers de transactions, `volume` en millions de FCFA.
 

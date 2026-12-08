@@ -1,0 +1,2036 @@
+client_id,date_inscription,region,sexe,age,telephone,utilise_appli,distance_agent_km,statut_compte,a_quitte
+KP-00197,2021-09-24,Kara,M,26,smartphone,oui,1.2,actif,0
+KP-01557,2021-09-08,Savanes,F,26,smartphone,oui,14.8,actif,1
+KP-00573,05/09/2023,Maritime,M,35,smartphone,oui,1.7,actif,0
+KP-01717,2022-02-21,Grand Lomé,F,29,smartphone,oui,2.2,actif,0
+KP-00201,2025-10-08,Savanes,M,20,basique,non,5.0,actif,1
+KP-01949,16/04/2022,Savanes,M,24,smartphone,oui,9.1,actif,0
+KP-00913,01/08/2021,Centrale,F,30,Basique,non,6.5,suspendu,1
+KP-00842,2021-11-02,Grand Lomé,F,48,smartphone,oui,0.7,actif,0
+KP-00475,2021-05-19,Grand Lomé,F,21,smartphone,oui,0.5,actif,0
+KP-00373,2025-06-21,Grand Lomé,F,27,basique,non,1.1,fermé,1
+KP-01445,07/12/2022,GRAND LOMÉ,F,40,smartphone,oui,1.1,actif,0
+KP-01103,21/08/2022,Grand Lomé,F,41,smartphone,non,2.3,actif,0
+KP-00242,2025-12-14,Kara,Femme,72,basique,non,4.9,actif,0
+KP-00904,2021-04-04,Kara,M,34,smartphone,non,2.5,actif,0
+KP-01674,2021-07-09,Plateaux,F,27,smartphone,oui,2.7,actif,0
+KP-01979,2021/03/30,SAVANES,F,25,basique,0,4.9,actif,1
+KP-00207,2025-05-26,Grand Lomé,M,22,smartphone,oui,1.0,actif,0
+KP-00128,2025-04-02,Maritime,F,37,smartphone,Oui,0.9,actif,0
+KP-00977,2024/02/10,Grand Lomé,F,24,smartphone,oui,0.9,actif,0
+KP-01799,2024-05-20,Savanes,F,37,smartphone,non,3.6,actif,0
+KP-01166,26/05/2021,Centrale,M,28,smartphone,oui,3.3,actif,0
+KP-01753,2023/10/02,Grand Lomé,M,35,SMARTPHONE,non,1.4,actif,0
+KP-01178,2022-08-11,Grand Lomé,M,,basique,non,0.9,actif,0
+KP-00299,2025-05-05,Grand Lomé,M,26,smartphone,0,1.1,actif,0
+KP-01361,2024-11-02,Maritime ,Femme,48,smartphone,oui,3.2,actif,0
+KP-00230,02/09/2022,Maritime,M,31,smartphone,non,9.1,actif,0
+KP-01486,2023-10-16,Kara,M,39,smartphone,non,3.4,actif,0
+KP-01756,2024/08/22,Grand Lome,F,23,basique,non,0.7,suspendu,1
+KP-00703,2025-11-01,Plateaux,M,20,SMARTPHONE,non,4.8,actif,0
+KP-01199,25/01/2023,Maritime,M,54,smartphone,oui,8.2,actif,0
+KP-01689,2025/03/10,Grand Lomé,M,25,smartphone,oui,3.0,actif,0
+KP-00864,25/09/2021,Grand Lomé ,M,25,smartphone,oui,1.6,actif,0
+KP-00821,2021-04-03,Grand Lomé,F,21,smartphone,non,1.9,actif,0
+KP-01751,2021-05-05,Kara,M,24,smartphone,oui,8.5,actif,0
+KP-00111,10/06/2023,Grand Lomé,M,32,smartphone,oui,0.5,fermé,1
+KP-01764,01/12/2025,Grand Lomé,F,23,basique,Non,1.2,actif,0
+KP-00472,13/08/2024,Kara,M,39,basique,non,1.9,fermé,1
+KP-00279,2024-02-05,Plateaux,Homme,31,smartphone,oui,9.8,actif,0
+KP-01927,2022-02-14,Grand Lomé,F,41,smartphone,non,1.1,actif,0
+KP-00300,2025-02-19,Centrale,F,30,smartphone,non,10.3,actif,0
+KP-00962,27/07/2023,Grand Lomé,F,25,basique,non,1.1,actif,1
+KP-01040,12/07/2024,Savanes,F,37,basique,non,4.0,actif,0
+KP-01946,16/10/2025,Kara,M,24,basique,non,3.5,actif,0
+KP-01418,2022-04-21,Savanes,F,28,smartphone,non,4.3,actif,0
+KP-01028,2024-12-15,Plateaux,F,39,basique,non,1.9,actif,1
+KP-00416,2024-11-30,Maritime,F,56,smartphone,oui,4.6,actif,0
+KP-01936,07/04/2022,Grand Lomé,F,35,smartphone,oui,0.8,actif,0
+KP-00186,2021-07-15,grand lomé,F,26,smartphone,oui,2.2,actif,0
+KP-00611,2024-03-31,Centrale,M,42,smartphone,non,2.9,actif,0
+KP-01284,2025/03/19,Plateaux,M,30,smartphone,oui,6.0,actif,0
+KP-00780,2025-06-03,Grand Lomé,F,37,smartphone,oui,3.6,actif,0
+KP-00803,2023-09-03,Grand Lomé,M,66,smartphone,oui,0.7,actif,0
+KP-00285,2022-07-17,Maritime,F,41,smartphone,Oui,1.1,actif,0
+KP-01230,2023-09-24,Grand Lomé,M,40,smartphone,oui,0.5,suspendu,0
+KP-00003,2024-11-19,Grand Lomé ,M,,smartphone,non,2.8,actif,0
+KP-01481,2023-03-02,Grand Lomé,F,67,smartphone,non,1.0,fermé,1
+KP-00834,2023-05-12,Grand Lomé,F,29,smartphone,non,1.0,actif,0
+KP-01988,2022-07-08,centrale,f,53,basique,non,3.8,actif,0
+KP-00376,2021-11-15,Grand Lomé ,F,33,smartphone,non,2.2,actif,0
+KP-00398,2025-06-25,Grand Lomé,F,26,basique,non,0.8,actif,0
+KP-00420,2023-02-11,Grand Lomé,F,34,smartphone,non,1.2,actif,0
+KP-00978,21/10/2022,Kara,M,20,basique,non,14.6,fermé,1
+KP-01152,2023-09-05,Centrale,F,22,basique,non,4.5,actif,1
+KP-00342,2024-10-19,Savanes,M,,smartphone,non,1.3,actif,0
+KP-00387,07/01/2025,Grand Lomé,M,27,basique,non,1.1,fermé,1
+KP-01834,2025-02-02,Grand Lomé,F,48,smartphone,oui,1.0,actif,0
+KP-00218,09/11/2025,Maritime,F,33,smartphone,oui,8.1,suspendu,0
+KP-01846,2021-08-13,Savanes,F,44,basique,non,,actif,0
+KP-00109,26/05/2024,Plateaux,M,22,basique,non,6.2,actif,0
+KP-01258,2023-11-17,Grand Lomé,M,27,smartphone,non,0.7,actif,0
+KP-00035,2024-07-06,Grand Lomé,F,62,smartphone,non,0.7,actif,0
+KP-00876,2022-05-02,Plateaux,F,28,basique,non,4.4,actif,0
+KP-01574,2025-11-24,Grand Lomé,M,22,smartphone,non,0.7,actif,0
+KP-01892,2024-09-06,Kara,F,34,basique,0,5.3,actif,0
+KP-01899,2025-04-20,Kara,M,31,smartphone,non,3.9,actif,0
+KP-01421,2021-03-15,Savanes,M,25,smartphone,OUI,1.2,actif,0
+KP-00729,15/09/2024,Grand Lomé,M,26,smartphone,non,0.7,suspendu,1
+KP-00238,2024-10-31,Centrale,M,35,basique,non,2.5,fermé,1
+KP-01174,28/03/2025,Grand Lomé,F,25,smartphone,oui,1.1,actif,0
+KP-00659,2023-02-15,Grand Lomé,F,33,smartphone,Non,1.6,actif,0
+KP-01038,2021-05-15,Kara,F,29,smartphone,oui,8.5,fermé,1
+KP-01406,2024-01-31,Kara,Homme,32,basique,non,4.6,actif,0
+KP-00650,2022-12-12,Savanes,F,46,SMARTPHONE,non,3.1,fermé,1
+KP-00331,2021-09-23,Grand Lomé,M,32,smartphone,oui,1.4,actif,0
+KP-01650,24/11/2025,Maritime,F,39,smartphone,oui,7.3,actif,0
+KP-00893,2021-11-13,Savanes,F,39,smartphone,oui,2.6,actif,0
+KP-00393,2021-01-23,Kara,F,50,Basique,non,0.8,actif,0
+KP-01043,04/10/2023,Savanes,F,34,smartphone,oui,2.8,actif,0
+KP-01959,2021-03-30,Grand Lomé,M,29,smartphone,Non,1.2,actif,0
+KP-01050,2024-10-10,Grand Lomé,M,34,smartphone,non,0.6,actif,0
+KP-01333,2022-10-30,Savanes,F,23,basique,non,5.4,actif,0
+KP-00811,2023-11-10,Grand Lomé,M,22,smartphone,non,1.2,actif,0
+KP-00756,2022/08/15,Lomé,F,,smartphone,oui,0.5,actif,1
+KP-01042,2022/08/21,Savanes,Homme,32,basique,oui,1.9,actif,1
+KP-01381,02/09/2025,Kara,F,30,smartphone,non,4.2,actif,0
+KP-01992,2024-12-14,Maritime,F,21,smartphone,non,3.2,actif,0
+KP-00301,2023/03/30,Plateaux,M,50,basique,non,11.7,fermé,1
+KP-01232,2022-08-03,KARA,M,24,smartphone,non,9.1,actif,0
+KP-01224,2025-04-05,Maritime,M,22,basique,non,2.3,actif,0
+KP-00607,2023-05-13,Plateaux,F,46,basique,non,3.0,actif,0
+KP-00830,2024-03-02,Maritime,M,43,smartphone,oui,1.9,actif,0
+KP-00192,2025-02-09,Grand Lomé,M,22,smartphone,oui,1.4,actif,0
+KP-00946,2023-10-04,Grand Lomé,M,35,smartphone,non,2.1,fermé,1
+KP-01279,06/09/2023,Grand Lomé,F,20,smartphone,1,1.2,suspendu,1
+KP-01049,2025-03-10,Grand Lomé,M,26,smartphone,non,2.9,actif,1
+KP-00427,19/04/2025,Plateaux,M,35,basique,non,2.3,actif,0
+KP-00684,2025-10-15,Savanes,F,48,basique,0,3.2,actif,0
+KP-01197,2024-01-29,Grand Lomé,F,36,smartphone,1,2.0,actif,0
+KP-01904,03/12/2025,Grand Lomé,Femme,41,smartphone,non,0.6,actif,0
+KP-00260,2021-05-08,Grand Lome,F,27,basique,non,1.0,actif,0
+KP-00341,2021-09-01,Maritime,F,29,basique,non,2.8,actif,0
+KP-00926,2023/12/02,Grand Lomé,M,58,smartphone,OUI,1.0,actif,0
+KP-01910,2025-08-19,Maritime,m,24,basique,non,2.6,fermé,1
+KP-00624,2023-01-28,Kara,F,30,téléphone simple,oui,0.5,actif,0
+KP-01437,2024-02-03,Grand Lomé,F,47,smartphone,non,1.0,actif,1
+KP-01247,15/01/2025,Plateaux,M,24,smartphone,oui,1.3,actif,0
+KP-00641,2021-12-27,Maritime,F,,basique,non,0.9,actif,0
+KP-00141,2021-05-16,Grand Lomé,F,21,basique,non,1.2,actif,0
+KP-00596,2023-02-08,Grand Lomé,f,27,smartphone,non,1.1,actif,0
+KP-00038,2023-06-20,Centrale,F,47,Basique,non,2.8,actif,0
+KP-00880,2023-07-05,Maritime,M,48,basique,non,2.8,actif,0
+KP-01511,03/07/2024,Centrale,F,28,smartphone,oui,0.8,actif,0
+KP-01699,2024-01-27,Centrale,F,22,smartphone,oui,4.2,fermé,1
+KP-00515,2023-09-15,Grand Lomé,M,54,smartphone,oui,3.6,actif,0
+KP-01632,2023-10-25,Maritime,F,32,basique,non,7.1,actif,0
+KP-00059,2025/03/05,Maritime,M,47,smartphone,oui,2.5,actif,0
+KP-01009,2022-02-14,Kara,F,38,smartphone,non,2.4,actif,0
+KP-01795,04/04/2021,Grand Lomé,F,60,smartphone,non,0.5,actif,0
+KP-00205,2023-02-12,GRAND LOMÉ,M,21,smartphone,oui,0.8,actif,0
+KP-01737,2025/04/16,Savanes,M,27,basique,non,12.1,actif,1
+KP-01153,29/11/2022,Plateaux,F,25,smartphone,oui,4.8,actif,0
+KP-01562,2022-04-30,Centrale,F,40,smartphone,non,7.7,actif,0
+KP-00263,2023/09/20,Grand Lomé,M,44,smartphone,non,0.8,actif,0
+KP-00638,25/08/2023,Plateaux,F,35,smartphone,non,2.5,actif,0
+KP-01181,10/11/2022,Centrale,F,33,basique,non,15.0,actif,1
+KP-01204,2024-08-27,GRAND LOMÉ,M,35,smartphone,Oui,0.7,actif,0
+KP-00489,2021-03-30,Centrale,F,46,basique,non,2.7,suspendu,1
+KP-01548,2021-01-05,Plateaux,M,46,basique,non,4.6,fermé,1
+KP-00008,08/03/2022,Grand Lomé,M,32,smartphone,oui,1.8,actif,0
+KP-01426,2024-04-01,Plateaux,M,23,smartphone,oui,,actif,0
+KP-00721,2023-01-30,PLATEAUX,F,25,basique,non,1.1,actif,0
+KP-01512,2024-01-12,Maritime,F,33,basique,non,9.9,actif,0
+KP-01830,2022-02-18,Plateaux,F,29,smartphone,OUI,1.2,actif,0
+KP-00021,09/09/2022,Grand Lomé ,Femme,33,smartphone,oui,1.3,actif,0
+KP-01377,2024/07/09,Grand Lomé,F,57,smartphone,oui,1.3,actif,0
+KP-00432,2023-10-08,Grand Lomé,M,60,smartphone,oui,0.9,actif,0
+KP-01578,2024-02-05,Maritime,F,26,basique,non,9.6,suspendu,0
+KP-00717,2025-12-14,Grand Lomé,F,,smartphone,oui,1.1,actif,0
+KP-00833,09/12/2025,Centrale,M,41,smartphone,non,1.8,actif,0
+KP-01829,2025-11-14,Maritime,F,23,smartphone,oui,6.7,actif,0
+KP-01428,2024-07-31,Grand Lomé,M,30,smartphone,non,2.3,actif,0
+KP-01095,2021-05-24,Lomé,M,23,smartphone,non,1.3,suspendu,1
+KP-00541,2022-04-17,Savanes,F,38,smartphone,oui,4.8,actif,0
+KP-00789,2024-02-07,Grand Lomé,M,36,basique,non,1.1,actif,0
+KP-01006,2025-11-21,Kara,F,33,basique,non,3.6,actif,0
+KP-00673,2021-08-15,Plateaux,M,,basique,non,0.6,actif,0
+KP-00572,27/10/2024,Maritime,F,67,smartphone,oui,,suspendu,0
+KP-01605,2024-11-11,Savanes,Homme,37,smartphone,oui,2.7,actif,0
+KP-01969,2021-06-01,Grand Lomé,F,20,smartphone,oui,1.1,fermé,1
+KP-00928,27/01/2024,Grand Lomé,M,35,smartphone,oui,0.8,actif,0
+KP-01921,2024-06-26,plateaux,F,22,smartphone,0,2.7,actif,0
+KP-01039,11/08/2024,Kara,F,35,smartphone,Non,9.1,actif,0
+KP-00597,2021-07-25,Centrale,M,,basique,non,8.0,fermé,1
+KP-01981,04/09/2024,Maritime,M,31,smartphone,Non,5.7,actif,0
+KP-01671,2021-01-13,Grand Lomé ,F,42,smartphone,non,0.7,actif,0
+KP-00695,2021-08-22,Centrale,F,36,smartphone,oui,2.5,suspendu,1
+KP-01387,15/03/2022,Savanes,F,33,basique,non,3.0,actif,0
+KP-01711,2025-09-13,Kara,F,27,basique,non,3.8,actif,0
+KP-00173,25/11/2021,Savanes,M,24,smartphone,oui,2.2,actif,0
+KP-00595,2021-11-29,Grand Lomé ,F,36,smartphone,oui,1.3,actif,0
+KP-01960,2021-10-11,Savanes,M,36,basique,non,10.7,fermé,1
+KP-01773,15/07/2023,Grand Lomé,F,47,smartphone,non,0.7,actif,0
+KP-00052,2025-03-01,Grand Lomé,F,39,smartphone,oui,0.8,suspendu,1
+KP-00037,04/12/2022,Grand Lomé,M,30,basique,Non,,actif,0
+KP-01826,2024-08-15,Maritime,M,28,smartphone,non,7.4,actif,0
+KP-01294,2024-03-11,Grand Lomé,F,25,Smartphone,non,0.6,fermé,1
+KP-01151,2025-06-07,Maritime,F,28,basique,non,3.9,actif,1
+KP-00956,2023-12-23,Savanes,F,22,basique,non,3.2,actif,1
+KP-00448,2024-09-04,Grand Lomé,F,30,basique,non,0.6,suspendu,0
+KP-01666,2023-06-15,Kara,Homme,37,Basique,non,3.3,actif,0
+KP-01139,2023/07/10,Savane,F,,basique,non,4.8,actif,0
+KP-01976,2023-10-21,Maritime,M,28,smartphone,non,4.0,actif,0
+KP-00747,2022-09-01,Maritime,F,26,basique,non,1.7,actif,0
+KP-01331,2024-07-29,Savanes,Homme,54,smartphone,oui,1.5,actif,0
+KP-00361,2024/03/31,Grand Lomé,F,28,smartphone,non,0.5,actif,0
+KP-00984,09/06/2023,Kara ,F,22,smartphone,non,1.6,actif,0
+KP-01348,2022-02-08,Plateaux,F,23,basique,non,13.0,actif,0
+KP-01667,2024-05-23,Savanes,F,22,Basique,non,4.7,actif,0
+KP-00883,2022-07-25,Grand Lomé,M,34,basique,non,2.0,actif,0
+KP-00456,2022-05-03,Grand Lomé,F,24,smartphone,oui,0.4,actif,0
+KP-00147,28/08/2025,Grand Lomé,F,40,smartphone,non,0.6,actif,0
+KP-00312,2024-05-28,Grand Lomé,F,23,smartphone,oui,1.6,actif,0
+KP-00464,25/07/2025,Kara,F,40,smartphone,oui,3.0,actif,0
+KP-00439,2025-05-20,Grand Lomé,m,47,smartphone,oui,1.3,actif,0
+KP-01680,2025-05-23,Grand Lomé,M,39,Smartphone,non,1.7,actif,0
+KP-00726,03/06/2022,Centrale,F,26,basique,non,1.9,actif,0
+KP-00870,29/03/2024,Grand Lomé,F,45,SMARTPHONE,oui,0.3,actif,0
+KP-01885,2023-01-25,Grand Lomé,F,24,smartphone,oui,0.7,actif,0
+KP-00397,10/05/2023,Grand Lomé,M,35,smartphone,0,0.8,actif,0
+KP-00739,2021-10-03,Maritime,F,45,smartphone,non,0.7,actif,1
+KP-00958,2023-04-21,Plateaux,F,24,smartphone,non,8.7,actif,0
+KP-00675,2024-03-13,Plateau,M,27,smartphone,non,5.8,actif,0
+KP-01939,07/12/2023,PLATEAUX,F,,smartphone,oui,1.6,actif,0
+KP-00526,2022-07-31,Kara,M,28,smartphone,non,4.6,actif,0
+KP-01337,2021-03-13,Savanes,M,38,basique,non,3.4,actif,0
+KP-01786,2023-11-17,Maritime,F,26,smartphone,oui,9.6,actif,0
+KP-01556,2023-01-06,Maritime,F,24,basique,non,2.9,actif,0
+KP-00453,03/12/2025,Centrale,F,34,smartphone,non,4.7,actif,0
+KP-00591,2025/03/14,Kara,F,29,Basique,non,4.7,actif,0
+KP-01068,2021-06-18,GRAND LOMÉ,M,37,smartphone,oui,,actif,0
+KP-01150,2025-07-11,Maritime,M,30,smartphone,non,1.6,actif,0
+KP-00741,2023-08-29,Centrale,F,37,smartphone,non,2.2,actif,0
+KP-01606,2025-08-13,Plateaux,M,33,basique,non,3.6,actif,1
+KP-01871,2023/11/19,Kara,F,19,basique,non,2.1,actif,0
+KP-00142,2022-05-18,Savanes,M,36,smartphone,oui,4.9,actif,0
+KP-00362,2024-05-03,Plateaux,F,41,smartphone,oui,13.1,actif,0
+KP-00836,2021-03-03,Grand Lomé,F,28,smartphone,oui,1.0,actif,0
+KP-01881,2023-09-08,Maritime,M,28,basique,Non,5.5,fermé,1
+KP-01917,2022-12-29,Grand Lomé,F,,smartphone,non,1.4,actif,0
+KP-01386,21/03/2024,Savanes,M,21,Basique,non,2.4,actif,0
+KP-01873,2025-02-12,Centrale,F,34,basique,0,1.2,suspendu,1
+KP-00368,06/10/2024,Savanes,F,49,smartphone,non,1.6,actif,0
+KP-01994,2022/11/21,Grand Lomé,f,28,smartphone,1,4.5,actif,0
+KP-01188,2023-02-07,Plateaux,M,40,smartphone,non,4.8,actif,1
+KP-00831,2021-06-08,Centrale,F,37,smartphone,oui,2.4,actif,0
+KP-01636,2022-11-29,Grand Lomé,F,22,smartphone,oui,1.2,actif,0
+KP-01978,2021/05/08,Kara,F,36,basique,non,4.9,actif,0
+KP-00352,2025-07-03,Savanes,F,48,smartphone,1,1.5,actif,1
+KP-00545,2023-10-23,Grand Lomé,F,48,smartphone,non,0.5,actif,0
+KP-01168,2023-10-15,Lomé,M,26,smartphone,non,,actif,0
+KP-01924,2023-01-28,Grand Lomé,M,24,smartphone,Non,0.6,fermé,1
+KP-01677,2025/11/25,Kara,M,33,smartphone,oui,2.7,actif,0
+KP-01157,2024/12/13,Plateaux,M,30,smartphone,non,3.9,actif,0
+KP-01852,2025-03-21,Lomé,F,20,smartphone,oui,0.5,actif,0
+KP-01668,2022-08-22,Maritime,M,36,basique,Non,2.8,actif,0
+KP-00180,2022-12-05,Savanes,M,42,smartphone,oui,2.0,actif,0
+KP-01446,2022-04-28,Kara,F,21,basique,non,11.7,actif,0
+KP-01886,24/12/2022,Savanes,M,,basique,non,2.9,actif,0
+KP-01692,28/12/2024,Maritime,M,26,smartphone,oui,4.5,actif,0
+KP-00411,2023-12-09,Grand Lomé,F,,smartphone,non,0.6,actif,1
+KP-00661,01/11/2025,Maritime,F,33,basique,non,6.8,actif,0
+KP-00351,2024-01-29,Centrale,M,21,smartphone,non,2.7,actif,0
+KP-01274,2021-02-07,Grand Lomé,F,42,smartphone,oui,0.4,fermé,1
+KP-00378,2023-11-30,Plateaux,F,27,Smartphone,oui,6.0,actif,1
+KP-00740,2023-05-31,Grand Lomé,M,,smartphone,non,1.0,actif,0
+KP-00451,2021-01-01,Kara ,M,34,smartphone,oui,2.9,actif,0
+KP-01719,2023-12-21,Grand Lomé,F,43,smartphone,non,0.9,actif,0
+KP-00745,2022-08-25,Maritime,F,38,basique,non,1.4,actif,0
+KP-01781,2024-06-09,Centrale,M,33,smartphone,oui,4.4,actif,0
+KP-00072,2023-02-20,Plateaux,M,24,basique,non,4.0,actif,1
+KP-01277,2021-05-13,Grand Lomé,F,26,smartphone,oui,0.7,actif,0
+KP-01276,2022-01-26,Kara,M,54,basique,Non,4.3,actif,0
+KP-00588,2021-03-18,Plateaux,F,20,smartphone,oui,9.8,actif,0
+KP-01158,2021-01-03,Grand Lomé,F,22,smartphone,non,0.5,actif,0
+KP-01535,26/06/2024,Grand Lomé,M,37,SMARTPHONE,0,1.3,actif,0
+KP-01970,07/07/2024,Grand Lomé,F,23,smartphone,oui,1.1,actif,0
+KP-01375,2023-01-29,Grand Lomé,F,42,smartphone,oui,0.6,fermé,1
+KP-01443,2021-05-30,Kara,F,29,Basique,non,1.4,actif,0
+KP-01597,08/09/2021,Plateaux,Femme,63,basique,non,2.0,actif,0
+KP-01163,2025-02-17,Grand Lomé,F,21,smartphone,oui,1.6,actif,0
+KP-01083,2023-09-20,Grand Lomé,F,22,basique,non,1.3,actif,0
+KP-00796,21/01/2022,Grand Lomé,M,25,SMARTPHONE,oui,0.6,actif,0
+KP-00766,2024-06-02,Grand Lomé,F,20,smartphone,oui,0.9,actif,0
+KP-00986,15/05/2024,Grand Lomé,F,32,basique,non,1.6,actif,0
+KP-00117,2024-05-11,Grand Lomé,M,22,basique,non,1.6,fermé,1
+KP-01691,2023/11/03,Grand Lomé,M,23,smartphone,oui,0.9,actif,0
+KP-00413,2024-08-29,Centrale,M,35,smartphone,oui,10.1,actif,0
+KP-00005,2025-05-24,Centrale,F,53,basique,non,1.3,actif,0
+KP-00309,30/12/2025,Maritime,F,55,basique,non,8.2,actif,0
+KP-00047,2023-08-15,Centrale,F,20,SMARTPHONE,oui,2.1,actif,0
+KP-01154,2022-06-16,Savanes,M,35,basique,non,1.5,actif,0
+KP-00639,03/07/2022,Maritime,F,21,smartphone,oui,2.3,actif,0
+KP-01206,2025-10-08,kara,M,37,smartphone,non,4.5,actif,0
+KP-01400,2021-05-11,Plateaux,M,33,basique,non,0.4,actif,0
+KP-01398,2021-10-19,Centrale,M,31,smartphone,oui,8.7,actif,0
+KP-01814,2022-09-11,Grand Lomé,F,30,basique,non,2.6,actif,0
+KP-01629,2024-07-20,Kara,M,25,basique,non,3.6,actif,0
+KP-01107,2021-07-11,Grand Lomé,M,43,smartphone,non,1.4,actif,0
+KP-01940,06/07/2023,Kara,F,32,basique,non,3.2,actif,0
+KP-01021,2024-08-12,Savanes,M,28,smartphone,non,7.7,actif,0
+KP-00493,2025/03/23,Savanes,M,24,basique,non,5.9,suspendu,1
+KP-00195,2024-06-10,Grand Lomé,M,36,basique,non,0.7,actif,1
+KP-00329,2022-09-10,Grand Lomé,F,31,smartphone,oui,1.3,actif,0
+KP-01793,18/01/2024,Grand Lomé,Femme,42,smartphone,oui,0.4,actif,1
+KP-01517,2021-06-14,Maritime,F,41,smartphone,non,6.2,fermé,1
+KP-01648,2022-04-01,Grand Lomé,M,39,basique,non,1.2,suspendu,1
+KP-01147,13/11/2024,Grand Lomé,M,36,smartphone,oui,0.4,actif,0
+KP-00501,16/03/2025,Plateaux,M,43,basique,non,1.5,fermé,1
+KP-01813,2025-07-14,Plateaux,M,36,smartphone,non,1.8,actif,0
+KP-01134,2025-07-20,Maritime,M,23,smartphone,oui,2.7,actif,0
+KP-00886,2023-04-23,Centrale,F,39,smartphone,non,1.6,actif,0
+KP-01325,28/04/2024,Centrale,F,24,smartphone,non,2.4,actif,0
+KP-01183,07/12/2023,Centrale,F,46,basique,non,7.0,suspendu,1
+KP-01071,2021-08-05,Grand Lomé,F,22,smartphone,oui,2.0,actif,0
+KP-01620,18/10/2025,Plateaux,F,32,basique,non,4.1,actif,0
+KP-00110,29/01/2021,Grand Lomé,F,27,basique,0,0.5,actif,0
+KP-00817,2024-07-17,Plateaux,F,24,basique,non,9.1,actif,1
+KP-01855,12/03/2021,Grand Lomé,F,29,smartphone,oui,0.7,actif,0
+KP-00877,2023-05-18,Centrale,F,71,basique,Non,2.2,actif,0
+KP-01986,2021-05-22,Grand Lomé,M,28,smartphone,oui,0.5,actif,0
+KP-00562,2025-03-07,SAVANES,M,24,smartphone,oui,2.1,fermé,1
+KP-00354,2023-10-22,Central,M,36,smartphone,non,2.2,fermé,1
+KP-01264,20/06/2025,Savanes,F,21,basique,non,1.9,fermé,1
+KP-00096,2024-03-21,Plateaux,M,22,smartphone,oui,11.6,suspendu,0
+KP-00631,2023-09-05,GRAND LOMÉ,M,38,basique,non,1.6,suspendu,1
+KP-00424,2024/01/01,Grand Lomé,F,22,smartphone,oui,0.9,actif,0
+KP-00020,2025-02-02,Grand Lomé,M,37,basique,Non,1.4,actif,0
+KP-01742,2024-06-30,Plateaux,F,23,basique,non,7.5,actif,0
+KP-01051,2022-01-17,Grand Lomé,M,33,basique,non,1.3,fermé,1
+KP-00736,06/11/2021,Centrale,F,30,basique,non,3.2,fermé,1
+KP-00326,2022-08-20,kara,M,36,smartphone,non,1.5,actif,0
+KP-01280,2022-04-12,Plateaux,M,57,smartphone,non,1.8,actif,0
+KP-01828,2025-02-26,Kara,F,27,smartphone,oui,24.6,actif,0
+KP-01209,28/05/2021,Kara,M,45,smartphone,1,2.6,actif,0
+KP-00455,2024-06-15,Maritime ,M,23,basique,non,5.3,fermé,1
+KP-01825,2022-03-14,Maritime,m,44,smartphone,oui,5.7,actif,0
+KP-00223,2024-12-23,Maritime,F,37,smartphone,oui,1.7,actif,0
+KP-01754,19/04/2022,Grand Lome,F,28,smartphone,oui,0.8,actif,0
+KP-00738,2022-08-22,Plateaux,F,30,smartphone,non,8.8,suspendu,1
+KP-01123,22/03/2024,Grand Lomé,M,48,smartphone,non,1.2,actif,0
+KP-01835,2023-06-26,Grand Lomé,F,22,smartphone,oui,0.7,actif,0
+KP-00112,2021-04-05,Grand Lomé,M,,smartphone,oui,1.5,actif,0
+KP-01566,2025-12-18,Centrale,M,49,smartphone,oui,1.0,fermé,1
+KP-00442,2023-08-11,Maritime,F,61,basique,non,1.6,actif,0
+KP-00621,2021-01-22,Grand Lomé,M,21,smartphone,non,1.7,fermé,1
+KP-01138,09/11/2022,Grand Lomé,F,48,smartphone,0,0.4,actif,0
+KP-00314,06/12/2024,Grand Lomé,F,25,smartphone,OUI,1.6,actif,0
+KP-00288,2025-06-29,Grand Lomé,f,26,SMARTPHONE,non,0.7,actif,0
+KP-01698,04/01/2025,Grand Lomé,F,,smartphone,oui,0.7,actif,0
+KP-00566,2023-06-30,Grand Lomé,F,,smartphone,non,0.9,actif,0
+KP-00861,2022-03-07,GRAND LOMÉ,M,38,smartphone,1,0.9,actif,0
+KP-00518,2022-06-05,Grand Lomé,F,23,smartphone,non,1.0,suspendu,0
+KP-00952,2024-03-12,Kara,F,40,téléphone simple,non,7.4,actif,0
+KP-01727,2024-07-18,Kara,F,23,smartphone,oui,4.1,actif,0
+KP-01510,2022/10/04,Savanes,M,40,basique,non,2.5,actif,0
+KP-00682,2021-10-04,Grand Lomé ,M,31,basique,0,0.6,actif,0
+KP-01332,2022/09/10,SAVANES,F,24,smartphone,oui,6.3,actif,0
+KP-00340,28/04/2025,Maritime,F,25,smartphone,non,2.7,actif,0
+KP-00359,10/06/2024,Plateaux,F,59,smartphone,oui,8.2,actif,0
+KP-01943,2024-03-08,Centrale,F,22,basique,non,2.2,actif,1
+KP-00612,04/03/2021,Maritime,f,38,smartphone,non,0.9,actif,0
+KP-00018,2021-04-12,Maritime,F,49,basique,non,1.3,actif,0
+KP-01464,2021-02-03,Grand Lomé,F,23,smartphone,oui,1.2,actif,0
+KP-01114,2022/11/19,maritime,F,27,smartphone,non,4.7,actif,1
+KP-00375,2025-03-04,Grand Lomé,M,36,SMARTPHONE,non,1.5,actif,0
+KP-01575,2025-07-03,Kara,F,21,basique,non,1.2,fermé,1
+KP-00620,2024-03-23,Grand Lomé,M,31,smartphone,oui,2.7,fermé,1
+KP-01816,2024-09-05,Centrale,F,30,basique,0,4.1,actif,0
+KP-01307,2024-08-17,Kara,F,27,smartphone,oui,2.0,actif,0
+KP-01644,2022-05-11,Grand Lomé,M,27,smartphone,non,1.3,actif,0
+KP-01882,2024-03-25,Maritime,F,28,basique,non,4.9,actif,0
+KP-00055,25/12/2025,PLATEAUX,F,25,smartphone,oui,6.0,actif,0
+KP-00264,2022-06-22,Grand Lomé,m,45,basique,non,1.9,fermé,1
+KP-00102,2023/08/26,Kara,M,32,basique,non,2.2,actif,0
+KP-00276,2023-10-05,Grand Lomé,M,42,smartphone,non,1.0,actif,0
+KP-00287,2023-12-06,centrale,F,,basique,non,0.5,actif,0
+KP-01765,2024-09-10,Centrale,M,53,smartphone,oui,5.7,actif,0
+KP-00250,2023-04-04,Savanes,M,39,basique,non,4.7,actif,0
+KP-01472,2025-11-26,Savanes,F,52,smartphone,oui,4.3,actif,0
+KP-01427,2024-07-16,PLATEAUX,F,33,smartphone,non,2.8,actif,0
+KP-01761,2023-03-20,Centrale,F,53,basique,non,13.4,actif,0
+KP-00579,15/04/2022,Grand Lomé,F,23,smartphone,oui,0.6,actif,0
+KP-00345,2021-07-12,Grand Lomé,F,39,smartphone,oui,0.7,actif,0
+KP-00654,2024-04-03,Maritime,M,30,basique,non,2.9,actif,0
+KP-01524,2023-06-02,Grand Lomé,F,49,smartphone,oui,0.4,actif,0
+KP-01769,2021-05-18,Savanes,F,72,smartphone,oui,9.2,actif,0
+KP-01784,26/03/2024,Grand Lomé,F,22,smartphone,oui,3.8,fermé,1
+KP-00061,26/09/2021,Savanes,F,27,basique,non,8.3,actif,1
+KP-01233,2024-02-21,Grand Lomé,M,50,smartphone,oui,1.4,actif,0
+KP-01434,2024-02-10,GRAND LOMÉ,F,,smartphone,oui,1.4,actif,0
+KP-00528,2024-08-22,Grand Lomé,M,22,basique,non,1.4,fermé,1
+KP-00364,2023-03-19,Grand Lomé,F,19,Smartphone,oui,1.7,actif,0
+KP-00015,2021-07-03,Maritime,m,36,smartphone,non,5.0,actif,0
+KP-00211,2022-10-09,Grand Lomé,M,31,smartphone,non,2.8,fermé,1
+KP-00282,2023-07-31,Centrale,M,34,smartphone,non,0.9,actif,0
+KP-01439,2022/08/13,Grand Lomé,M,,smartphone,oui,0.2,actif,1
+KP-01241,2021-01-06,SAVANES,m,29,smartphone,oui,3.3,actif,0
+KP-01079,2023-09-02,Grand Lomé,F,21,smartphone,1,,actif,0
+KP-01990,2025/11/06,Grand Lomé,M,34,smartphone,oui,1.4,fermé,1
+KP-01250,2025-01-07,Kara,F,33,basique,non,-2.8,actif,0
+KP-01003,2021/03/11,Grand Lomé,M,27,smartphone,non,0.5,actif,0
+KP-00701,2024-07-19,Kara,F,36,smartphone,Non,4.0,actif,1
+KP-00718,2022-01-13,Grand Lomé,F,20,smartphone,non,1.0,actif,1
+KP-00325,30/03/2021,Grand Lomé,m,37,smartphone,non,1.9,fermé,1
+KP-00529,2022-03-08,Plateaux,F,34,smartphone,non,2.4,actif,0
+KP-01718,2022/09/26,Plateaux,m,38,basique,0,3.1,actif,1
+KP-00029,2024/03/25,Plateaux,f,42,smartphone,non,4.4,actif,0
+KP-00849,2024-07-20,Savanes,M,24,basique,non,3.5,actif,0
+KP-01599,2023-10-27,Grand Lomé,M,45,Smartphone,oui,2.4,actif,0
+KP-00360,2022/03/31,Grand Lomé,F,37,smartphone,non,3.4,fermé,1
+KP-01034,27/03/2022,Grand Lomé,f,23,smartphone,OUI,1.1,actif,0
+KP-01809,2024-12-15,Grand Lomé,F,29,smartphone,oui,0.6,actif,0
+KP-00225,2025-12-19,Grand Lomé,M,33,smartphone,non,1.5,actif,1
+KP-01243,02/03/2025,Grand Lomé,F,22,smartphone,non,1.0,actif,0
+KP-00431,2025-03-13,Savanes,F,39,basique,non,3.3,actif,0
+KP-01196,2023-03-11,Plateaux,F,28,basique,non,8.1,actif,1
+KP-01525,2022-09-29,Kara,F,23,basique,non,4.5,actif,0
+KP-01424,09/04/2021,Maritime,M,41,basique,non,4.4,actif,0
+KP-00859,2024-01-26,Kara,M,30,smartphone,oui,1.7,actif,0
+KP-00929,03/09/2025,Maritime,F,40,smartphone,non,4.2,actif,0
+KP-01496,30/07/2021,Kara,M,33,smartphone,oui,4.2,actif,0
+KP-00480,2021-07-23,Centrale,F,21,basique,non,3.2,actif,0
+KP-00902,14/08/2021,Grand Lomé,F,43,basique,non,0.7,actif,0
+KP-00752,2022/04/18,Grand Lomé,F,24,smartphone,oui,0.8,fermé,1
+KP-00557,2022-04-21,Centrale,F,41,basique,non,3.7,actif,0
+KP-00896,2023-10-08,Grand Lomé,M,41,smartphone,non,0.7,actif,0
+KP-00152,21/04/2021,Plateaux,M,34,basique,non,5.0,actif,0
+KP-00216,2025-04-10,Maritime,M,64,smartphone,non,9.5,actif,0
+KP-00099,2022-03-07,Grand Lomé,F,29,smartphone,oui,0.7,suspendu,0
+KP-01489,2022/05/10,Grand Lomé,F,44,smartphone,non,0.9,actif,0
+KP-00471,2022-04-01,Maritime,m,28,smartphone,oui,12.4,actif,0
+KP-01933,2021-10-23,Grand Lomé,F,28,Smartphone,non,0.7,actif,1
+KP-01432,2024-03-08,Grand Lomé,M,24,smartphone,Non,1.4,fermé,1
+KP-01495,2024-03-01,Grand Lomé,M,30,basique,non,1.5,actif,1
+KP-00013,14/11/2024,Maritime,M,22,basique,non,,actif,0
+KP-01954,2023/02/27,Grand Lomé,F,29,smartphone,Non,0.8,suspendu,0
+KP-01412,2025-11-20,Kara,M,37,basique,oui,3.5,suspendu,1
+KP-00168,2024-06-23,Plateaux,F,22,smartphone,oui,3.4,actif,0
+KP-01347,2024-08-10,Grand Lomé,F,25,SMARTPHONE,oui,0.7,suspendu,1
+KP-01364,2022-06-07,Maritime,f,36,basique,non,7.3,actif,0
+KP-00189,08/08/2022,Kara,F,24,basique,non,6.2,actif,0
+KP-01503,26/10/2024,Grand Lomé,M,,smartphone,oui,1.2,actif,0
+KP-01082,2024-04-08,Centrale,Femme,27,basique,non,1.2,actif,0
+KP-00044,2025-09-30,Grand Lomé,F,28,basique,non,0.8,actif,0
+KP-01674,2021-07-09,Plateaux,F,27,smartphone,oui,2.7,actif,0
+KP-00010,2025-08-29,Kara,M,40,smartphone,OUI,2.2,actif,0
+KP-01362,2021-10-01,Lomé,F,52,smartphone,oui,0.8,fermé,1
+KP-00148,2023-01-30,Kara,M,39,basique,non,3.7,actif,0
+KP-01281,2023-06-23,Plateaux,M,35,smartphone,oui,2.9,actif,0
+KP-00014,09/04/2023,Grand Lomé,M,28,basique,non,1.3,actif,0
+KP-00390,2025-06-19,Grand Lomé,F,42,basique,non,1.0,actif,0
+KP-01299,2022-04-27,Grand Lomé,F,28,smartphone,non,,suspendu,1
+KP-00985,2021-07-16,Grand Lomé,M,39,basique,0,1.2,suspendu,0
+KP-00759,2022-10-20,Central,M,33,smartphone,1,1.1,actif,0
+KP-00998,2025-02-24,Kara,M,31,smartphone,oui,3.7,actif,0
+KP-01549,2025-10-28,Central,M,25,smartphone,oui,25.0,suspendu,1
+KP-00790,2025-08-08,Grand Lomé,Homme,27,basique,non,1.6,actif,0
+KP-01874,2022-03-09,Grand Lomé,F,52,smartphone,0,1.4,actif,0
+KP-01683,2021-07-04,Centrale,M,47,smartphone,non,5.5,actif,0
+KP-00667,2023-10-24,Savanes,M,28,smartphone,non,,suspendu,1
+KP-00652,2023-03-22,Grand Lomé,M,57,basique,non,1.6,actif,0
+KP-00801,2025-07-29,Savanes,M,35,basique,non,1.1,actif,0
+KP-00505,21/09/2024,Savanes,M,37,smartphone,oui,2.5,actif,0
+KP-01114,2022/11/19,maritime,F,27,smartphone,non,4.7,actif,1
+KP-00743,16/12/2021,Grand Lomé,Homme,27,smartphone,oui,0.8,actif,0
+KP-01392,2025-12-14,Kara,F,54,smartphone,1,10.4,suspendu,1
+KP-01779,2023-05-09,Plateaux,M,31,smartphone,non,13.0,fermé,1
+KP-00982,2021-10-06,Grand Lomé,F,36,smartphone,oui,2.0,suspendu,1
+KP-01637,2023-01-16,Savanes,M,44,basique,non,1.5,actif,0
+KP-01180,2022-03-01,Kara,F,24,basique,non,4.4,actif,0
+KP-01129,2025-03-13,Savanes,F,26,basique,non,1.0,actif,0
+KP-00026,2023-04-09,Centrale,F,26,basique,Non,5.6,suspendu,1
+KP-00644,2023-09-16,Maritime ,M,43,basique,non,3.0,fermé,1
+KP-01478,06/03/2023,Grand Lomé,F,29,basique,non,1.1,actif,0
+KP-01091,2024/09/09,Plateaux,M,38,basique,0,4.3,actif,0
+KP-01810,2022-07-26,GRAND LOMÉ,m,45,smartphone,non,1.7,actif,0
+KP-00116,04/01/2024,Maritime ,F,33,téléphone simple,non,8.0,actif,0
+KP-00025,2024-07-22,Grand Lomé,F,54,smartphone,non,1.3,actif,0
+KP-00371,15/03/2023,Grand Lomé ,M,28,smartphone,non,1.3,actif,0
+KP-01802,2025-04-27,Maritime,F,24,smartphone,oui,3.0,actif,0
+KP-00705,05/02/2023,Maritime ,F,31,téléphone simple,non,2.8,actif,0
+KP-01624,2023/05/23,Maritime,F,38,smartphone,oui,2.3,actif,0
+KP-00454,19/03/2025,Maritime,M,29,smartphone,non,2.0,actif,0
+KP-00097,2023-01-22,Grand Lomé,F,,smartphone,non,1.6,actif,0
+KP-01877,2024-02-01,Plateaux,f,29,smartphone,oui,5.5,actif,0
+KP-01819,2023-05-21,Grand Lome,F,20,smartphone,oui,0.6,fermé,1
+KP-01468,27/12/2024,Grand Lomé,M,40,smartphone,oui,1.1,actif,0
+KP-00100,2025/09/14,Grand Lomé,F,,smartphone,non,0.7,actif,0
+KP-01529,2021-02-06,Maritime,F,32,smartphone,oui,2.5,actif,0
+KP-01516,2021-10-12,Centrale,Femme,48,smartphone,oui,2.8,actif,0
+KP-01966,2022-03-19,Grand Lomé,M,53,smartphone,non,1.1,actif,0
+KP-00358,2022/09/26,Plateaux,F,19,basique,non,17.4,actif,0
+KP-00858,2025-01-04,Kara,F,42,basique,non,2.5,actif,0
+KP-00594,2023-10-29,Savanes,F,37,smartphone,oui,6.0,actif,0
+KP-01878,2024-01-15,Savanes,F,37,basique,non,2.8,actif,0
+KP-01160,2024-02-26,Plateaux,F,21,smartphone,non,2.2,actif,0
+KP-01626,2024-05-25,Maritime,F,49,téléphone simple,non,13.8,fermé,1
+KP-00587,17/09/2022,Savanes,M,50,basique,non,6.6,actif,0
+KP-01893,2021-12-17,Centrale,F,52,basique,non,,actif,0
+KP-01833,07/06/2022,Maritime,M,26,basique,non,2.4,actif,0
+KP-00770,2021-03-30,Maritime,F,24,smartphone,1,1.7,actif,0
+KP-00271,2023-05-02,Grand Lomé,F,23,basique,non,1.3,actif,0
+KP-00119,2024-05-15,Plateaux,Femme,39,basique,non,3.9,actif,0
+KP-00118,2023-12-24,GRAND LOMÉ,Homme,34,SMARTPHONE,oui,1.6,actif,0
+KP-01296,2023-10-03,Grand Lomé,M,26,smartphone,oui,1.5,actif,0
+KP-01934,2024/05/11,Grand Lomé,M,23,smartphone,non,2.0,actif,0
+KP-01941,2023-02-20,Kara,F,30,basique,non,3.4,actif,0
+KP-00699,22/09/2023,Grand Lomé,F,27,smartphone,oui,0.6,actif,0
+KP-01016,2021-11-17,Kara,M,23,smartphone,oui,2.9,actif,0
+KP-01530,2022-11-06,Savanes,F,42,basique,non,3.1,actif,0
+KP-01245,2022-12-05,Grand Lomé,F,45,SMARTPHONE,1,0.6,actif,0
+KP-00165,24/08/2024,Maritime,F,32,basique,non,7.4,actif,1
+KP-00603,2024-05-25,Plateaux,F,39,basique,non,6.7,suspendu,1
+KP-01984,04/09/2024,Maritime,F,31,smartphone,non,1.6,actif,0
+KP-01897,10/09/2023,Grand Lomé,F,27,smartphone,non,0.4,actif,0
+KP-00466,2023-08-20,Kara,M,33,basique,non,2.0,actif,0
+KP-01171,2023-05-13,Centrale,F,31,Basique,non,0.4,fermé,1
+KP-00502,2025-11-16,Kara,F,46,smartphone,oui,1.6,actif,0
+KP-00143,2023-08-14,Kara,F,35,basique,non,3.0,actif,0
+KP-01200,2022-02-01,Plateaux,F,24,SMARTPHONE,oui,5.2,actif,0
+KP-00114,2021-02-07,Plateaux,m,21,Basique,non,12.2,actif,1
+KP-01086,03/03/2023,Grand Lomé,F,39,basique,non,1.4,actif,0
+KP-00829,2025/02/03,Grand Lomé,M,46,smartphone,oui,1.1,actif,0
+KP-00379,2022-12-14,Maritime,F,39,smartphone,non,10.1,actif,0
+KP-00064,2024-07-14,Grand Lomé,M,21,basique,non,1.4,actif,0
+KP-00508,31/01/2025,Grand Lomé,M,29,basique,non,1.3,actif,0
+KP-01796,2025-04-23,Maritime,M,32,smartphone,oui,4.6,actif,0
+KP-00187,2023-10-24,Savanes,M,32,smartphone,oui,4.7,actif,0
+KP-01026,2023-05-21,Grand Lomé,Femme,44,smartphone,oui,0.8,actif,0
+KP-00507,2021-02-06,Grand Lomé,M,25,smartphone,non,2.3,suspendu,0
+KP-01514,2025-03-25,Grand Lomé,F,24,smartphone,oui,2.0,suspendu,0
+KP-01359,2024-09-22,Kara,Homme,28,smartphone,oui,4.8,actif,0
+KP-00295,2024/03/01,Grand Lomé,M,49,SMARTPHONE,non,3.7,fermé,1
+KP-00994,2021-11-27,Grand Lomé,M,24,smartphone,oui,0.4,actif,0
+KP-00316,15/03/2023,Centrale,F,27,smartphone,non,3.6,actif,0
+KP-00131,03/06/2022,Grand Lomé,M,31,smartphone,non,-1.3,actif,0
+KP-01462,2021-06-30,Centrale,F,35,smartphone,oui,1.1,actif,0
+KP-00190,2021-06-10,kara,M,45,basique,non,3.6,actif,0
+KP-00028,2025/08/14,Savanes,Homme,22,smartphone,oui,2.2,actif,0
+KP-00862,2025-11-21,kara,M,22,basique,non,5.0,actif,1
+KP-00936,2021-03-21,Grand Lomé,F,23,smartphone,0,1.5,actif,0
+KP-01169,14/11/2025,Grand Lomé,M,45,smartphone,non,1.3,actif,0
+KP-01242,2022-05-08,Kara,F,27,smartphone,oui,5.9,actif,1
+KP-01794,02/10/2021,Grand Lomé,M,38,smartphone,oui,1.1,actif,0
+KP-01471,2023-07-28,Maritime,F,,smartphone,non,4.4,actif,0
+KP-01837,28/07/2021,Plateaux,M,21,basique,non,3.1,fermé,1
+KP-01589,2022/07/21,Plateaux,F,28,basique,non,4.4,actif,0
+KP-01590,2021-07-23,Maritime,F,58,basique,non,5.1,actif,0
+KP-00267,2023-12-17,Grand Lomé,F,36,basique,Non,0.9,fermé,1
+KP-00899,2021-07-25,Grand Lomé,M,30,smartphone,0,0.9,suspendu,1
+KP-01743,2021-01-06,Savanes,Homme,33,smartphone,non,2.4,actif,0
+KP-00076,2024-02-25,Maritime,F,,basique,non,1.4,actif,0
+KP-01458,2022-01-16,Grand Lomé,M,44,smartphone,oui,1.0,actif,1
+KP-01404,2021-11-07,Grand Lomé,M,52,basique,non,1.4,suspendu,0
+KP-00856,2024-06-20,Grand Lomé,M,34,smartphone,non,2.0,actif,0
+KP-01173,26/02/2022,Grand Lomé,F,31,smartphone,oui,1.3,actif,0
+KP-00749,2023/06/18,Savanes,F,25,basique,non,18.0,actif,0
+KP-00769,2025/05/16,Grand Lomé,M,21,smartphone,Non,0.8,actif,0
+KP-01909,2025-04-26,Centrale,F,57,basique,non,9.7,actif,0
+KP-01330,2023-02-01,Grand Lomé,F,27,smartphone,oui,0.4,actif,0
+KP-00563,2021-10-10,Grand Lomé ,F,32,smartphone,oui,,actif,0
+KP-01585,2021-02-15,Maritime,F,28,smartphone,non,2.0,fermé,1
+KP-00181,2023-02-09,Grand Lomé,F,51,smartphone,oui,1.1,actif,0
+KP-01844,2021-01-07,Grand Lomé,F,37,basique,non,2.2,actif,0
+KP-00708,2024/05/06,Grand Lomé,F,44,smartphone,oui,1.7,actif,0
+KP-00825,2022-11-08,Grand Lomé,F,24,smartphone,oui,2.4,actif,0
+KP-00377,2025-03-28,Centrale,F,37,basique,non,4.2,actif,0
+KP-01346,2024-11-25,Plateaux,M,37,smartphone,oui,1.1,actif,0
+KP-00024,2021-05-08,Centrale,F,39,basique,non,4.8,suspendu,0
+KP-00347,2024-10-07,Kara,M,42,basique,non,1.9,actif,0
+KP-01664,2021-10-11,Grand Lomé,F,25,smartphone,non,,actif,0
+KP-01420,2025-03-06,Centrale,F,24,basique,non,3.9,fermé,1
+KP-01744,2022-04-19,Maritime,M,64,Smartphone,oui,2.1,actif,0
+KP-00009,2021-02-07,Grand Lomé,F,27,smartphone,oui,2.3,actif,0
+KP-00229,2022-03-09,Grand Lomé,F,33,smartphone,oui,0.3,actif,0
+KP-00490,2021-10-11,Kara,F,19,smartphone,oui,3.8,actif,0
+KP-00214,2024-08-17,Grand Lomé,M,,smartphone,1,1.7,suspendu,1
+KP-01784,26/03/2024,Grand Lomé,F,22,smartphone,oui,3.8,fermé,1
+KP-01345,2021/10/08,Plateaux,M,35,smartphone,non,4.4,actif,0
+KP-00450,2023-02-17,Grand Lomé,M,44,smartphone,oui,0.6,actif,0
+KP-01207,13/10/2022,Kara,F,34,smartphone,oui,3.9,actif,0
+KP-00016,2024-12-02,Kara,M,31,basique,non,2.1,actif,0
+KP-01497,2023-07-26,Grand Lomé,M,26,smartphone,non,0.9,fermé,1
+KP-01803,2025-04-01,Kara,M,57,basique,non,1.4,actif,1
+KP-00670,12/07/2024,Plateaux,M,44,basique,non,2.1,fermé,1
+KP-01324,2021-04-27,Grand Lomé,M,31,smartphone,oui,1.2,actif,0
+KP-01422,2022-09-27,Grand Lomé,F,66,smartphone,OUI,2.4,actif,0
+KP-01617,2024/09/05,Grand Lomé,F,26,smartphone,oui,0.9,actif,0
+KP-00547,20/10/2021,Plateaux,f,32,smartphone,non,1.7,actif,0
+KP-01962,2023-05-30,Kara,M,22,basique,non,1.0,actif,0
+KP-01595,2025/05/11,Grand Lomé,M,31,smartphone,oui,1.3,actif,0
+KP-00355,02/02/2025,Kara,F,40,smartphone,oui,5.3,actif,0
+KP-01721,2024-12-10,Savanes,F,42,basique,Non,9.4,actif,0
+KP-00208,2021-02-10,Savanes,F,37,smartphone,oui,2.4,actif,0
+KP-00604,2025-11-18,Grand Lomé,M,58,basique,non,,fermé,1
+KP-00755,2023-06-03,Kara,F,28,basique,non,1.7,actif,0
+KP-01539,12/05/2024,Plateaux,F,48,smartphone,oui,3.3,actif,0
+KP-00417,2024-04-28,Grand Lomé,F,22,smartphone,non,1.8,actif,0
+KP-01447,2022-09-10,Maritime,F,47,basique,non,2.1,actif,1
+KP-01409,2023-06-26,Grand Lomé,M,29,basique,0,0.8,fermé,1
+KP-01190,2024-01-08,Maritime,f,24,basique,non,1.5,actif,0
+KP-00716,2022-02-16,Maritime,F,32,smartphone,oui,4.1,actif,0
+KP-00443,23/05/2025,Savanes,M,23,basique,non,5.7,actif,0
+KP-01115,30/03/2025,Savanes,F,25,smartphone,non,1.9,actif,0
+KP-01538,2022-06-07,Centrale,F,38,basique,non,1.5,actif,0
+KP-00537,15/10/2025,Savanes,F,25,basique,non,4.2,actif,0
+KP-00349,2021-11-01,Grand Lomé,F,27,smartphone,oui,1.8,actif,0
+KP-01052,06/02/2021,Kara,M,35,smartphone,non,2.6,actif,1
+KP-00404,2023-05-12,Savanes,F,22,basique,0,1.7,actif,0
+KP-00363,2023-05-08,Grand Lomé,F,,smartphone,non,2.4,actif,1
+KP-00027,2021-03-06,Savanes,M,21,smartphone,oui,5.6,actif,0
+KP-01734,04/03/2022,Centrale,M,21,basique,non,5.5,fermé,1
+KP-01191,16/10/2025,Grand Lomé,F,23,smartphone,oui,3.5,actif,0
+KP-00178,2025-07-29,Grand Lomé,F,47,smartphone,oui,2.6,actif,1
+KP-01957,2023-12-07,Savanes,F,27,smartphone,oui,7.3,actif,0
+KP-01615,2025/09/01,Kara,F,28,basique,non,2.5,actif,1
+KP-00636,2025/06/17,Centrale,M,27,téléphone simple,non,1.1,actif,0
+KP-00692,2021-04-17,Kara,F,36,smartphone,oui,3.0,actif,0
+KP-00253,2021-10-06,Savanes,M,59,smartphone,non,7.4,actif,0
+KP-00415,2025-08-19,Grand Lomé,M,29,smartphone,1,1.0,actif,0
+KP-00559,2024-07-02,Grand Lomé,F,26,smartphone,non,0.4,actif,0
+KP-00554,2022-09-01,Grand Lomé,M,48,smartphone,oui,0.7,actif,0
+KP-00194,2025-05-13,Grand Lomé,M,43,smartphone,oui,2.6,fermé,1
+KP-01569,2025-09-03,Maritime,M,32,smartphone,non,1.7,actif,1
+KP-00719,2025-05-11,Plateaux,M,26,basique,non,2.3,actif,1
+KP-01048,2023-03-09,Grand Lomé,M,27,smartphone,non,3.8,actif,0
+KP-00446,09/06/2024,MARITIME,Femme,31,basique,non,3.1,actif,0
+KP-00805,2024-12-17,Centrale,F,61,basique,non,8.5,actif,1
+KP-00949,2025-12-07,Plateaux,M,19,basique,non,4.6,fermé,1
+KP-01011,2025-03-04,Maritime,M,46,smartphone,non,4.2,actif,0
+KP-01479,2023-05-05,Plateaux,M,20,basique,non,7.0,actif,0
+KP-00452,2021-01-28,Savanes,M,35,smartphone,non,3.8,actif,0
+KP-01414,01/09/2021,Maritime,M,55,Smartphone,oui,9.9,actif,0
+KP-00465,09/08/2021,Plateaux,M,38,basique,non,1.5,actif,0
+KP-00702,2021-11-02,Savanes,M,47,smartphone,oui,9.1,actif,0
+KP-00459,17/10/2025,Grand Lomé,M,42,smartphone,oui,1.3,actif,0
+KP-01390,2022-03-04,Maritime,M,23,smartphone,oui,3.3,actif,0
+KP-01117,2022/06/30,Grand Lomé,M,32,smartphone,non,0.8,actif,0
+KP-00838,07/05/2023,Centrale,M,37,smartphone,non,12.3,actif,0
+KP-00763,2023/09/08,Grand Lomé,F,33,smartphone,oui,,suspendu,1
+KP-00370,2021/04/09,Grand Lomé,M,44,smartphone,oui,1.4,actif,0
+KP-00485,2023-06-21,Savanes,M,55,smartphone,oui,1.0,actif,0
+KP-00722,2021-05-06,Kara,m,60,smartphone,OUI,8.1,actif,0
+KP-01201,2023-05-01,Centrale,M,58,SMARTPHONE,oui,2.4,fermé,1
+KP-00308,2024-09-04,Grand Lomé,M,33,smartphone,non,2.3,actif,0
+KP-00286,10/12/2021,Centrale,F,38,basique,non,0.8,actif,0
+KP-01919,2022-10-19,Maritime,F,28,smartphone,oui,2.0,actif,0
+KP-01078,2025-02-13,Maritime,F,38,smartphone,oui,2.1,actif,0
+KP-00700,24/05/2021,Kara,F,56,basique,Non,2.2,actif,0
+KP-01304,2021/02/15,Kara,F,32,basique,0,4.9,actif,0
+KP-01268,2025-10-06,Plateaux,F,21,basique,non,4.6,fermé,1
+KP-00758,14/11/2024,Centrale,M,41,smartphone,oui,6.5,actif,0
+KP-00888,09/05/2023,Maritime,F,20,basique,non,3.7,actif,0
+KP-00689,2025-08-31,Maritime,M,38,smartphone,non,3.7,actif,1
+KP-00685,2023-03-20,Maritime,F,34,smartphone,oui,6.5,actif,0
+KP-00972,17/01/2022,plateaux,Homme,30,basique,non,8.7,actif,1
+KP-00839,2024-09-12,Plateaux,F,27,smartphone,non,10.7,suspendu,1
+KP-01610,2024-07-22,Grand Lomé,M,72,smartphone,oui,1.6,actif,0
+KP-00658,2024/03/30,Grand Lomé,F,31,smartphone,oui,1.4,fermé,1
+KP-01682,2022/01/08,Savanes,F,19,basique,non,3.4,actif,1
+KP-00098,2024-05-03,MARITIME,F,33,basique,Non,1.3,actif,0
+KP-00807,19/03/2021,Centrale,M,43,smartphone,oui,3.0,actif,0
+KP-01023,2021-09-25,Kara,F,,smartphone,non,3.8,actif,0
+KP-01488,2025-11-03,Centrale,F,24,Basique,Non,6.2,actif,0
+KP-00140,2023-05-29,Grand Lomé,M,26,basique,non,0.5,actif,0
+KP-01460,2025-09-07,Kara,F,72,smartphone,oui,2.9,actif,0
+KP-00954,2024/05/20,Plateaux,F,22,smartphone,oui,2.1,actif,0
+KP-00730,2022/05/16,Grand Lomé,Homme,34,smartphone,oui,1.1,actif,0
+KP-01474,2022-09-11,Grand Lomé,F,,smartphone,oui,2.0,actif,0
+KP-01344,2025-05-15,Grand Lomé,F,27,basique,non,0.9,fermé,1
+KP-00968,30/11/2025,Centrale,F,30,basique,Non,4.9,actif,0
+KP-01195,2024-07-24,Plateaux,F,30,basique,non,2.8,actif,0
+KP-01226,01/01/2022,Plateaux,M,42,smartphone,oui,3.9,actif,0
+KP-00129,2023-07-08,Grand Lomé,M,19,basique,non,0.7,actif,0
+KP-00706,2025-06-27,Plateaux,M,38,smartphone,non,5.6,actif,0
+KP-01170,2022/05/04,Grand Lomé,M,30,smartphone,oui,0.5,actif,0
+KP-01947,2025-06-22,Grand Lomé,M,27,smartphone,oui,1.7,actif,0
+KP-01376,2024-09-28,Grand Lomé,M,51,SMARTPHONE,non,1.3,actif,0
+KP-00523,2024-09-16,Plateaux,F,70,smartphone,oui,4.3,actif,0
+KP-00265,2024-09-21,Plateaux,M,45,smartphone,non,2.9,actif,0
+KP-01019,22/02/2024,Maritime,F,23,basique,non,3.5,actif,0
+KP-00947,2023-07-07,Grand Lomé,F,48,Basique,non,0.4,fermé,1
+KP-00094,2024-07-20,Savanes,Femme,38,smartphone,oui,4.5,actif,0
+KP-00664,2025-01-24,Grand Lomé,F,37,smartphone,oui,1.4,actif,0
+KP-00632,2024-09-14,Maritime,M,24,smartphone,oui,1.0,actif,0
+KP-00499,2022-02-27,Grand Lomé,F,41,basique,non,1.7,actif,0
+KP-01772,2023-03-10,Savanes,F,23,smartphone,non,2.7,actif,0
+KP-01964,2023-09-19,Kara,M,18,basique,non,0.5,actif,0
+KP-01679,2024-01-11,grand lomé,F,46,smartphone,non,3.4,actif,0
+KP-00931,2024-08-26,Kara,M,53,smartphone,oui,2.2,actif,0
+KP-00433,12/09/2021,Grand Lomé,F,25,smartphone,oui,2.4,actif,0
+KP-01172,2022-10-08,Grand Lomé,F,21,smartphone,oui,,actif,0
+KP-00818,2024-05-29,Kara,F,36,basique,non,6.7,actif,0
+KP-00069,03/12/2023,Grand Lomé,M,44,SMARTPHONE,non,2.4,actif,1
+KP-01579,2023-06-11,Plateaux,M,23,smartphone,oui,3.0,actif,0
+KP-00688,2021-11-23,Maritime,M,52,basique,non,2.2,actif,0
+KP-01282,2025-12-19,Grand Lomé,Homme,27,smartphone,non,0.3,actif,0
+KP-01861,2025-06-18,Grand Lomé,Femme,29,smartphone,1,1.3,actif,0
+KP-00574,2025-05-22,Savanes,M,30,smartphone,0,,actif,0
+KP-00335,2025-01-31,Grand Lomé,F,32,smartphone,oui,1.8,actif,0
+KP-00339,26/12/2025,Centrale,F,26,SMARTPHONE,oui,3.2,actif,0
+KP-01187,2024/06/14,Kara,F,58,smartphone,0,1.4,fermé,1
+KP-00665,17/08/2025,Kara,F,32,smartphone,oui,5.9,actif,0
+KP-00384,2022-09-07,Centrale,F,35,basique,non,3.8,suspendu,1
+KP-01343,2022/04/13,Kara,F,22,basique,non,2.7,actif,0
+KP-00056,2024-11-09,Savanes,F,40,basique,non,2.5,actif,1
+KP-01286,2025-09-12,Kara,F,37,basique,non,5.0,actif,1
+KP-01309,2022-07-17,Savanes,Femme,59,smartphone,non,2.7,actif,0
+KP-01850,2022-04-07,Savanes,F,33,basique,non,3.2,actif,0
+KP-01553,2025/10/09,Grand Lomé,F,22,SMARTPHONE,non,1.5,actif,0
+KP-00798,2025-02-24,Grand Lomé,M,,smartphone,non,,suspendu,0
+KP-01702,2021-04-24,Maritime,F,24,smartphone,non,2.5,fermé,1
+KP-00171,2022-11-25,Grand Lomé,F,27,smartphone,oui,1.3,actif,1
+KP-00174,2024-08-13,Maritime,f,40,basique,non,9.2,actif,0
+KP-00976,2023-03-01,Grand Lomé,f,26,smartphone,oui,1.9,actif,0
+KP-00327,16/10/2025,Kara,F,40,basique,non,9.6,actif,0
+KP-00504,18/01/2023,Grand Lomé,F,37,smartphone,oui,1.2,actif,0
+KP-01672,2021-10-10,Kara,F,7,smartphone,non,2.9,actif,0
+KP-00410,2024/09/13,Savanes,M,,basique,non,3.8,suspendu,1
+KP-01805,06/05/2024,Grand Lomé,M,36,smartphone,non,0.7,actif,0
+KP-00298,2025/12/27,Centrale,F,37,basique,non,0.9,actif,1
+KP-01339,2022-05-30,Grand Lomé,F,24,smartphone,oui,0.9,actif,1
+KP-00846,2025-04-17,Grand Lomé,F,31,smartphone,oui,1.3,actif,0
+KP-01318,10/02/2024,Kara,F,45,smartphone,non,3.2,actif,0
+KP-00857,03/01/2023,Savanes,f,45,Basique,non,11.0,actif,0
+KP-01820,2021-03-23,Kara,F,48,basique,non,,actif,0
+KP-01287,2024-02-22,plateaux,Femme,42,basique,non,5.2,fermé,1
+KP-00672,2024-02-14,Savanes,M,59,smartphone,oui,4.0,actif,0
+KP-00649,2025/08/22,Centrale,M,,Basique,non,10.2,suspendu,1
+KP-01809,2024-12-15,Grand Lomé,F,29,smartphone,oui,0.6,actif,0
+KP-01704,2021-06-09,Grand Lomé,F,31,Smartphone,oui,1.5,actif,0
+KP-01560,09/04/2024,Savanes,M,28,basique,non,1.0,fermé,1
+KP-01991,17/07/2023,Grand Lomé,Homme,19,smartphone,oui,1.8,actif,0
+KP-00732,2021-02-23,Maritime,M,42,smartphone,non,4.1,actif,0
+KP-01741,2023/07/28,Grand Lomé,F,36,Smartphone,oui,1.0,actif,0
+KP-00532,2024-07-10,Plateaux,M,,SMARTPHONE,oui,2.3,actif,0
+KP-00408,09/11/2023,Plateaux,M,32,smartphone,non,3.8,suspendu,0
+KP-00200,2025-10-28,Savanes,F,38,smartphone,oui,1.9,actif,0
+KP-00474,2025-12-25,Grand Lomé,M,27,smartphone,Non,0.7,actif,0
+KP-00906,2022-09-18,Grand Lomé,F,28,smartphone,oui,2.6,actif,0
+KP-01122,19/05/2022,Plateaux,F,39,smartphone,non,2.9,actif,0
+KP-00748,2022-12-18,Grand Lomé,F,31,SMARTPHONE,oui,2.9,actif,0
+KP-01316,2025-11-18,Grand Lomé,F,36,SMARTPHONE,non,0.6,fermé,1
+KP-00217,2025/01/20,Kara,M,24,téléphone simple,non,3.6,actif,0
+KP-00254,2023-02-24,Savanes,F,29,SMARTPHONE,oui,4.5,actif,0
+KP-00153,14/08/2021,Maritime ,M,30,smartphone,0,4.7,actif,0
+KP-01652,2022-05-11,Centrale,M,30,basique,non,3.0,actif,1
+KP-00944,2023-12-10,Grand Lomé,F,32,smartphone,non,1.3,actif,0
+KP-00948,2022-08-25,Grand Lomé,F,21,basique,non,0.6,actif,0
+KP-01270,2025-06-17,Grand Lomé,M,26,smartphone,oui,1.2,actif,0
+KP-01459,2022-01-16,Plateaux,f,21,Basique,non,2.6,fermé,1
+KP-01622,13/09/2023,Kara,F,23,basique,non,,actif,0
+KP-00735,2024-06-20,Savanes,F,24,basique,non,4.2,actif,0
+KP-01633,05/10/2025,Grand Lomé,M,30,smartphone,oui,1.4,actif,0
+KP-01253,2025-04-14,Plateaux,M,36,smartphone,Non,1.2,actif,0
+KP-00531,2023-10-02,Kara,M,,basique,non,10.6,actif,0
+KP-01937,12/12/2023,Maritime,F,56,smartphone,non,8.5,actif,1
+KP-01267,19/06/2025,Maritime,F,42,basique,non,5.3,fermé,1
+KP-00241,2023/05/25,Kara,M,20,basique,non,1.9,actif,1
+KP-01997,2024/07/02,Kara,M,45,SMARTPHONE,Oui,5.4,actif,0
+KP-01912,2025-02-14,Plateaux,M,22,basique,non,2.2,actif,0
+KP-00188,2025/01/19,Plateaux,F,25,basique,non,3.9,suspendu,0
+KP-00247,2024-12-08,Kara,M,40,basique,Non,2.8,actif,0
+KP-01184,2022-10-05,Maritime,M,33,smartphone,oui,2.0,actif,0
+KP-01593,2025-06-10,Maritime,F,31,smartphone,non,1.3,actif,0
+KP-01057,06/11/2022,Grand Lomé,M,38,smartphone,non,0.8,actif,0
+KP-00919,2025-04-21,Plateaux,F,26,smartphone,Non,7.5,actif,0
+KP-00693,16/02/2021,Grand Lomé,M,29,basique,non,0.7,actif,0
+KP-00303,2022-05-09,Savanes,F,31,basique,non,,actif,0
+KP-00284,2023-11-05,Centrale,F,72,smartphone,non,4.5,actif,1
+KP-00916,2021-06-06,savanes,M,67,basique,non,,actif,0
+KP-00506,2021-04-29,Grand Lomé,F,40,basique,Non,1.3,actif,0
+KP-01951,2024-12-16,Kara,F,19,téléphone simple,non,2.7,actif,0
+KP-00322,2023-08-03,Plateaux,M,26,smartphone,oui,9.5,actif,0
+KP-01868,2023-04-26,Savanes,f,35,smartphone,oui,2.1,actif,0
+KP-01275,2021-02-08,Savanes,F,28,basique,non,11.1,actif,0
+KP-01059,2023-06-20,Plateaux,M,24,smartphone,oui,1.5,actif,0
+KP-00622,2024-04-23,Kara,M,44,SMARTPHONE,oui,1.3,suspendu,0
+KP-01126,2023-07-14,Plateaux,M,28,basique,non,1.1,suspendu,1
+KP-01119,2024-07-02,Grand Lomé,F,22,smartphone,non,1.1,actif,1
+KP-00123,2024/08/28,Maritime,F,57,téléphone simple,non,2.3,actif,0
+KP-01322,03/06/2023,Grand Lomé,F,36,smartphone,Non,1.2,fermé,1
+KP-00511,2024-12-22,Centrale,M,41,smartphone,oui,6.1,actif,0
+KP-00281,2023-07-27,Lomé,M,36,téléphone simple,non,1.3,actif,0
+KP-01269,2025-04-21,Grand Lomé,F,38,smartphone,oui,0.8,actif,0
+KP-01864,2023-03-30,Plateaux,F,23,smartphone,non,10.8,actif,0
+KP-01466,2022-05-17,Grand Lomé,F,38,smartphone,oui,0.4,actif,0
+KP-01582,2024-05-21,Grand Lomé,M,37,smartphone,oui,1.5,actif,0
+KP-01790,2022/02/16,Grand Lomé,M,37,smartphone,non,1.5,actif,0
+KP-01811,2022-10-26,Grand Lomé,M,28,smartphone,oui,1.1,actif,0
+KP-00757,2023-09-01,Maritime,F,63,Smartphone,0,4.1,actif,0
+KP-00678,2024-02-21,PLATEAUX,M,33,SMARTPHONE,non,3.5,fermé,1
+KP-00519,2025-10-21,Plateaux,M,27,smartphone,non,3.0,actif,0
+KP-01588,2021-05-18,Plateaux,M,,smartphone,1,11.2,actif,0
+KP-01527,22/07/2025,Grand Lomé,M,40,smartphone,non,0.9,actif,0
+KP-00068,2021-10-24,Grand Lomé,F,32,smartphone,oui,1.6,actif,0
+KP-00333,2025/01/27,Kara,F,35,smartphone,non,4.8,actif,0
+KP-00569,2025-07-21,Centrale,M,20,basique,non,0.9,actif,1
+KP-01237,03/08/2025,Maritime,M,26,basique,non,2.7,fermé,1
+KP-01480,28/12/2022,Savanes,M,,smartphone,oui,2.1,actif,0
+KP-01448,2022/04/23,Kara,M,25,smartphone,oui,2.5,actif,0
+KP-01045,2023-05-16,savanes,M,33,basique,non,5.0,actif,0
+KP-00473,2023-10-26,Plateaux,F,46,smartphone,oui,7.2,fermé,1
+KP-01289,2022-04-16,Grand Lomé,M,33,basique,non,,actif,1
+KP-00512,2022-01-08,Grand Lomé,f,27,smartphone,oui,2.4,actif,0
+KP-00478,2023-02-18,Plateau,F,46,smartphone,oui,3.1,actif,0
+KP-00922,2023-06-23,Centrale,M,36,smartphone,oui,2.1,actif,0
+KP-01963,2023-01-16,Grand Lomé,M,,basique,non,,actif,0
+KP-00319,2023-10-18,Grand Lomé,M,30,smartphone,oui,1.4,actif,1
+KP-01211,2022-11-09,Savanes,F,27,téléphone simple,non,,fermé,1
+KP-01739,2023-06-30,Plateaux,M,72,smartphone,oui,3.6,actif,0
+KP-01029,29/03/2025,Grand Lomé,M,34,Smartphone,non,1.2,actif,1
+KP-00582,21/12/2023,Grand Lomé,F,52,smartphone,OUI,0.5,suspendu,0
+KP-00133,2025-04-14,Grand Lomé,F,32,smartphone,oui,0.8,actif,0
+KP-01745,2022-06-05,Kara ,m,32,basique,non,2.4,actif,1
+KP-00863,2021-11-19,Savanes,M,26,basique,non,2.9,actif,1
+KP-01110,2022-06-16,Maritime ,M,30,basique,non,2.4,actif,0
+KP-01415,2024-06-19,Grand Lomé,M,999,smartphone,non,1.3,actif,0
+KP-01972,12/04/2022,Centrale,M,64,smartphone,non,3.6,actif,0
+KP-00369,2022-08-26,Maritime,M,25,smartphone,oui,4.6,actif,0
+KP-00733,2024-03-13,Kara,F,28,basique,non,10.3,fermé,1
+KP-01378,2023-12-06,Grand Lomé,F,29,Smartphone,Non,1.2,actif,0
+KP-00126,2023-11-17,Kara,F,24,smartphone,oui,4.1,actif,0
+KP-01262,07/03/2021,Grand Lomé,F,31,basique,non,0.7,actif,0
+KP-01089,2025-02-19,Savanes,M,,smartphone,non,6.6,actif,0
+KP-00257,2022-05-06,Plateaux,F,23,basique,non,2.4,actif,0
+KP-01989,2021-03-22,Plateaux,F,37,smartphone,non,4.6,actif,0
+KP-01124,2024-08-07,Plateaux,F,,basique,non,2.2,actif,0
+KP-00290,2022-02-21,Plateaux,Femme,25,smartphone,oui,14.9,suspendu,1
+KP-01297,2021-06-20,Grand Lomé,F,35,smartphone,non,1.7,actif,1
+KP-00778,2022-12-23,Centrale,F,27,smartphone,oui,9.4,actif,0
+KP-00082,2021-02-09,Plateaux,M,45,smartphone,non,3.0,suspendu,0
+KP-00054,2025-11-16,Grand Lomé,F,56,smartphone,oui,1.1,actif,0
+KP-01555,2023-03-31,Savanes,Femme,36,smartphone,oui,3.6,actif,0
+KP-01808,2023-12-03,maritime,M,38,smartphone,non,3.4,actif,0
+KP-00558,2022/10/26,Savanes,M,46,téléphone simple,non,1.3,actif,0
+KP-00041,2021-09-15,Grand Lomé,F,27,smartphone,oui,1.6,actif,0
+KP-01518,2024-12-22,Maritime,F,,smartphone,oui,5.6,actif,0
+KP-00262,15/03/2023,Grand Lomé,M,27,smartphone,oui,,actif,0
+KP-01012,06/07/2021,Centrale,F,28,smartphone,oui,6.2,actif,0
+KP-01451,2024-02-04,Grand Lomé,M,57,smartphone,oui,0.4,actif,0
+KP-00084,2023-10-31,KARA,f,28,SMARTPHONE,oui,13.1,actif,0
+KP-01135,2023-06-03,Maritime,M,31,basique,non,4.8,actif,0
+KP-01228,17/11/2022,Savanes,M,21,basique,non,8.8,actif,0
+KP-01703,2024-07-27,Plateaux,F,29,smartphone,oui,1.7,fermé,1
+KP-00841,20/09/2025,Plateaux,M,30,smartphone,non,3.9,suspendu,1
+KP-00031,2022-07-17,Plateaux,F,25,basique,non,1.9,actif,0
+KP-00514,2025-12-09,Grand Lomé,M,32,smartphone,oui,2.0,actif,0
+KP-01467,2021-08-11,Plateau,F,24,smartphone,non,5.6,suspendu,0
+KP-01370,2021-03-19,Centrale,M,32,smartphone,oui,3.0,actif,0
+KP-01840,04/09/2021,Centrale,M,25,basique,non,6.2,actif,0
+KP-01035,2024-05-17,Plateaux,M,34,basique,non,8.4,actif,0
+KP-01771,2025/04/14,Grand Lomé,M,37,smartphone,Oui,0.9,actif,0
+KP-01319,2022-02-20,Kara,F,44,basique,non,2.2,actif,0
+KP-01611,2024-04-19,Grand Lomé,M,25,smartphone,non,0.9,actif,0
+KP-01352,30/10/2023,Grand Lomé,F,23,smartphone,non,2.5,actif,0
+KP-01216,2021/11/06,Savanes,Femme,58,smartphone,oui,2.9,actif,0
+KP-01854,2025/09/21,Grand Lomé,M,28,smartphone,oui,0.7,actif,0
+KP-01894,26/11/2024,Plateaux,M,0,smartphone,oui,,suspendu,0
+KP-00049,2024-11-29,Maritime,F,26,basique,non,8.6,suspendu,1
+KP-01341,2022-04-01,Plateaux,F,20,smartphone,oui,6.0,actif,0
+KP-01875,2025-08-09,Savanes,M,31,basique,non,2.8,actif,0
+KP-00468,2023-02-26,Grand Lomé,F,35,smartphone,non,2.5,suspendu,1
+KP-00154,2025-05-20,Grand Lome,M,23,smartphone,oui,3.1,suspendu,0
+KP-01587,2023/11/23,Plateau,F,31,smartphone,1,2.6,actif,0
+KP-01895,2021/09/04,Central,M,33,basique,non,5.2,fermé,1
+KP-00395,08/07/2024,Kara,F,32,Smartphone,oui,1.9,actif,0
+KP-00124,2022/09/05,Grand Lomé,M,32,smartphone,non,1.5,fermé,1
+KP-00356,2022-04-05,Plateaux,Homme,37,basique,non,1.3,actif,0
+KP-00135,2021-11-14,Savanes,M,48,smartphone,oui,2.6,actif,0
+KP-00269,2024-01-16,Grand Lomé,M,34,smartphone,oui,0.6,actif,0
+KP-00386,2022-09-25,Grand Lomé,F,27,smartphone,oui,,actif,0
+KP-00610,2025-09-20,Maritime,M,26,smartphone,oui,2.3,actif,0
+KP-00221,2023-05-11,Maritime,M,72,Smartphone,oui,3.1,actif,0
+KP-00042,2022-01-18,Grand Lomé,M,24,smartphone,oui,0.9,actif,0
+KP-00220,2023-07-19,Plateaux,Homme,30,smartphone,oui,,actif,1
+KP-00598,14/02/2021,Savanes,M,40,smartphone,oui,5.0,actif,0
+KP-01272,2024-07-15,Plateaux,F,38,smartphone,non,4.5,actif,1
+KP-01261,2023-08-15,Maritime,F,37,smartphone,oui,15.0,actif,1
+KP-00681,2024-02-10,Plateaux,M,39,smartphone,non,4.1,actif,0
+KP-01096,21/12/2023,Grand Lomé,F,29,smartphone,oui,0.8,actif,1
+KP-01928,2023-08-23,Kara,M,21,basique,non,2.9,fermé,1
+KP-01133,2021-12-11,Plateaux,Homme,21,smartphone,non,2.5,actif,0
+KP-00542,12/03/2021,Maritime,F,33,basique,non,2.2,actif,0
+KP-01063,2023-05-29,Grand Lomé,M,35,basique,non,0.8,actif,0
+KP-00869,2022-08-20,Centrale,F,30,smartphone,Non,6.3,actif,0
+KP-01382,2023-01-18,Kara,F,22,smartphone,oui,3.9,actif,0
+KP-01902,29/04/2022,Grand Lomé,M,39,smartphone,oui,0.7,actif,0
+KP-01490,2025-07-26,Maritime,M,28,basique,0,4.8,actif,0
+KP-00937,2021-05-12,Centrale,m,63,smartphone,oui,1.2,actif,0
+KP-01306,2025-05-16,Grand Lomé,F,26,smartphone,oui,1.2,actif,0
+KP-01017,2024-02-04,Grand Lomé,F,31,smartphone,oui,1.4,actif,0
+KP-01105,2023/08/26,Plateaux,M,22,smartphone,oui,9.7,fermé,1
+KP-01596,28/06/2022,MARITIME,F,21,basique,0,9.3,fermé,1
+KP-01843,19/01/2024,Plateaux,Homme,34,basique,non,2.8,actif,0
+KP-01807,2023-04-10,Savanes,Homme,21,smartphone,Non,8.5,suspendu,1
+KP-01372,2023-04-04,Grand Lomé,M,32,Smartphone,oui,0.7,suspendu,1
+KP-01842,2021-10-28,Savanes,Homme,42,basique,non,7.1,actif,0
+KP-01856,2023-12-24,Plateaux,M,41,SMARTPHONE,oui,3.8,actif,0
+KP-01676,2021-08-03,Centrale,F,22,basique,non,4.4,actif,0
+KP-00934,2025/03/06,Centrale,M,48,basique,non,6.6,actif,1
+KP-00337,2025/11/27,Grand Lomé,F,33,smartphone,non,1.5,actif,0
+KP-00233,2024-02-04,Grand Lomé,M,30,basique,Non,0.8,suspendu,1
+KP-01918,17/08/2021,MARITIME,F,28,smartphone,oui,,actif,0
+KP-01900,2025-06-25,Grand Lomé,F,39,smartphone,non,2.4,actif,0
+KP-00159,2021-09-24,Grand Lomé,F,25,smartphone,oui,1.7,actif,0
+KP-00469,2021-09-10,Maritime,M,28,smartphone,oui,2.8,actif,0
+KP-00900,2024-04-13,Grand Lomé,F,36,smartphone,non,2.4,actif,0
+KP-00873,2023/11/09,Maritime,F,30,smartphone,non,,actif,0
+KP-01638,2022-08-06,Grand Lomé,F,27,smartphone,non,1.0,actif,0
+KP-01047,11/05/2024,Maritime,F,35,basique,non,3.3,actif,0
+KP-01065,10/02/2025,Grand Lomé,M,,Basique,non,2.1,suspendu,1
+KP-01140,2024-08-08,Grand Lomé,F,27,smartphone,oui,0.5,actif,0
+KP-00586,2025/09/17,Centrale,F,33,basique,non,2.4,suspendu,0
+KP-00206,2025-01-03,Grand Lomé,M,23,smartphone,non,1.7,actif,0
+KP-00004,2022-01-06,Grand Lomé,Homme,34,smartphone,oui,1.4,actif,0
+KP-01442,2022-02-07,Grand Lomé,F,31,SMARTPHONE,Non,1.3,actif,0
+KP-01956,14/04/2025,Centrale,M,34,basique,non,9.8,actif,0
+KP-01519,2025-06-12,PLATEAUX,F,33,smartphone,non,12.8,actif,0
+KP-01865,2025-12-12,Grand Lomé,M,27,smartphone,oui,0.7,actif,0
+KP-01234,2021/09/04,Plateaux,F,24,basique,oui,2.7,actif,0
+KP-01430,2022-03-20,Grand Lomé,Homme,26,smartphone,oui,1.0,fermé,1
+KP-00694,2023-05-17,Grand Lomé,F,21,smartphone,non,0.6,actif,0
+KP-01693,2021-05-03,Grand Lomé,F,24,smartphone,oui,0.9,actif,0
+KP-01896,2025-07-14,Centrale,F,42,smartphone,oui,18.9,actif,0
+KP-00715,13/01/2023,Grand Lomé,M,31,smartphone,oui,0.7,actif,0
+KP-01932,2021-07-09,Centrale,F,38,smartphone,non,2.0,actif,0
+KP-01612,27/12/2023,maritime,M,37,smartphone,Oui,4.3,actif,0
+KP-01629,2024-07-20,Kara,M,25,basique,non,3.6,actif,0
+KP-00884,01/06/2024,Savanes,f,32,smartphone,oui,4.5,actif,0
+KP-01862,28/05/2024,Grand Lomé,M,29,smartphone,0,1.0,actif,0
+KP-01073,2024-12-20,Savanes,M,41,basique,non,1.2,actif,0
+KP-01127,2024-08-02,Grand Lomé,F,20,smartphone,oui,1.1,actif,0
+KP-01308,2025/12/01,Plateaux,M,47,smartphone,non,1.7,actif,0
+KP-01075,18/01/2024,Kara,F,33,basique,non,1.6,actif,0
+KP-00158,2024-04-05,Grand Lomé,M,29,basique,non,0.5,actif,0
+KP-01012,06/07/2021,Centrale,F,28,smartphone,oui,6.2,actif,0
+KP-00524,2023-04-24,Savanes,M,22,basique,non,2.5,actif,0
+KP-00463,2023-12-17,Centrale,F,29,smartphone,oui,7.5,actif,0
+KP-00653,2021-12-05,Kara,M,41,basique,non,2.3,suspendu,1
+KP-00161,2024-11-14,Grand Lomé,F,35,smartphone,non,1.7,actif,0
+KP-00306,2021-07-06,Plateaux,F,30,smartphone,non,5.6,actif,0
+KP-00657,2025-01-23,Grand Lomé,F,31,basique,non,0.9,actif,1
+KP-00548,2025-07-13,Grand Lomé ,M,30,smartphone,non,0.9,fermé,1
+KP-00714,2023-01-30,Grand Lomé,F,44,smartphone,non,1.3,actif,0
+KP-00396,2024-03-15,Plateaux,F,50,basique,non,5.7,fermé,1
+KP-00784,17/10/2021,Grand Lomé,F,52,smartphone,1,1.8,fermé,1
+KP-00400,2023-09-14,Plateaux,M,,basique,non,6.3,actif,0
+KP-00799,2021-05-19,Kara ,F,23,smartphone,oui,4.1,actif,0
+KP-00619,2022-10-20,Maritime,F,23,smartphone,non,15.4,actif,1
+KP-01732,2022-12-31,Savanes,F,45,basique,non,6.4,actif,0
+KP-00509,2025/05/08,Grand Lomé,f,31,smartphone,oui,0.7,actif,0
+KP-01391,2022/10/22,Grand Lomé,M,22,smartphone,non,0.9,actif,0
+KP-00737,2021-12-25,Grand Lomé,F,48,smartphone,oui,0.5,actif,0
+KP-01159,29/09/2023,Plateaux,F,52,smartphone,non,4.5,actif,0
+KP-01696,2021-07-25,Savanes,F,,smartphone,oui,2.4,actif,0
+KP-01085,2024-07-10,Centrale,F,36,smartphone,oui,2.0,actif,0
+KP-00868,2022-12-25,Maritime,F,21,Smartphone,non,,suspendu,0
+KP-00460,2021-11-30,Grand Lomé ,F,43,smartphone,non,0.7,actif,0
+KP-00971,2024-10-16,Grand Lomé,M,29,smartphone,oui,1.2,actif,0
+KP-00063,01/01/2024,savanes,M,29,smartphone,non,3.8,fermé,1
+KP-01851,20/06/2021,Plateaux,F,34,basique,non,1.6,actif,0
+KP-00872,2023-06-03,Kara,F,30,smartphone,oui,4.0,actif,0
+KP-00993,29/11/2023,Maritime,M,33,smartphone,non,8.3,actif,1
+KP-01603,2022-10-21,Grand Lomé,F,37,basique,non,2.3,actif,0
+KP-00458,2024-03-17,Grand Lomé,M,31,smartphone,oui,0.8,actif,0
+KP-00973,2024/09/13,Grand Lomé,F,45,smartphone,oui,1.9,actif,0
+KP-00479,2023-09-03,Grand Lomé,M,23,smartphone,non,0.3,actif,0
+KP-01494,2024-05-30,Grand Lomé,M,31,smartphone,non,1.3,actif,0
+KP-01536,2024-10-31,Savanes,M,35,basique,non,12.4,fermé,1
+KP-00871,2024/05/27,Maritime,F,23,basique,non,,actif,0
+KP-00791,16/01/2022,Kara,Femme,25,SMARTPHONE,oui,1.3,actif,0
+KP-00618,2021-12-14,Grand Lomé,Femme,34,smartphone,oui,2.3,actif,0
+KP-01879,06/09/2024,Grand Lomé,F,,smartphone,non,0.9,actif,0
+KP-01397,2023-12-24,Plateaux,F,55,basique,non,1.0,actif,0
+KP-01436,2025-10-26,Grand Lomé,M,24,smartphone,oui,0.9,actif,0
+KP-01708,03/01/2025,SAVANES,M,36,smartphone,oui,1.7,actif,0
+KP-01645,2023-07-04,Savanes,F,34,smartphone,oui,2.2,actif,0
+KP-00348,2025-07-02,Plateaux,F,31,smartphone,non,5.2,fermé,1
+KP-01088,2024-10-07,Maritime,M,42,SMARTPHONE,non,9.6,actif,1
+KP-01995,2022-05-28,Grand Lomé,M,38,smartphone,non,0.9,actif,1
+KP-00979,2023-11-08,Savanes,F,38,basique,0,8.9,actif,0
+KP-00761,22/02/2025,Grand Lomé,F,40,smartphone,oui,1.1,actif,0
+KP-00955,2021-09-18,PLATEAUX,M,25,basique,non,2.0,actif,0
+KP-00447,2021-03-03,SAVANES,M,29,basique,non,2.2,suspendu,1
+KP-00651,2025-07-23,Centrale,M,27,smartphone,non,3.1,actif,0
+KP-01252,2023-01-05,GRAND LOMÉ,M,,smartphone,oui,0.9,actif,0
+KP-01818,2023-05-01,Maritime,F,27,basique,non,7.8,actif,0
+KP-00380,2021-07-23,Plateaux,F,54,smartphone,oui,7.7,actif,0
+KP-00565,2025-05-09,Grand Lomé,F,53,smartphone,non,0.5,fermé,1
+KP-01351,26/08/2024,Grand Lomé,M,55,smartphone,oui,1.5,actif,0
+KP-01762,2022-08-06,Plateaux,M,55,basique,Non,2.4,actif,0
+KP-01298,2022-12-12,Centrale,F,35,basique,non,5.4,actif,0
+KP-00957,2022-03-25,Plateaux,M,37,smartphone,non,0.7,actif,0
+KP-01942,11/04/2025,Grand Lome,f,28,smartphone,non,0.7,actif,0
+KP-00987,2023/02/26,Grand Lomé,F,46,Smartphone,non,1.2,fermé,1
+KP-00921,2022-11-05,Grand Lomé ,M,31,smartphone,non,0.9,actif,0
+KP-00232,2024-11-26,Kara,F,47,smartphone,oui,2.8,actif,0
+KP-01227,2021-01-10,Plateaux,F,43,basique,non,5.9,actif,0
+KP-00383,24/03/2022,Grand Lomé,M,35,smartphone,non,3.4,actif,1
+KP-00915,2021-02-24,Grand Lomé,M,39,smartphone,non,1.8,fermé,1
+KP-01229,24/04/2022,Kara,M,27,smartphone,OUI,8.1,actif,0
+KP-00073,2022-02-09,Grand Lomé,F,25,smartphone,oui,2.0,actif,0
+KP-00071,2023-10-15,MARITIME,F,,basique,non,7.9,suspendu,1
+KP-01349,29/08/2023,Plateaux,M,28,smartphone,non,8.6,actif,0
+KP-01099,2021-08-09,Grand Lomé,F,35,smartphone,oui,0.7,actif,0
+KP-00172,2025-12-11,Kara ,M,44,smartphone,oui,4.9,actif,0
+KP-01685,2021-05-07,Kara,F,30,smartphone,non,3.3,actif,0
+KP-00169,2023-07-31,Kara,F,28,smartphone,1,2.4,actif,1
+KP-00494,25/09/2024,Grand Lomé,F,30,basique,non,1.5,actif,1
+KP-01654,26/06/2023,Plateaux,M,26,smartphone,non,2.5,actif,0
+KP-01121,2022-11-29,Savanes,F,64,smartphone,non,9.5,actif,0
+KP-01616,2021-06-16,Plateaux,F,26,SMARTPHONE,oui,,actif,0
+KP-00894,2025-01-26,Plateaux,F,30,basique,non,4.8,actif,0
+KP-00273,2023-06-23,Savanes,F,39,smartphone,non,8.7,suspendu,1
+KP-01310,2023-12-04,Grand Lomé,F,25,smartphone,Non,1.9,actif,0
+KP-00421,21/01/2024,Kara,M,55,smartphone,oui,6.3,actif,0
+KP-00095,2023-11-14,Maritime,F,31,basique,non,2.5,actif,0
+KP-01383,2025-11-05,Grand Lomé,F,29,smartphone,oui,1.4,actif,0
+KP-01602,20/10/2024,Grand Lomé,M,25,basique,0,1.4,actif,0
+KP-01716,22/01/2023,Kara,M,31,smartphone,oui,12.3,actif,0
+KP-00043,2022-04-05,Savanes,F,22,smartphone,oui,8.2,actif,0
+KP-00057,2024-02-11,Maritime,F,30,Smartphone,oui,6.7,actif,0
+KP-01619,2023-07-31,Grand Lomé,F,31,basique,non,1.0,suspendu,1
+KP-01125,26/06/2024,Grand Lomé,F,41,smartphone,non,0.5,actif,0
+KP-01189,2024-01-10,Kara,F,37,basique,non,4.5,actif,0
+KP-01303,2025-08-24,Grand Lomé,F,23,smartphone,oui,0.9,actif,0
+KP-00889,2024-07-18,Savane,F,36,basique,non,2.3,suspendu,1
+KP-00575,2021-06-17,Kara,M,36,smartphone,non,12.9,actif,0
+KP-00039,2024-11-04,Grand Lome,M,24,smartphone,oui,1.2,actif,0
+KP-00307,29/10/2025,Grand Lomé,M,38,smartphone,oui,0.6,suspendu,0
+KP-00669,2021/08/17,Grand Lomé,F,27,SMARTPHONE,oui,0.6,actif,0
+KP-00007,2025-01-15,Kara,Femme,,basique,non,1.8,actif,1
+KP-01076,2023-06-27,Plateaux,M,34,smartphone,oui,1.9,actif,0
+KP-00783,2024-04-24,Grand Lomé,F,999,basique,non,2.0,fermé,1
+KP-00409,25/11/2024,Kara,f,20,basique,non,3.6,actif,0
+KP-01905,2023-08-13,Kara,M,42,basique,non,4.2,actif,0
+KP-00782,2024-04-02,Maritime,F,43,smartphone,oui,1.9,suspendu,1
+KP-00167,2025/02/09,Plateaux,M,52,basique,0,7.8,fermé,1
+KP-00535,28/12/2025,Plateaux,F,27,smartphone,non,3.2,suspendu,0
+KP-00584,2023/09/13,Maritime,F,28,smartphone,oui,4.7,actif,0
+KP-01567,12/05/2023,Kara,M,21,basique,non,4.0,actif,0
+KP-01930,2022-05-02,Centrale,M,42,basique,non,8.7,actif,0
+KP-01444,2022-06-01,Centrale,F,32,basique,non,1.0,actif,0
+KP-01353,27/09/2024,Grand Lomé,M,29,smartphone,oui,0.6,actif,1
+KP-01128,2022-09-26,KARA,F,29,basique,non,4.2,suspendu,1
+KP-01090,2021-07-06,Grand Lomé,F,60,smartphone,OUI,0.7,actif,0
+KP-00814,2022-12-19,Savanes,F,,basique,Non,2.8,actif,0
+KP-00317,2023-11-10,Grand Lomé,M,28,smartphone,non,2.2,actif,0
+KP-01302,2025-11-05,Maritime,F,,basique,non,3.3,actif,0
+KP-01748,2022-11-11,Grand Lomé,F,,smartphone,non,0.7,actif,0
+KP-00517,2021/11/07,Plateaux,F,55,basique,non,2.3,actif,1
+KP-01694,2023-10-13,Lomé,M,23,smartphone,Oui,1.1,actif,0
+KP-00534,2021-05-17,Grand Lomé,F,31,smartphone,oui,2.5,actif,0
+KP-01639,01/05/2023,Grand Lomé,M,24,basique,0,0.4,actif,1
+KP-00272,2023-04-28,Savane,F,19,smartphone,oui,2.4,actif,1
+KP-00549,2023-07-03,Grand Lomé,F,29,smartphone,oui,2.1,suspendu,0
+KP-00965,2025-07-03,Maritime,F,24,basique,non,2.7,actif,0
+KP-01831,2022/12/05,Plateaux,F,30,smartphone,Oui,3.1,actif,0
+KP-01655,2021/09/12,Maritime,F,31,basique,non,2.9,actif,0
+KP-00599,2025-07-20,Plateaux,M,25,smartphone,oui,1.5,suspendu,0
+KP-01628,26/07/2022,Kara,M,39,basique,non,1.5,fermé,1
+KP-00571,30/01/2025,Centrale,M,29,smartphone,non,8.3,actif,0
+KP-00075,2021-11-20,Maritime,M,28,basique,non,2.0,actif,0
+KP-00062,2021-01-06,Savane,M,19,smartphone,oui,3.9,actif,0
+KP-00975,2025/08/31,Plateaux,F,,smartphone,oui,8.3,actif,0
+KP-00810,27/07/2021,Kara,F,35,smartphone,oui,3.2,actif,0
+KP-00245,2021-04-20,Centrale,F,37,smartphone,non,3.2,actif,0
+KP-01118,2023-05-14,Grand Lomé,F,35,smartphone,oui,0.9,actif,1
+KP-01859,2023/12/01,Grand Lomé,M,45,smartphone,oui,0.8,actif,0
+KP-00106,2023-11-17,Grand Lomé,F,27,smartphone,non,0.8,actif,0
+KP-00674,2025-12-17,Kara,F,,smartphone,non,2.5,actif,0
+KP-00643,2021/11/22,Grand Lomé,F,55,Smartphone,oui,2.8,actif,0
+KP-01541,2024-04-18,Centrale,M,26,basique,non,3.1,suspendu,1
+KP-00666,2025-12-28,Grand Lomé,F,44,smartphone,non,1.2,actif,0
+KP-00510,17/11/2024,Grand Lomé,M,36,basique,oui,0.7,actif,0
+KP-00132,2021-12-02,Maritime,Femme,40,SMARTPHONE,oui,2.1,actif,0
+KP-00445,06/04/2023,Maritime,F,48,smartphone,oui,3.5,actif,0
+KP-00867,2025/02/05,Grand Lomé,F,,smartphone,oui,0.7,actif,0
+KP-01130,2024/09/07,Centrale,M,41,basique,non,1.8,fermé,1
+KP-01798,2021-09-30,Plateaux,F,46,smartphone,non,11.7,actif,0
+KP-00058,2024-07-02,Grand Lomé,M,18,smartphone,Oui,1.6,actif,0
+KP-01678,17/05/2023,Grand Lomé,M,33,basique,non,1.0,actif,0
+KP-01084,2021/11/14,Grand Lomé,M,43,smartphone,oui,,actif,0
+KP-01945,2024-01-26,Kara,M,31,basique,non,6.7,actif,0
+KP-00087,2022-11-24,Kara ,F,35,basique,0,2.2,actif,0
+KP-01872,2023-02-04,Grand Lomé,F,,smartphone,non,0.9,actif,0
+KP-00772,2021-05-03,Savanes,F,28,basique,non,2.1,actif,0
+KP-01402,2021-07-17,Maritime,f,19,basique,non,6.6,actif,1
+KP-00709,2021/07/17,Maritime,M,29,smartphone,oui,4.3,actif,0
+KP-01576,2025-11-01,grand lomé,F,22,smartphone,oui,0.4,fermé,1
+KP-01354,2024-11-09,Maritime,M,32,smartphone,oui,2.4,actif,0
+KP-01581,2022-12-09,plateaux,F,26,smartphone,oui,3.1,actif,0
+KP-00539,15/11/2025,Savanes,M,,basique,non,4.0,actif,0
+KP-01760,08/04/2022,Kara,F,34,basique,Non,9.7,actif,0
+KP-01278,2024-10-14,Grand Lomé,M,42,smartphone,oui,0.9,actif,0
+KP-01572,2024/12/29,Grand Lomé,Homme,46,basique,non,1.3,actif,0
+KP-01321,2024-06-04,Maritime,M,42,smartphone,oui,2.4,actif,0
+KP-00419,2024-12-18,Grand Lomé,F,21,SMARTPHONE,non,1.0,actif,0
+KP-01867,2024-01-29,Savanes,F,34,smartphone,oui,2.7,actif,0
+KP-01074,2025/02/25,Kara,M,22,smartphone,non,2.0,suspendu,1
+KP-01724,25/04/2022,Grand Lomé,F,33,SMARTPHONE,oui,1.0,actif,0
+KP-01295,2023-03-23,Grand Lomé,F,42,smartphone,oui,0.6,actif,0
+KP-00852,19/05/2022,Centrale,M,47,smartphone,non,5.7,fermé,1
+KP-01769,2021-05-18,Savanes,F,72,smartphone,oui,9.2,actif,0
+KP-01887,2024/01/12,Savanes,M,25,smartphone,oui,8.5,actif,0
+KP-01710,2024-02-07,Grand Lomé,M,31,smartphone,oui,0.7,actif,0
+KP-01782,2021-07-22,Kara,M,26,basique,Non,5.8,actif,0
+KP-01313,2024/07/17,Maritime,M,41,basique,0,7.9,suspendu,1
+KP-01749,2023-10-28,Grand Lomé,M,31,smartphone,oui,0.9,actif,0
+KP-01815,17/08/2022,Maritime,M,40,basique,non,1.8,actif,0
+KP-00305,2023-08-16,Plateaux,M,35,basique,oui,2.8,actif,1
+KP-01532,2022/11/17,Grand Lomé ,M,26,smartphone,oui,1.2,suspendu,0
+KP-00336,2023-08-08,Plateaux,M,21,smartphone,non,3.7,actif,0
+KP-00996,2021/09/11,Kara,F,44,basique,non,3.5,actif,0
+KP-00570,2024-05-25,Grand Lomé,M,44,smartphone,0,1.4,actif,0
+KP-00089,2023-04-05,Grand Lomé,M,22,Smartphone,oui,1.5,actif,0
+KP-00875,2022-11-22,Grand Lomé,F,28,smartphone,oui,0.5,actif,0
+KP-01165,2023-09-24,Maritime,M,,basique,non,1.4,actif,0
+KP-01540,2021-12-31,Plateaux,M,28,smartphone,oui,-8.1,actif,0
+KP-00713,2024-04-30,Kara,F,21,basique,non,9.0,fermé,1
+KP-01766,2022-07-16,Maritime,M,,smartphone,oui,2.9,actif,0
+KP-01869,2021-09-23,Savanes,F,30,basique,non,4.1,actif,0
+KP-01396,2024-04-28,Centrale,M,27,basique,0,8.0,fermé,1
+KP-00222,27/03/2023,Kara,M,30,smartphone,non,2.2,suspendu,1
+KP-00320,22/06/2023,Grand Lomé,F,47,basique,non,-1.2,actif,0
+KP-01775,2021-12-28,SAVANES,M,22,smartphone,non,3.3,fermé,1
+KP-00879,2023/06/19,Kara,M,26,basique,non,2.2,actif,0
+KP-01821,2025-11-21,Grand Lomé,F,30,smartphone,oui,0.3,actif,0
+KP-00826,2023-04-06,Grand Lomé,M,24,smartphone,non,0.6,actif,0
+KP-00959,2023-07-11,Kara,M,41,smartphone,non,3.4,actif,0
+KP-01482,2025-01-16,Grand Lomé,M,33,smartphone,oui,0.4,actif,0
+KP-00139,18/07/2021,Plateaux,F,27,smartphone,non,8.4,actif,0
+KP-00164,2024-10-01,Grand Lomé,F,35,smartphone,oui,2.1,actif,0
+KP-01801,2025-06-28,Plateaux,Femme,28,téléphone simple,non,4.6,actif,0
+KP-01465,2023/06/20,Grand Lomé,F,28,smartphone,oui,1.1,suspendu,0
+KP-00961,2023-08-27,Maritime,F,27,basique,0,12.2,fermé,1
+KP-01455,2024/08/18,Grand Lome,M,31,smartphone,non,1.0,actif,0
+KP-01925,2021-08-25,Savanes,F,29,smartphone,oui,1.4,actif,0
+KP-01193,2022-12-10,Grand Lomé,M,38,smartphone,non,2.5,actif,1
+KP-01950,2023/01/18,Plateaux,M,25,smartphone,oui,2.8,actif,0
+KP-01314,2021-02-13,Grand Lomé ,M,26,smartphone,oui,0.9,actif,0
+KP-01824,09/07/2022,Grand Lomé,F,39,smartphone,non,1.0,actif,0
+KP-00634,06/06/2023,Grand Lomé ,M,28,basique,non,1.2,actif,0
+KP-01202,2022-02-17,Maritime,F,48,smartphone,oui,4.5,actif,0
+KP-00656,2023-06-05,Savanes,M,46,smartphone,non,5.2,actif,1
+KP-00017,2022-12-30,Plateaux,Homme,42,smartphone,oui,4.5,actif,0
+KP-01649,31/01/2021,Savanes,f,31,smartphone,non,3.4,fermé,1
+KP-01179,28/11/2021,Maritime,F,39,smartphone,non,7.7,actif,0
+KP-00138,2021-08-10,Plateaux,M,38,basique,non,1.5,suspendu,1
+KP-01239,2021-06-16,Grand Lomé,F,36,smartphone,oui,1.0,actif,0
+KP-00698,2022-04-08,Grand Lomé,M,33,smartphone,non,1.4,actif,0
+KP-01098,2025-08-20,Grand Lomé,M,43,basique,non,2.6,actif,0
+KP-01634,2021-08-24,Centrale,M,59,basique,non,6.0,actif,0
+KP-00449,16/01/2025,Centrale,Homme,35,smartphone,non,5.1,actif,1
+KP-01915,2023-01-29,Kara,F,39,basique,non,4.9,actif,0
+KP-00328,15/05/2022,Maritime,F,28,smartphone,non,3.3,actif,0
+KP-00318,21/12/2022,Grand Lomé,F,32,basique,non,1.8,fermé,1
+KP-01546,16/11/2023,Grand Lomé,M,27,smartphone,oui,1.2,actif,0
+KP-00527,2024-05-27,Grand Lomé,M,35,smartphone,non,0.9,actif,0
+KP-00088,2023-12-13,Grand Lomé,M,36,smartphone,oui,1.4,actif,0
+KP-01288,08/07/2023,Grand Lomé,F,43,smartphone,non,0.6,actif,0
+KP-00149,2023-01-28,Plateaux,F,33,basique,non,1.8,actif,0
+KP-01641,2024-01-21,Savanes,F,28,smartphone,non,3.4,actif,1
+KP-01222,2022-02-14,Grand Lomé,M,60,smartphone,non,,fermé,1
+KP-01477,2024-04-01,Maritime,F,41,smartphone,oui,8.8,actif,0
+KP-00366,2025-03-17,Plateaux,M,31,basique,non,5.2,actif,0
+KP-00590,2025-01-21,Maritime,M,72,smartphone,1,1.4,actif,0
+KP-01528,2024-04-25,Plateaux,M,23,basique,non,1.7,actif,0
+KP-00199,2023-04-18,Savanes,F,22,basique,Non,3.3,actif,0
+KP-01953,2025-05-30,Grand Lomé,M,28,smartphone,oui,1.2,actif,0
+KP-00193,2025-09-17,Maritime,M,38,smartphone,non,2.5,actif,0
+KP-00405,2024-02-28,Savanes,M,43,basique,non,11.0,actif,0
+KP-01592,2023-11-19,Savane,F,25,smartphone,oui,6.4,actif,0
+KP-01976,2023-10-21,Maritime,M,28,smartphone,non,4.0,actif,0
+KP-00484,2022/10/27,Savanes,F,22,basique,non,1.5,actif,0
+KP-01476,2022-04-24,Grand Lomé,M,24,smartphone,non,0.8,actif,1
+KP-00792,01/04/2025,Grand Lomé,M,34,smartphone,oui,1.8,actif,0
+KP-00800,2023/05/21,Grand Lomé,F,,smartphone,non,1.8,actif,0
+KP-00385,2022-03-19,Maritime,M,38,basique,non,5.0,actif,0
+KP-00751,2024-11-10,Grand Lomé,F,30,smartphone,oui,0.9,actif,0
+KP-00423,2024-11-28,Grand Lomé,M,42,smartphone,oui,1.0,actif,0
+KP-00315,2022-07-28,Savanes,F,27,smartphone,oui,,suspendu,0
+KP-01022,2022-04-25,Grand Lomé,F,48,basique,non,0.4,actif,0
+KP-00544,2025-10-18,Plateaux,F,31,basique,non,3.2,actif,0
+KP-00914,2023-08-20,Centrale,M,42,Basique,non,14.3,actif,0
+KP-00663,07/06/2024,Centrale,F,28,smartphone,oui,0.4,actif,0
+KP-00903,2022-04-05,Plateaux,M,54,smartphone,oui,13.9,actif,0
+KP-01413,2022-02-08,Grand Lomé,M,28,basique,non,1.7,actif,0
+KP-00686,2024/11/26,Centrale,Femme,37,smartphone,oui,3.2,actif,0
+KP-01697,2023/07/29,GRAND LOMÉ,M,35,smartphone,non,,actif,0
+KP-00160,2022-05-13,Grand Lomé,F,30,smartphone,oui,0.9,actif,0
+KP-01000,2023-03-05,Grand Lomé,F,39,smartphone,oui,3.1,actif,0
+KP-01554,2023/10/10,Savanes,f,26,basique,non,2.0,actif,0
+KP-01797,2023-03-31,Savanes,F,53,basique,Non,3.6,actif,0
+KP-00203,11/06/2025,Centrale,F,23,smartphone,oui,2.7,actif,0
+KP-01024,2021-08-13,Centrale,M,38,basique,non,3.6,actif,0
+KP-01551,01/05/2022,Grand Lomé,F,33,Smartphone,non,0.4,actif,0
+KP-01600,2022-12-07,Plateaux,F,45,basique,non,2.0,actif,0
+KP-00113,2024-06-25,Kara,F,48,basique,non,5.6,actif,0
+KP-01827,2024-12-20,Plateaux,F,18,smartphone,oui,2.0,suspendu,1
+KP-01248,16/10/2023,Centrale,m,35,smartphone,oui,0.6,actif,0
+KP-00981,2024/01/22,Grand Lomé,F,28,smartphone,oui,0.6,actif,0
+KP-00923,2024-01-14,Grand Lomé,F,26,smartphone,non,2.9,actif,0
+KP-01500,2025-07-07,Centrale,M,23,smartphone,non,7.2,fermé,1
+KP-01607,2021-12-27,Plateaux,F,,smartphone,Non,,actif,0
+KP-01433,2024-07-10,Grand Lomé,M,40,smartphone,oui,0.6,actif,0
+KP-01257,2022-09-10,Maritime,F,48,smartphone,non,1.8,actif,0
+KP-00816,2021/05/11,Grand Lomé,F,29,smartphone,oui,3.2,actif,0
+KP-01380,2022-02-10,Maritime,M,25,smartphone,non,6.4,actif,0
+KP-01305,2023/02/07,Grand Lomé,F,23,smartphone,oui,2.1,suspendu,0
+KP-00680,2021-09-25,Savanes,F,39,basique,non,4.1,actif,0
+KP-01094,17/02/2022,SAVANES,f,23,basique,non,16.3,fermé,1
+KP-00081,2025-01-16,Grand Lomé,F,30,smartphone,oui,0.6,actif,0
+KP-01780,2021-01-19,Maritime,f,,smartphone,oui,4.5,actif,0
+KP-01738,2021-06-05,Grand Lomé,F,47,smartphone,oui,1.6,actif,0
+KP-01550,2024-08-16,Grand Lomé,M,27,smartphone,oui,2.0,actif,1
+KP-00753,2024-11-15,Centrale,M,26,smartphone,oui,3.7,actif,0
+KP-01333,2022-10-30,Savanes,F,23,basique,non,5.4,actif,0
+KP-01055,2025-01-16,Kara,F,37,smartphone,non,11.4,actif,0
+KP-00243,2022-09-26,Grand Lomé,F,34,smartphone,Oui,1.9,actif,0
+KP-01355,2025-11-26,Grand Lomé,M,30,smartphone,non,1.0,actif,0
+KP-00642,12/10/2022,Maritime,m,33,basique,non,5.5,actif,0
+KP-00697,22/12/2022,Kara,M,32,smartphone,oui,4.0,actif,1
+KP-00210,2023-07-19,Grand Lomé,M,36,basique,non,2.6,actif,0
+KP-01557,2021-09-08,Savanes,F,26,smartphone,oui,14.8,actif,1
+KP-00771,2023-06-18,Plateaux,F,30,smartphone,oui,4.5,fermé,1
+KP-01774,2023-07-23,Grand Lomé,M,45,Smartphone,oui,0.9,actif,1
+KP-00436,27/12/2021,Grand Lomé,M,27,smartphone,non,0.7,actif,0
+KP-01064,2022-02-28,Maritime,F,50,smartphone,oui,4.6,actif,1
+KP-00975,2025/08/31,Plateaux,F,,smartphone,oui,8.3,actif,0
+KP-00552,2022-01-31,Savanes,F,64,basique,non,1.9,actif,0
+KP-01410,2021-02-03,Kara,m,19,basique,non,2.6,fermé,1
+KP-01523,2025-05-21,Plateaux,F,30,smartphone,oui,2.7,actif,0
+KP-01014,15/07/2024,Kara,f,44,smartphone,oui,6.8,actif,0
+KP-01906,2025-09-20,Savanes,M,24,basique,non,3.7,actif,1
+KP-00467,2022-10-20,Plateaux,F,27,basique,oui,5.4,actif,1
+KP-01491,2024-07-18,Grand Lomé,Homme,36,smartphone,oui,1.6,actif,0
+KP-01320,2021-05-01,Plateaux,F,26,basique,non,5.3,actif,0
+KP-00278,2022-11-06,Grand Lomé,M,34,basique,non,0.8,actif,0
+KP-01070,2023-08-13,Grand Lomé,F,28,smartphone,oui,2.1,actif,0
+KP-01018,2023-10-17,Grand Lomé,F,31,smartphone,non,1.2,actif,0
+KP-01356,2022-08-17,Savanes,Femme,21,basique,non,4.0,actif,0
+KP-00723,25/04/2023,Grand Lomé,M,,smartphone,oui,2.3,actif,0
+KP-01973,25/10/2022,Kara,M,21,basique,non,5.9,fermé,1
+KP-00787,2025-08-29,Plateaux,F,38,smartphone,non,1.7,actif,0
+KP-01563,2021-04-06,Plateaux,M,51,smartphone,oui,3.1,actif,0
+KP-01777,2023-12-11,Kara,M,36,smartphone,oui,8.3,actif,0
+KP-01450,16/06/2024,Plateaux,M,26,basique,non,10.3,actif,1
+KP-01317,2024-01-01,Grand Lomé,F,49,SMARTPHONE,non,1.5,actif,0
+KP-00907,2025-01-30,Grand Lomé,M,20,smartphone,oui,0.8,actif,0
+KP-00564,2021/02/08,Plateaux,Homme,40,smartphone,non,2.5,fermé,1
+KP-00389,2021-01-16,Kara,m,60,smartphone,non,5.1,fermé,1
+KP-00023,2025-08-03,Centrale,F,26,Basique,non,4.6,actif,0
+KP-01735,2024/02/24,Kara,M,39,basique,non,8.4,actif,1
+KP-00125,2024-09-21,Savanes,F,23,basique,non,2.8,actif,0
+KP-01260,2021-11-10,Savanes,F,33,smartphone,oui,2.7,actif,0
+KP-00774,20/10/2021,Savanes,M,23,basique,non,2.9,fermé,1
+KP-00881,2025-08-30,Grand Lomé,M,25,basique,Non,1.2,actif,0
+KP-01145,08/05/2022,Plateaux,M,33,smartphone,oui,,actif,0
+KP-01167,2024-03-25,Grand Lomé,F,52,smartphone,non,0.5,actif,0
+KP-00051,2021-10-23,Grand Lomé,M,24,smartphone,oui,0.5,actif,0
+KP-01657,2023-11-18,Plateaux,M,35,smartphone,non,1.8,actif,0
+KP-01767,2025-11-23,Grand Lomé,M,51,smartphone,non,0.8,actif,0
+KP-01106,2022-07-12,Savanes,Femme,25,Basique,oui,7.4,actif,0
+KP-00704,2023-10-29,Kara,F,33,basique,non,2.0,actif,0
+KP-00483,2021-05-17,Centrale,F,72,smartphone,oui,1.4,actif,0
+KP-01146,2025-12-28,Plateaux,M,42,smartphone,oui,2.4,actif,0
+KP-01931,2022-02-28,Plateaux,F,35,basique,non,2.6,actif,0
+KP-00067,2025-03-06,Grand Lomé,F,54,smartphone,non,,actif,0
+KP-01740,31/08/2024,Plateaux,Femme,31,basique,0,2.6,actif,0
+KP-00734,05/07/2025,Plateaux,M,28,basique,non,13.5,actif,0
+KP-01804,2021-08-10,Savanes,F,46,basique,non,1.6,actif,0
+KP-00802,31/03/2021,Plateaux,F,53,smartphone,oui,3.1,actif,0
+KP-01564,2021-03-01,Grand Lomé,M,28,basique,non,0.9,actif,0
+KP-01485,2024-04-25,Kara,M,30,smartphone,oui,2.1,actif,0
+KP-00908,16/05/2025,Plateaux,M,46,basique,non,7.3,actif,1
+KP-00032,2022/04/25,Grand Lomé,M,27,smartphone,oui,1.7,actif,0
+KP-00418,2025-12-27,Grand Lomé,M,30,smartphone,oui,1.5,actif,1
+KP-00882,2025-03-03,Maritime,f,33,basique,non,4.1,actif,1
+KP-00633,2021-10-01,Central,M,42,smartphone,oui,0.8,actif,0
+KP-01579,2023-06-11,Plateaux,M,23,smartphone,oui,3.0,actif,0
+KP-01454,2022-07-01,Grand Lomé,M,28,smartphone,oui,0.5,actif,0
+KP-00065,2022-02-14,Grand Lomé,F,49,smartphone,oui,1.1,actif,0
+KP-01638,2022-08-06,Grand Lomé,F,27,smartphone,non,1.0,actif,0
+KP-01625,2021/06/03,Plateaux,F,24,smartphone,non,3.1,actif,1
+KP-00078,2021-05-11,Plateaux,F,,basique,oui,3.2,actif,0
+KP-00492,10/01/2023,Grand Lomé,M,42,smartphone,oui,0.7,actif,0
+KP-01684,24/10/2022,Kara,F,,smartphone,oui,6.0,actif,1
+KP-01759,2021-04-03,Savanes,M,20,basique,non,5.1,fermé,1
+KP-00533,2022-10-30,Plateaux,m,27,smartphone,non,3.0,actif,0
+KP-00066,2023-05-13,Maritime,M,28,basique,non,8.0,actif,0
+KP-01709,2021-04-28,Grand Lomé,M,53,smartphone,non,0.4,actif,0
+KP-00297,2021-02-07,Centrale,F,20,basique,non,10.0,actif,1
+KP-00592,2025-07-24,centrale,M,35,basique,non,3.1,actif,1
+KP-00768,2021-03-30,maritime,F,34,smartphone,non,13.4,actif,0
+KP-00725,2025-11-24,Kara,M,46,smartphone,oui,2.1,actif,0
+KP-01938,2022-12-01,Grand Lomé,M,20,smartphone,Non,1.1,actif,0
+KP-00627,2025/03/02,Savanes,F,46,smartphone,non,5.3,fermé,1
+KP-00160,2022-05-13,Grand Lomé,F,30,smartphone,oui,0.9,actif,0
+KP-01967,2022-12-06,Savanes,M,38,smartphone,oui,2.0,actif,0
+KP-01213,2025-01-24,Grand Lomé,F,41,smartphone,non,1.6,actif,0
+KP-01750,2024/10/26,Grand Lomé,M,35,smartphone,non,1.5,actif,0
+KP-00252,20/08/2023,Plateaux,m,25,basique,non,4.7,actif,0
+KP-01839,2023-12-21,Maritime,M,50,smartphone,non,2.7,actif,0
+KP-01328,2021/10/21,Maritime,M,21,smartphone,non,1.2,actif,0
+KP-01923,06/04/2022,Grand Lomé,M,,smartphone,non,0.9,actif,0
+KP-00983,2023-10-06,Savanes,M,39,basique,non,8.5,actif,1
+KP-01792,2024/11/30,Maritime,M,27,smartphone,non,2.5,actif,0
+KP-00707,2024-08-02,Kara,M,39,basique,non,6.9,actif,0
+KP-00488,21/09/2024,Maritime,F,24,smartphone,oui,6.8,actif,0
+KP-00274,24/10/2024,Centrale,M,25,smartphone,oui,4.7,actif,0
+KP-01521,2025-12-02,Grand Lomé,F,31,smartphone,oui,0.3,actif,0
+KP-01688,2025-11-18,MARITIME,M,34,basique,non,8.0,fermé,1
+KP-00964,2021-09-21,Plateaux,M,30,basique,non,2.8,fermé,1
+KP-00878,2023/06/11,Grand Lomé ,F,23,smartphone,oui,1.1,actif,0
+KP-01498,2023-09-08,PLATEAUX,F,32,basique,oui,2.3,actif,0
+KP-01832,17/12/2025,Grand Lomé,M,22,smartphone,oui,0.5,actif,0
+KP-00412,2021-01-23,Grand Lomé,M,19,smartphone,non,1.8,actif,0
+KP-00668,2024-05-16,Grand Lomé,M,45,basique,non,1.0,suspendu,1
+KP-01263,2022/08/25,Centrale,F,20,basique,non,6.8,suspendu,0
+KP-00150,23/09/2022,Grand Lomé,F,67,smartphone,non,0.9,actif,0
+KP-00645,2025-11-03,Kara,F,29,basique,non,5.5,fermé,1
+KP-01623,2024-05-17,Maritime,M,41,smartphone,oui,2.2,actif,0
+KP-00219,09/03/2021,Grand Lomé,F,27,smartphone,oui,0.4,actif,0
+KP-00240,2021/01/01,Centrale,Femme,47,basique,non,3.0,actif,0
+KP-01132,2025-10-03,Savanes,F,28,basique,0,2.4,actif,0
+KP-01217,19/11/2024,Centrale,F,41,smartphone,non,2.7,actif,0
+KP-00793,2023-02-24,Central,F,19,basique,non,3.1,suspendu,1
+KP-00192,2025-02-09,Grand Lomé,M,22,smartphone,oui,1.4,actif,0
+KP-00334,2022-12-23,Maritime,F,43,smartphone,oui,0.8,actif,0
+KP-01335,2025/05/03,Kara,F,44,basique,non,3.4,actif,0
+KP-01559,2024/04/21,GRAND LOMÉ,M,26,smartphone,oui,0.7,actif,0
+KP-00963,2024-07-04,Maritime,M,70,basique,non,10.2,actif,1
+KP-01334,2024-10-30,Grand Lomé,M,7,basique,non,1.9,actif,0
+KP-01971,2023/11/18,Grand Lomé,M,26,smartphone,non,2.6,actif,0
+KP-01687,2023-07-18,Maritime,F,25,smartphone,oui,2.3,actif,0
+KP-01635,2021-07-09,Plateaux,M,25,basique,non,7.5,actif,0
+KP-00583,22/08/2023,Maritime,F,36,basique,non,8.8,suspendu,1
+KP-01929,2025-01-23,Kara,F,50,basique,non,13.2,actif,0
+KP-01449,2022-04-04,Grand Lomé,F,48,smartphone,0,0.7,actif,0
+KP-00840,2021-05-03,Kara,F,25,basique,non,3.2,actif,0
+KP-00628,2021-03-10,Grand Lomé,M,36,smartphone,non,2.1,actif,0
+KP-00324,05/08/2023,Savanes,F,34,basique,non,3.4,suspendu,1
+KP-01661,23/04/2021,Plateaux,F,35,smartphone,Oui,3.5,suspendu,1
+KP-01161,2025-02-09,Maritime,M,22,Basique,non,14.2,suspendu,1
+KP-00779,2025-04-13,Grand Lomé,M,30,smartphone,oui,1.2,actif,0
+KP-01077,2023-12-12,Grand Lomé,M,36,smartphone,OUI,1.2,actif,0
+KP-00940,2024-09-30,Centrale,M,19,basique,non,1.4,actif,0
+KP-00438,2021-07-30,Maritime,M,50,basique,non,3.8,actif,0
+KP-00120,22/09/2024,Maritime,F,48,basique,non,3.0,actif,0
+KP-01853,2024-09-07,Maritime,M,66,smartphone,non,9.0,suspendu,0
+KP-01601,2021-04-18,Savanes,M,27,basique,0,5.3,fermé,1
+KP-01027,2024-04-22,Grand Lomé,F,28,smartphone,0,1.1,actif,0
+KP-01254,2022-06-11,Maritime,F,35,smartphone,non,0.9,actif,0
+KP-01533,2025-07-06,Kara,M,22,basique,non,2.7,actif,0
+KP-00077,21/09/2025,Kara,F,21,basique,0,5.0,actif,0
+KP-01054,2025-07-11,Maritime,F,31,SMARTPHONE,oui,5.1,actif,0
+KP-00901,23/02/2023,Centrale,f,31,basique,non,1.4,suspendu,1
+KP-00372,2021/04/21,Plateaux,M,32,basique,non,3.7,actif,0
+KP-01883,2025/09/07,Grand Lomé,M,27,smartphone,oui,0.8,actif,0
+KP-01456,21/09/2025,Grand Lomé,Homme,40,smartphone,non,0.4,actif,0
+KP-01998,2024-08-08,Kara,F,31,smartphone,oui,5.7,actif,1
+KP-00942,03/06/2021,Savanes,F,29,smartphone,Non,7.0,actif,0
+KP-00578,2023-09-21,Grand Lomé,M,27,smartphone,Oui,2.0,actif,0
+KP-00820,2023-12-21,Grand Lomé,M,29,smartphone,oui,0.4,actif,0
+KP-01908,06/06/2024,Grand Lomé,F,37,basique,non,0.9,actif,0
+KP-01505,2024-06-04,Centrale,F,28,téléphone simple,non,,actif,0
+KP-01752,2025-09-12,Plateaux,F,45,smartphone,oui,2.5,actif,0
+KP-01714,2025-11-11,Savanes,f,33,smartphone,oui,2.0,actif,0
+KP-00887,2022-01-25,Grand Lomé,F,50,smartphone,OUI,1.7,actif,0
+KP-00969,07/02/2024,Centrale,M,60,SMARTPHONE,non,4.5,actif,0
+KP-01823,2022-07-08,Maritime,M,,basique,non,1.8,actif,0
+KP-00786,2022/02/11,Maritime,M,36,SMARTPHONE,oui,4.1,actif,0
+KP-01643,2025-04-01,Savanes,F,28,téléphone simple,non,7.6,actif,0
+KP-01700,2022-01-08,PLATEAUX,F,29,smartphone,oui,11.3,fermé,1
+KP-01627,10/04/2022,Grand Lomé,M,31,smartphone,oui,0.7,suspendu,0
+KP-00302,2023/05/22,Maritime,M,,smartphone,non,,actif,0
+KP-00690,01/10/2022,Kara,M,31,basique,non,7.1,actif,0
+KP-00813,2021-09-24,Kara,F,29,basique,non,8.0,actif,1
+KP-01062,2022-08-26,Maritime,M,27,smartphone,non,3.4,actif,0
+KP-00237,2023-04-23,Grand Lomé,M,21,smartphone,oui,1.8,actif,0
+KP-01116,2022-09-01,Maritime,F,22,smartphone,oui,2.5,actif,0
+KP-01369,2021/06/25,Grand Lomé,F,72,smartphone,oui,1.0,actif,0
+KP-00500,2025-05-09,Grand Lomé,F,27,smartphone,Oui,2.0,actif,0
+KP-01675,2023-08-27,Plateaux,M,21,smartphone,OUI,,actif,0
+KP-01080,2024/05/25,Centrale,M,29,smartphone,oui,4.1,actif,0
+KP-01327,02/03/2024,Maritime,M,30,smartphone,oui,5.3,actif,0
+KP-00795,2022-08-04,Grand Lomé,M,70,basique,non,0.6,actif,1
+KP-01944,14/09/2022,Grand Lomé,F,34,smartphone,oui,1.1,actif,0
+KP-01968,2023-09-01,Grand Lomé,M,22,smartphone,oui,0.4,actif,0
+KP-01975,2021-11-02,Grand Lomé,F,29,Smartphone,oui,1.8,actif,0
+KP-00991,2022-05-07,Kara,F,72,basique,non,1.6,fermé,1
+KP-01385,2021-09-15,Kara,F,38,basique,non,2.4,actif,0
+KP-00935,21/09/2022,Maritime,F,53,basique,Non,7.6,actif,0
+KP-00388,2021-02-09,Grand Lomé,M,30,smartphone,non,0.6,actif,0
+KP-01484,2025-04-01,Kara,F,25,smartphone,oui,2.7,actif,0
+KP-00391,2022-11-17,Maritime,M,21,smartphone,oui,2.8,actif,0
+KP-00744,2023-03-15,Maritime,M,49,smartphone,non,2.1,actif,0
+KP-00353,2022-05-15,Plateaux,F,34,basique,non,2.7,actif,0
+KP-01218,2022-08-13,Centrale,M,28,smartphone,oui,5.1,suspendu,0
+KP-00236,2022-11-14,Maritime,F,55,basique,non,1.3,actif,0
+KP-01726,2021-09-29,Kara,M,44,basique,non,2.1,actif,0
+KP-00481,2023-08-17,Savanes,F,35,basique,non,1.2,actif,0
+KP-00568,2024-03-30,Maritime,M,26,basique,non,4.4,actif,0
+KP-01141,2021-02-14,Centrale,M,31,basique,non,13.9,actif,0
+KP-01701,2022-05-15,Savanes,M,31,smartphone,non,1.4,fermé,1
+KP-01884,01/01/2024,Kara,F,22,basique,non,,actif,1
+KP-01583,2021/10/25,Grand Lomé,F,37,smartphone,oui,1.8,actif,0
+KP-00121,2024-03-03,GRAND LOMÉ,F,30,basique,non,1.6,actif,0
+KP-01389,2024-08-11,Plateaux,m,27,basique,non,2.0,fermé,1
+KP-01747,2025-02-08,Centrale,F,36,basique,Non,1.8,actif,0
+KP-01025,2022-07-22,Savanes,M,30,basique,non,1.6,actif,0
+KP-01087,2024-01-21,Centrale,F,28,smartphone,non,7.0,actif,0
+KP-01273,2024/05/11,Maritime,F,29,basique,non,3.6,suspendu,0
+KP-00927,02/11/2021,Savanes,M,33,Smartphone,1,11.9,actif,1
+KP-00516,2022-06-09,Grand Lomé,Femme,21,smartphone,oui,2.5,actif,0
+KP-00224,2024-11-05,Grand Lomé,F,59,smartphone,oui,1.1,actif,0
+KP-01492,2025-09-23,Savanes,F,28,smartphone,oui,1.5,actif,0
+KP-00614,2025/04/17,Grand Lomé,F,40,smartphone,0,0.4,actif,1
+KP-00844,2022-07-02,Kara,M,30,smartphone,non,2.8,actif,0
+KP-01246,2021-05-08,Grand Lomé ,M,33,smartphone,oui,1.7,actif,0
+KP-00053,2025-03-06,Grand Lomé,F,41,smartphone,non,0.7,fermé,1
+KP-01863,2024-01-21,Kara,F,30,basique,non,3.2,actif,0
+KP-00486,2025-05-26,Maritime,M,32,smartphone,non,11.7,actif,0
+KP-01935,2025-10-20,Grand Lomé,M,44,smartphone,non,0.6,suspendu,1
+KP-00819,2025-07-26,Grand Lomé,F,51,basique,non,1.0,actif,0
+KP-00156,2025-11-27,Grand Lomé,M,28,smartphone,non,,actif,0
+KP-01367,2022-05-09,Savanes,M,40,smartphone,oui,15.0,actif,0
+KP-00601,2023-07-30,Maritime,f,34,Smartphone,oui,1.9,actif,0
+KP-01621,2022-08-15,Centrale,F,36,smartphone,oui,2.9,actif,0
+KP-00249,2024-02-15,Maritime,F,40,basique,non,4.6,actif,0
+KP-00762,2023-03-11,Savanes,F,38,basique,non,2.4,actif,0
+KP-01847,2023-10-17,Plateaux,Homme,26,basique,non,3.8,fermé,1
+KP-01131,04/11/2025,Savanes,M,21,basique,non,2.7,actif,1
+KP-00543,08/03/2021,Grand Lomé,M,70,smartphone,oui,1.0,actif,0
+KP-00794,2022/03/25,Grand Lome,F,,smartphone,non,0.9,actif,0
+KP-01142,2025-05-21,Savanes,F,37,smartphone,oui,5.0,actif,0
+KP-01470,2021-03-10,GRAND LOMÉ,M,40,smartphone,oui,1.3,actif,0
+KP-00629,2023-03-13,Grand Lomé,F,23,SMARTPHONE,non,1.7,actif,0
+KP-00151,12/03/2023,Maritime,F,21,smartphone,non,9.2,fermé,1
+KP-01660,2023/06/20,Grand Lomé,F,23,smartphone,oui,0.5,actif,0
+KP-00292,2021-07-22,Grand Lomé,F,25,basique,0,4.0,actif,0
+KP-00382,2024-06-26,Grand Lomé,M,28,smartphone,oui,0.5,actif,0
+KP-00687,15/02/2025,Centrale,F,34,basique,non,3.1,actif,0
+KP-01368,2024-11-12,Centrale,M,31,Smartphone,oui,1.9,actif,0
+KP-01225,2025-04-01,Grand Lomé,M,34,basique,non,0.9,suspendu,1
+KP-00898,2022-08-13,Grand Lomé,Femme,,smartphone,oui,1.1,actif,0
+KP-00855,01/10/2025,Plateaux,M,38,basique,non,3.1,actif,0
+KP-01072,15/07/2024,Kara,M,28,smartphone,oui,4.4,actif,0
+KP-00881,2025-08-30,Grand Lomé,M,25,basique,Non,1.2,actif,0
+KP-01544,2022-03-25,Grand Lomé,M,24,smartphone,non,1.1,fermé,1
+KP-01707,25/04/2023,Centrale,F,40,smartphone,non,1.8,actif,0
+KP-00892,2023-05-09,Grand Lomé,F,28,basique,non,1.6,suspendu,0
+KP-01776,2025-09-20,Grand Lomé,M,32,SMARTPHONE,non,1.9,actif,0
+KP-00769,2025/05/16,Grand Lomé,M,21,smartphone,Non,0.8,actif,0
+KP-01365,2024-06-05,Kara,F,26,basique,non,3.1,suspendu,0
+KP-00616,2023-04-23,Kara,M,30,basique,non,6.4,actif,0
+KP-00155,2025-10-02,Centrale,F,,smartphone,1,3.8,actif,0
+KP-01194,11/10/2022,Kara,M,25,smartphone,non,2.7,actif,0
+KP-01733,2024/05/12,Plateaux,M,22,basique,non,6.8,actif,0
+KP-00359,10/06/2024,Plateaux,F,59,smartphone,oui,8.2,actif,0
+KP-01800,2023/08/15,Kara,F,52,basique,Non,4.8,fermé,1
+KP-00323,03/02/2021,Grand Lomé,F,64,téléphone simple,Non,3.1,actif,0
+KP-01565,2021-07-14,Grand Lomé,F,21,smartphone,oui,1.8,suspendu,1
+KP-01283,2023-09-08,Plateaux,M,22,basique,non,1.2,actif,0
+KP-00083,31/12/2021,Grand Lomé,f,37,smartphone,oui,3.0,actif,0
+KP-00513,2025-06-02,Grand Lomé,M,29,basique,non,0.9,actif,1
+KP-01543,25/04/2025,GRAND LOMÉ,F,31,smartphone,oui,0.8,actif,0
+KP-01509,2024-07-05,Kara,F,22,basique,non,8.0,actif,0
+KP-00930,2023-06-26,Grand Lomé,F,49,smartphone,non,1.6,actif,0
+KP-01651,2025-09-18,Grand Lomé,F,31,basique,non,1.6,actif,0
+KP-01358,2023/07/31,Savanes,M,21,smartphone,Oui,2.5,actif,0
+KP-00011,2021-04-02,Kara,F,36,téléphone simple,non,3.1,actif,0
+KP-00832,2021-12-15,Savanes,F,39,smartphone,non,1.4,actif,1
+KP-00033,17/01/2025,Centrale,M,40,Basique,non,5.2,actif,0
+KP-01785,2023-02-01,Grand Lomé,F,31,smartphone,oui,1.2,actif,0
+KP-00414,2023-05-20,Grand Lomé,M,33,smartphone,oui,0.5,actif,1
+KP-00581,2022-11-28,Maritime,F,38,smartphone,Oui,2.6,actif,0
+KP-01407,24/01/2025,Grand Lomé,f,22,smartphone,oui,0.5,actif,0
+KP-01568,2021-10-13,Grand Lomé,F,44,smartphone,oui,0.8,actif,0
+KP-01507,2021-03-05,Grand Lomé,M,54,smartphone,oui,4.3,actif,0
+KP-01926,2024-08-12,Kara,F,54,smartphone,non,2.0,actif,0
+KP-00615,2024-12-29,Savanes,F,25,basique,non,9.6,actif,1
+KP-01046,2021-01-12,Maritime,F,51,smartphone,oui,4.3,actif,0
+KP-01403,26/03/2024,Plateaux,F,32,basique,non,2.0,actif,0
+KP-01015,2023-01-23,maritime,M,37,basique,non,3.7,actif,0
+KP-00090,2021-08-09,Savanes,M,39,smartphone,non,1.6,suspendu,0
+KP-01720,2024-09-18,Centrale,F,36,basique,non,3.3,suspendu,1
+KP-00602,2022-10-04,Grand Lomé,F,48,smartphone,oui,1.3,actif,0
+KP-01238,18/08/2025,Savanes,M,28,basique,non,3.2,actif,0
+KP-01858,04/11/2022,Centrale,f,28,smartphone,oui,5.7,actif,0
+KP-00134,2025-04-15,Plateaux,F,36,smartphone,non,5.2,actif,0
+KP-01371,2022-09-13,Centrale,F,35,basique,oui,21.2,fermé,1
+KP-00556,2024-11-20,Plateaux,F,34,basique,non,4.7,actif,0
+KP-01032,2025-03-21,Grand Lomé,M,34,smartphone,oui,1.1,actif,0
+KP-01584,2023-11-04,Kara,Homme,22,smartphone,oui,6.1,fermé,1
+KP-00321,2025/10/25,Kara,M,40,basique,non,5.9,actif,1
+KP-01791,2022-04-19,Plateaux,F,37,smartphone,oui,3.5,actif,0
+KP-01212,2022-03-13,Grand Lomé,M,21,smartphone,non,0.7,actif,0
+KP-01758,2025-01-03,Maritime,M,45,smartphone,oui,3.2,actif,0
+KP-00635,2022-06-01,Centrale,m,40,smartphone,1,2.3,actif,0
+KP-00553,2022-01-18,Kara,F,38,basique,0,1.5,actif,0
+KP-01329,2021-04-23,Maritime,F,28,smartphone,oui,5.6,actif,0
+KP-01056,2024-09-29,Grand Lomé,M,28,smartphone,oui,2.2,actif,0
+KP-01577,2025-03-16,Grand Lomé,m,45,smartphone,non,0.6,suspendu,0
+KP-00797,2024-05-24,Grand Lomé,F,27,smartphone,1,1.8,fermé,1
+KP-01681,29/01/2021,Grand Lomé,M,36,basique,non,1.0,actif,0
+KP-01265,2025-10-20,Grand Lomé,M,36,smartphone,oui,0.7,suspendu,1
+KP-01731,2025-05-02,Maritime,F,27,basique,non,3.9,actif,1
+KP-00175,2024-07-15,Grand Lomé,F,54,smartphone,OUI,3.3,actif,0
+KP-00767,2025-05-20,Grand Lomé,F,26,smartphone,non,0.5,actif,0
+KP-00246,2025-08-29,Grand Lomé,F,29,smartphone,1,1.6,actif,0
+KP-01081,28/02/2023,Maritime,F,,basique,non,6.1,actif,0
+KP-01757,2025-03-13,Kara,F,34,téléphone simple,non,2.4,fermé,1
+KP-00146,31/03/2021,Grand Lomé,M,37,smartphone,oui,0.9,actif,0
+KP-00091,2021-04-03,Grand Lomé,M,25,smartphone,oui,2.6,actif,0
+KP-01417,2022-03-24,GRAND LOMÉ,F,150,smartphone,non,1.7,actif,1
+KP-00683,2022-08-01,Grand Lomé,F,71,smartphone,non,1.1,actif,0
+KP-00311,2025-05-13,Kara,Homme,40,basique,non,2.0,actif,0
+KP-01384,2022-12-15,Kara,M,29,smartphone,Oui,0.9,actif,0
+KP-00094,2024-07-20,Savanes,Femme,38,smartphone,oui,4.5,actif,0
+KP-01730,01/06/2021,Plateaux,F,24,basique,non,0.2,suspendu,0
+KP-00925,24/07/2022,GRAND LOMÉ,M,30,basique,non,1.0,actif,0
+KP-01706,2022-05-11,Maritime,M,28,smartphone,oui,2.8,actif,0
+KP-01036,22/02/2023,Savane,M,42,basique,non,2.3,actif,0
+KP-01401,2024-08-30,Kara,Femme,69,basique,non,5.2,actif,0
+KP-00244,23/07/2022,Savanes,F,45,basique,non,1.5,actif,0
+KP-01501,2023-04-25,Grand Lomé,M,29,smartphone,oui,1.6,actif,0
+KP-01112,2025-03-23,Grand Lomé,M,26,basique,non,0.7,actif,0
+KP-00215,2021-02-21,Plateaux,F,34,téléphone simple,non,3.1,actif,0
+KP-01934,2024/05/11,Grand Lomé,M,23,smartphone,non,2.0,actif,0
+KP-01198,31/07/2023,Grand Lomé ,F,33,smartphone,oui,2.6,actif,0
+KP-00999,2022-06-27,Maritime,F,,smartphone,non,2.0,actif,0
+KP-00854,2025-08-05,Centrale,F,35,smartphone,oui,2.6,actif,0
+KP-00426,2022-01-11,grand lomé,F,43,smartphone,non,0.8,actif,0
+KP-01783,2021/06/02,Plateaux,M,54,basique,non,2.1,actif,0
+KP-01143,2023-01-20,Plateaux,F,72,basique,non,4.9,actif,0
+KP-01144,2023/04/13,Maritime,F,39,smartphone,oui,5.5,actif,0
+KP-00227,2024-08-23,Plateaux,M,24,basique,non,3.3,actif,0
+KP-01646,2022-05-16,Centrale,F,46,smartphone,oui,1.7,actif,0
+KP-00001,2024-08-09,Grand Lome,M,20,SMARTPHONE,non,0.9,actif,0
+KP-01419,2021/10/23,Grand Lomé,Homme,24,basique,non,0.7,actif,0
+KP-00402,2022-09-14,Maritime,F,26,basique,0,2.0,actif,0
+KP-01429,15/09/2024,Centrale,M,35,Smartphone,non,5.5,actif,0
+KP-01104,25/11/2025,Centrale,F,22,basique,non,7.2,actif,0
+KP-00085,2025-12-21,Plateaux,m,37,smartphone,oui,5.4,actif,0
+KP-00163,2022-01-04,Grand Lomé,F,24,basique,non,1.8,actif,0
+KP-00115,2021-07-04,Grand Lomé,F,29,smartphone,oui,0.6,actif,0
+KP-00671,2021-04-22,Plateaux,M,19,basique,non,3.5,fermé,1
+KP-01175,2023/07/19,Grand Lomé,F,22,smartphone,oui,2.7,actif,0
+KP-01545,2021-01-19,Centrale,F,39,smartphone,non,1.1,actif,0
+KP-01534,2025/03/28,Savanes,Homme,34,basique,non,3.6,fermé,1
+KP-01393,2021-02-04,Centrale,M,29,basique,non,5.0,actif,0
+KP-00890,2025-06-04,Grand Lome,M,27,smartphone,non,2.6,actif,1
+KP-01502,2023-01-06,Plateaux,F,27,basique,non,2.9,actif,0
+KP-00626,04/05/2025,Centrale,M,21,basique,non,4.2,actif,0
+KP-00635,2022-06-01,Centrale,m,40,smartphone,1,2.3,actif,0
+KP-01982,2024-01-12,Centrale,F,26,basique,Non,2.5,actif,0
+KP-00953,2023-03-24,Centrale,F,20,basique,non,4.7,actif,0
+KP-00808,2021-08-24,Plateaux,F,19,basique,non,4.6,suspendu,1
+KP-00259,2021-05-07,Maritime,Homme,,basique,non,6.2,suspendu,1
+KP-00625,2021-01-09,Maritime,F,62,basique,non,3.2,actif,0
+KP-00827,02/11/2023,Grand Lomé,F,52,smartphone,non,1.2,fermé,1
+KP-00235,2023-11-20,Grand Lomé,Femme,53,basique,non,0.5,fermé,1
+KP-00136,2023-03-30,Grand Lomé,M,29,smartphone,non,1.7,actif,0
+KP-00617,27/04/2025,Grand Lomé,M,37,basique,non,0.6,actif,0
+KP-01948,02/10/2023,Grand Lomé,F,36,smartphone,non,0.9,actif,0
+KP-01983,2022-05-24,Grand Lomé,F,36,smartphone,non,2.1,suspendu,1
+KP-00837,2023/04/10,Centrale,F,25,basique,non,4.1,actif,0
+KP-00843,2024-01-02,Grand Lomé,F,27,smartphone,non,,fermé,1
+KP-00960,2023-12-23,Grand Lomé,F,22,smartphone,oui,1.2,actif,0
+KP-00593,2023-04-27,Plateaux,F,41,basique,non,2.6,suspendu,1
+KP-01315,2023-04-08,Kara,F,52,smartphone,non,4.7,actif,1
+KP-01526,16/02/2022,Savane,M,54,smartphone,oui,5.0,actif,0
+KP-01292,2023-01-29,Grand Lomé,F,43,Smartphone,oui,2.3,fermé,1
+KP-00344,03/09/2024,Plateaux,F,56,basique,non,2.5,actif,0
+KP-01669,26/11/2025,Kara,F,41,basique,non,2.9,actif,0
+KP-01594,07/05/2022,Maritime,F,36,smartphone,oui,3.1,actif,0
+KP-00294,2024-02-12,plateaux,M,59,basique,non,2.8,actif,0
+KP-00365,2024-04-11,Plateaux,M,41,smartphone,oui,11.1,actif,1
+KP-00179,2024-09-08,Plateaux,F,26,smartphone,non,1.5,actif,1
+KP-00660,2022-11-06,Plateaux,F,52,smartphone,oui,3.9,actif,0
+KP-00997,2024-01-26,Savanes,F,34,SMARTPHONE,oui,2.2,actif,0
+KP-00015,2021-07-03,Maritime,m,36,smartphone,non,5.0,actif,0
+KP-01111,2024/08/31,Grand Lomé,F,29,smartphone,oui,2.3,suspendu,1
+KP-01395,2023-01-15,Plateaux,M,27,basique,non,4.3,actif,0
+KP-00166,2021-12-03,Centrale,M,45,smartphone,non,4.1,fermé,1
+KP-01901,2021-10-10,Maritime,F,23,smartphone,oui,4.0,actif,0
+KP-01360,2025/10/18,Maritime,F,20,smartphone,oui,8.7,actif,0
+KP-00060,2021-01-16,Savanes,F,29,smartphone,oui,2.0,actif,0
+KP-00710,2022-09-13,Kara,M,26,basique,non,0.9,fermé,1
+KP-00677,2022-05-07,Grand Lomé,M,20,basique,non,1.2,fermé,1
+KP-01379,08/08/2024,Grand Lomé,M,34,smartphone,oui,1.8,actif,0
+KP-00781,2024-05-09,GRAND LOMÉ,F,36,basique,non,0.8,actif,0
+KP-00425,2021-02-12,Centrale,M,19,basique,non,3.1,actif,1
+KP-00293,2022-11-06,Grand Lomé,F,29,smartphone,non,1.9,actif,0
+KP-01066,2025-08-23,Centrale,M,25,smartphone,oui,,actif,0
+KP-00166,2021-12-03,Centrale,M,45,smartphone,non,4.1,fermé,1
+KP-00330,2025-02-13,Centrale,Femme,39,smartphone,0,1.5,fermé,1
+KP-00430,2023-08-16,Maritime,M,26,smartphone,oui,4.9,actif,0
+KP-01013,2023-03-04,Centrale,M,52,basique,non,9.0,suspendu,1
+KP-00080,08/08/2024,Maritime,M,25,téléphone simple,non,2.5,suspendu,0
+KP-01053,07/12/2023,Grand Lomé,F,24,smartphone,oui,0.3,actif,0
+KP-00938,2024-11-30,Centrale,F,63,basique,non,3.5,actif,0
+KP-00835,31/12/2023,Centrale,M,26,smartphone,oui,4.6,actif,0
+KP-00750,2024-08-30,Kara,M,52,basique,non,1.1,actif,1
+KP-00891,30/11/2024,Kara,M,21,basique,Non,16.2,fermé,1
+KP-00255,2025-03-04,Kara,F,30,smartphone,oui,7.0,actif,0
+KP-01755,2024-09-08,Plateaux,F,45,basique,non,4.0,actif,0
+KP-01483,2023-05-17,savanes,F,26,smartphone,non,4.5,actif,0
+KP-01980,2025-05-27,Maritime,M,51,smartphone,Non,1.1,fermé,1
+KP-01408,25/06/2021,Grand Lomé,M,47,smartphone,non,1.1,actif,0
+KP-01338,2025-11-02,KARA,M,21,basique,non,11.7,actif,0
+KP-01109,2021-08-03,Kara,F,33,basique,non,2.1,actif,0
+KP-00137,2025-10-27,Kara,Homme,32,smartphone,oui,4.1,actif,0
+KP-01136,2025-12-18,Maritime,F,52,smartphone,oui,5.6,actif,0
+KP-01219,08/06/2022,Kara,F,25,basique,non,4.2,actif,0
+KP-00853,2022-12-26,Plateaux,M,38,smartphone,non,2.7,actif,0
+KP-01203,2022/09/07,Plateaux,M,22,Smartphone,non,2.0,actif,0
+KP-01907,2021/09/02,Plateaux,M,35,smartphone,non,2.4,actif,0
+KP-00724,2023-08-07,Plateaux,F,64,basique,non,10.2,suspendu,1
+KP-00860,28/02/2021,Grand Lomé,M,,smartphone,non,2.4,fermé,1
+KP-00970,2023-04-05,MARITIME,F,27,basique,non,1.2,actif,0
+KP-00497,2025/12/17,Kara,F,22,smartphone,1,3.4,actif,0
+KP-00951,2024-06-17,Centrale,M,42,basique,non,4.5,actif,0
+KP-00806,2021-03-23,Kara,F,71,basique,non,3.5,actif,0
+KP-00130,2024-12-13,Grand Lomé,F,30,smartphone,oui,3.4,fermé,1
+KP-00338,12/03/2025,Lomé,M,38,smartphone,non,0.7,actif,0
+KP-01050,2024-10-10,Grand Lomé,M,34,smartphone,non,0.6,actif,0
+KP-00609,2023-01-11,Maritime,m,32,basique,non,,actif,0
+KP-01149,01/02/2021,Grand Lomé,M,23,smartphone,oui,1.6,actif,0
+KP-00196,2023-05-10,Savanes,M,54,smartphone,1,2.8,actif,0
+KP-01251,2025-07-01,Savanes,M,19,smartphone,oui,5.1,actif,1
+KP-01293,2024-03-22,Grand Lomé,M,23,smartphone,non,1.4,actif,0
+KP-02000,31/12/2023,Savanes,F,33,basique,non,11.6,actif,0
+KP-00910,21/04/2021,Grand Lomé,M,20,smartphone,oui,1.5,actif,0
+KP-00585,21/04/2021,Maritime,M,41,smartphone,Non,1.4,actif,0
+KP-00104,2024-10-02,Grand Lomé,F,28,smartphone,non,0.9,suspendu,0
+KP-01618,2022-08-12,Grand Lomé,M,25,smartphone,oui,0.8,actif,0
+KP-01870,2022/09/17,Plateaux,F,52,smartphone,non,3.7,actif,0
+KP-01889,2021-07-17,Grand Lomé,F,28,smartphone,Non,4.2,actif,1
+KP-00720,2025/04/10,Savanes,M,36,smartphone,oui,6.9,actif,0
+KP-00885,2021-10-02,Grand Lomé,M,,basique,non,0.6,suspendu,0
+KP-00777,2021/12/22,Kara,M,43,basique,non,1.2,fermé,1
+KP-01570,05/11/2025,Plateaux,M,22,smartphone,non,3.6,fermé,1
+KP-00850,2022-08-25,savanes,F,53,basique,non,4.2,actif,0
+KP-00895,2023-01-31,Grand Lomé,M,31,smartphone,oui,1.6,actif,0
+KP-00228,2025-01-30,Plateaux,F,29,smartphone,oui,8.6,actif,0
+KP-01903,2022-11-22,Grand Lomé,Femme,,smartphone,non,1.0,actif,0
+KP-01326,2021-05-06,Grand Lomé,M,32,smartphone,oui,0.6,actif,0
+KP-01300,2021-09-28,MARITIME,F,26,basique,non,8.7,fermé,1
+KP-00127,2021-04-15,Maritime,M,22,smartphone,oui,3.7,actif,0
+KP-00406,2021-07-03,Grand Lomé,M,26,smartphone,oui,2.6,actif,0
+KP-00776,2024/09/04,Savanes,F,28,smartphone,non,4.5,actif,1
+KP-00822,2021-09-12,Maritime,M,20,smartphone,oui,4.2,actif,0
+KP-00712,2021-08-02,Central,M,29,téléphone simple,non,2.5,actif,1
+KP-01911,2025-09-10,Grand Lomé,Femme,52,smartphone,non,1.2,suspendu,1
+KP-01061,2022-04-22,Grand Lomé,F,22,smartphone,non,1.7,actif,0
+KP-01164,01/05/2025,Plateaux,M,29,basique,non,4.9,fermé,1
+KP-00304,2023-01-14,Grand Lomé,F,150,Smartphone,non,1.2,actif,0
+KP-00268,2021-05-08,Kara,M,44,smartphone,OUI,1.3,actif,0
+KP-01558,2024-02-24,Kara,M,28,basique,non,6.9,actif,0
+KP-00546,2025-07-01,Maritime,F,30,basique,non,2.9,actif,0
+KP-00213,2023-06-05,Grand Lomé,F,30,smartphone,oui,0.4,actif,0
+KP-00897,02/05/2022,Plateaux,F,34,basique,non,4.8,actif,0
+KP-01493,24/09/2024,Grand Lomé,F,24,smartphone,oui,1.4,actif,0
+KP-01223,2022-05-11,Grand Lomé,F,24,smartphone,non,1.0,fermé,1
+KP-00917,2021/03/15,KARA,M,24,smartphone,non,2.2,suspendu,1
+KP-01552,18/03/2024,maritime,M,39,basique,non,3.0,actif,0
+KP-00676,2024-04-10,MARITIME,M,27,basique,0,8.7,actif,1
+KP-01290,2022-09-19,Grand Lomé,M,37,smartphone,oui,1.1,actif,0
+KP-00815,2023-09-30,Savanes,f,27,smartphone,non,5.0,actif,0
+KP-01266,17/04/2023,Savanes,M,31,smartphone,oui,3.8,actif,0
+KP-00343,2025-09-25,Grand Lomé,M,47,smartphone,0,0.6,actif,0
+KP-00550,2022-09-26,SAVANES,M,64,basique,oui,2.6,actif,0
+KP-01411,2025-02-03,Centrale,F,35,smartphone,oui,3.7,fermé,1
+KP-01215,2022-03-17,Grand Lomé,F,45,smartphone,oui,,actif,0
+KP-00967,2025-03-31,Maritime,M,22,basique,non,10.6,suspendu,1
+KP-01231,2025-06-08,MARITIME,M,25,smartphone,non,,actif,0
+KP-00296,2024-03-07,Savanes,M,38,smartphone,oui,3.8,fermé,1
+KP-00696,2022-05-29,Maritime,F,50,smartphone,oui,1.3,actif,0
+KP-01453,26/03/2025,Plateaux,M,44,smartphone,1,8.0,actif,0
+KP-00074,2024-01-12,Plateaux,M,,basique,non,3.4,actif,0
+KP-00606,2023-08-19,Grand Lomé,F,21,smartphone,oui,0.9,actif,0
+KP-00105,2022-03-05,Savanes,F,37,basique,non,3.9,actif,0
+KP-00646,2025-05-30,Savanes,F,22,basique,non,12.6,actif,0
+KP-01405,2021/10/09,Plateaux,M,30,smartphone,oui,14.3,actif,0
+KP-01987,2024-01-09,Grand Lomé,M,72,smartphone,oui,1.0,actif,0
+KP-01041,31/08/2021,Plateaux,F,25,smartphone,oui,6.6,actif,0
+KP-00440,2025-07-09,Maritime,m,55,smartphone,non,,actif,0
+KP-01020,2022-08-06,Grand Lomé,F,,smartphone,0,0.7,actif,0
+KP-00092,13/08/2024,Grand Lomé,F,29,smartphone,0,0.7,actif,0
+KP-01113,2024-03-29,Kara,F,39,smartphone,Oui,5.2,actif,0
+KP-01778,16/10/2023,Kara,M,,téléphone simple,oui,1.2,actif,0
+KP-00909,2023-12-06,Centrale,F,,smartphone,Non,5.6,actif,0
+KP-01475,2025-08-06,Kara,M,33,basique,non,6.1,actif,0
+KP-00103,29/11/2025,Grand Lomé,M,43,basique,non,0.3,actif,0
+KP-00239,2023-11-22,Grand Lomé,F,32,smartphone,oui,0.8,actif,0
+KP-01725,2021-07-10,Grand Lomé,M,43,smartphone,non,1.3,actif,0
+KP-00943,2023-03-13,Maritime,f,34,smartphone,non,2.2,fermé,1
+KP-01271,2022-10-08,Grand Lomé,F,31,smartphone,oui,1.1,suspendu,0
+KP-00939,2022-12-28,Grand Lomé ,F,25,smartphone,OUI,1.2,actif,0
+KP-01715,2024-04-12,Grand Lomé,F,52,smartphone,oui,0.4,actif,0
+KP-01182,2023-12-19,Grand Lomé,F,31,smartphone,oui,1.9,actif,0
+KP-01504,2021-08-29,Maritime,M,56,smartphone,oui,5.2,suspendu,0
+KP-01670,2022-01-30,Grand Lomé,Femme,45,basique,non,0.9,actif,0
+KP-00006,2023-10-07,Grand Lomé,F,29,smartphone,non,1.2,actif,0
+KP-01838,20/10/2022,GRAND LOMÉ,M,36,smartphone,oui,1.3,actif,1
+KP-00966,2024-08-03,Grand Lomé,Femme,19,smartphone,Non,1.4,fermé,1
+KP-00019,03/09/2025,Centrale,f,,smartphone,1,4.0,actif,0
+KP-01431,2023/01/30,Plateaux,F,21,basique,non,6.0,actif,0
+KP-00122,2021-02-27,maritime,F,62,smartphone,0,5.3,fermé,1
+KP-00662,09/02/2023,Kara,F,23,basique,oui,2.6,actif,0
+KP-01705,2022-04-10,Savanes,m,26,basique,non,1.2,actif,1
+KP-00275,2021-11-08,Maritime,M,30,SMARTPHONE,oui,5.9,suspendu,1
+KP-00434,2023-12-12,Maritime,F,28,smartphone,non,3.2,actif,0
+KP-00812,2024-03-18,Kara,F,26,basique,non,6.3,fermé,1
+KP-01301,2025-10-28,Grand Lomé,F,37,smartphone,oui,1.0,actif,0
+KP-01336,18/11/2021,Maritime,M,34,smartphone,oui,1.6,actif,0
+KP-01890,2024-02-25,Centrale,F,34,basique,non,1.5,actif,0
+KP-01913,2025-10-14,Savanes,M,38,smartphone,non,4.8,actif,0
+KP-01571,2025-06-07,centrale,F,28,basique,non,5.3,suspendu,1
+KP-00182,07/12/2025,Maritime,F,23,smartphone,oui,6.0,actif,0
+KP-00185,2022-06-24,Kara,F,31,basique,non,14.1,actif,0
+KP-00407,2024-12-22,Centrale,M,24,smartphone,non,3.1,actif,0
+KP-00866,2022-06-05,Grand Lomé,F,35,smartphone,non,1.8,actif,0
+KP-01631,28/12/2022,Savanes,f,30,basique,non,2.8,actif,0
+KP-00521,27/12/2024,Grand Lomé,M,29,smartphone,0,0.4,actif,0
+KP-01004,12/09/2025,Plateaux,F,,smartphone,oui,7.3,fermé,1
+KP-00381,21/08/2022,Grand Lomé,F,43,smartphone,oui,2.0,actif,0
+KP-01435,2023-05-31,Maritime,m,26,smartphone,oui,2.7,actif,0
+KP-01659,2024-04-03,Grand Lomé,F,22,Smartphone,oui,0.4,actif,0
+KP-01394,16/12/2024,Savanes,M,62,basique,non,7.2,actif,0
+KP-01425,24/09/2023,Grand Lomé,F,72,smartphone,non,0.4,actif,0
+KP-01613,2023-07-15,Plateaux,M,25,basique,non,2.8,actif,1
+KP-00428,2024/01/12,Grand Lomé,F,47,smartphone,oui,1.4,suspendu,0
+KP-00079,16/01/2024,Grand Lomé,F,,smartphone,non,2.5,actif,0
+KP-01598,2022/08/26,GRAND LOMÉ,M,36,smartphone,non,-0.6,actif,0
+KP-01010,2021-02-28,Centrale,M,19,smartphone,oui,3.6,actif,0
+KP-01996,2021/09/18,grand lomé,M,23,basique,non,0.9,actif,0
+KP-01662,2023-07-23,Grand Lomé,M,36,smartphone,oui,2.0,actif,0
+KP-00608,2024-04-11,Grand Lomé,M,35,basique,non,1.6,actif,0
+KP-01806,2023-10-05,Grand Lomé,F,34,smartphone,oui,3.6,actif,0
+KP-01778,16/10/2023,Kara,M,,téléphone simple,oui,1.2,actif,0
+KP-01845,2023-02-09,Kara,F,,basique,non,13.9,actif,0
+KP-01058,2023-02-23,Kara,M,26,basique,non,3.2,actif,0
+KP-01441,2023-05-25,Savanes,F,25,smartphone,oui,6.1,actif,0
+KP-01515,10/02/2025,Plateaux,F,22,smartphone,non,0.2,suspendu,0
+KP-01586,21/12/2025,Savane,F,39,smartphone,oui,4.2,actif,0
+KP-01092,2025-12-02,MARITIME,M,48,basique,non,1.9,actif,0
+KP-01561,2022-12-29,Grand Lomé,M,32,smartphone,oui,1.2,actif,0
+KP-01102,2025-11-09,Grand Lome,F,22,basique,non,1.8,actif,0
+KP-01130,2024/09/07,Centrale,M,41,basique,non,1.8,fermé,1
+KP-01236,2021/03/16,Kara,M,41,Smartphone,oui,3.1,actif,0
+KP-01788,2021-03-29,Centrale,M,36,smartphone,oui,1.7,actif,0
+KP-00959,2023-07-11,Kara,M,41,smartphone,non,3.4,actif,0
+KP-01663,16/01/2025,Kara,F,46,basique,non,6.6,actif,0
+KP-00560,2024-01-29,Centrale,F,37,smartphone,oui,1.8,actif,0
+KP-00847,2022-09-13,Grand Lomé,F,47,smartphone,oui,0.9,actif,0
+KP-01768,2023-03-25,Kara,F,29,smartphone,non,1.3,actif,0
+KP-00691,2024-03-17,Plateaux,F,22,smartphone,non,3.2,actif,0
+KP-01520,2023-04-15,Plateaux,F,23,SMARTPHONE,0,12.9,fermé,1
+KP-01961,2024-01-31,Maritime,M,30,Smartphone,non,1.5,actif,0
+KP-01888,2022-05-12,Centrale,F,31,smartphone,non,5.1,actif,0
+KP-00437,2022-04-17,Maritime,M,38,basique,non,5.2,actif,0
+KP-00491,10/06/2021,Kara,M,30,basique,non,2.1,actif,0
+KP-00010,2025-08-29,Kara,M,40,smartphone,OUI,2.2,actif,0
+KP-01922,2024/11/12,Kara,M,28,smartphone,oui,3.5,actif,0
+KP-01630,2022-09-06,Grand Lomé,M,44,smartphone,oui,0.6,actif,0
+KP-01388,2023-01-05,Grand Lomé,F,22,smartphone,non,0.9,actif,0
+KP-00070,2022-06-06,Grand Lomé,M,29,smartphone,non,0.8,actif,0
+KP-01573,2022-08-13,Grand Lomé,F,36,smartphone,non,1.1,actif,0
+KP-00809,2021-03-19,Kara,F,,basique,non,1.4,actif,0
+KP-01185,2022-03-15,Savanes,F,36,smartphone,oui,3.2,actif,0
+KP-00012,2021-03-02,Grand Lomé,F,30,basique,non,2.4,actif,0
+KP-00145,2025/04/03,Grand Lomé,f,35,smartphone,non,3.4,actif,0
+KP-00918,2023-11-21,Grand Lomé,M,27,smartphone,oui,2.3,actif,0
+KP-01542,2025-04-25,Centrale,F,32,smartphone,non,2.0,actif,0
+KP-01452,05/04/2023,Plateaux,M,23,basique,Non,0.6,actif,0
+KP-00640,2024-07-02,Centrale,M,27,basique,non,0.9,fermé,1
+KP-00177,2023/07/14,Grand Lomé,Homme,28,smartphone,1,,actif,0
+KP-00995,2025-01-01,Grand Lomé,F,32,smartphone,oui,,actif,0
+KP-00441,2023-08-22,Kara,F,37,smartphone,oui,3.6,actif,0
+KP-00522,2025-06-13,Savanes,F,19,basique,non,6.1,fermé,1
+KP-00111,10/06/2023,Grand Lomé,M,32,smartphone,oui,0.5,fermé,1
+KP-01965,2021-02-08,Grand Lome,F,45,smartphone,oui,1.0,actif,0
+KP-01713,2024-07-24,Kara,M,38,smartphone,non,2.3,actif,0
+KP-01005,2023-10-25,Savanes,M,30,smartphone,0,2.7,actif,0
+KP-01256,2025/09/27,Grand Lomé,M,40,smartphone,oui,2.3,actif,0
+KP-01235,2023-04-16,Centrale,M,,basique,non,1.4,suspendu,1
+KP-01665,2021-01-27,Kara,M,54,smartphone,non,3.3,fermé,1
+KP-00144,28/12/2025,Grand Lomé,M,35,basique,non,0.6,actif,0
+KP-00754,2025-04-04,Maritime,M,7,basique,non,2.3,actif,0
+KP-00520,25/01/2022,Grand Lomé,M,23,basique,non,0.5,actif,1
+KP-01305,2023/02/07,Grand Lomé,F,23,smartphone,oui,2.1,suspendu,0
+KP-01323,16/12/2022,Plateaux,F,30,smartphone,non,3.6,actif,0
+KP-00823,2025-03-16,Plateaux,F,36,smartphone,oui,2.9,actif,0
+KP-00429,19/07/2021,Maritime,F,41,smartphone,oui,8.0,actif,0
+KP-00613,2024-04-26,Kara,F,28,basique,non,8.5,actif,0
+KP-01506,28/02/2023,Plateaux,M,20,smartphone,non,3.3,actif,0
+KP-01033,2025-10-06,Grand Lomé,M,26,smartphone,non,1.1,fermé,1
+KP-00157,19/09/2023,Grand Lomé,M,45,smartphone,oui,0.4,actif,0
+KP-00540,2022-03-11,Maritime,F,51,smartphone,oui,18.7,actif,0
+KP-01531,2023-09-18,Centrale,M,22,basique,non,2.4,suspendu,1
+KP-01461,17/12/2023,Centrale,M,26,smartphone,non,3.0,actif,0
+KP-01291,2025/09/03,Centrale,F,49,basique,non,8.0,actif,0
+KP-00462,2024-02-15,Maritime,F,41,smartphone,Non,4.5,suspendu,1
+KP-00577,2024-12-25,Centrale,F,25,basique,non,1.2,actif,0
+KP-01363,2022-09-21,Grand Lomé,F,41,smartphone,oui,1.5,actif,0
+KP-00256,2023-07-13,Central,M,28,smartphone,oui,2.6,actif,1
+KP-00980,2021-12-01,Grand Lomé,F,29,smartphone,oui,0.9,actif,0
+KP-01186,2023-10-18,Maritime,f,26,basique,non,3.8,actif,0
+KP-01007,2024-08-18,Grand Lomé,M,28,smartphone,oui,1.3,actif,0
+KP-01522,2023-10-21,Plateaux,M,34,basique,non,5.5,fermé,1
+KP-01690,2024-03-16,Grand Lomé,M,21,smartphone,non,1.6,actif,0
+KP-00561,2023-09-13,Grand Lomé,F,21,smartphone,non,1.4,actif,0
+KP-00209,2022-03-22,Grand Lomé,F,32,smartphone,oui,1.7,actif,0
+KP-00911,2022-07-31,Grand Lomé,F,38,basique,non,0.7,fermé,1
+KP-01312,2025-07-25,Grand Lomé,F,38,smartphone,non,1.1,actif,0
+KP-00002,2022/07/28,Plateaux,F,34,basique,non,1.0,actif,0
+KP-01366,2024-07-02,Kara,f,43,basique,non,3.6,fermé,1
+KP-00270,2021-10-22,Grand Lomé,F,47,smartphone,oui,0.8,suspendu,1
+KP-00266,2024-03-14,Plateaux,M,21,basique,non,5.5,actif,1
+KP-00915,2021-02-24,Grand Lomé,M,39,smartphone,non,1.8,fermé,1
+KP-00231,2025/11/12,Savanes,F,22,smartphone,non,3.8,actif,0
+KP-01999,22/11/2022,Grand Lomé,Homme,36,Smartphone,oui,0.7,actif,0
+KP-01120,07/09/2024,Savanes,F,54,basique,0,2.6,actif,0
+KP-01993,26/10/2021,Centrale,M,36,basique,non,1.5,actif,0
+KP-00865,2023-08-01,Maritime,M,27,smartphone,oui,0.8,actif,0
+KP-01067,2022-02-14,Kara,F,23,basique,non,1.9,actif,0
+KP-00874,2025-05-05,Maritime,M,23,smartphone,oui,4.6,actif,0
+KP-01817,08/04/2025,Grand Lomé,M,47,basique,non,1.4,actif,0
+KP-00399,2021-12-26,Centrale,M,43,smartphone,non,4.9,actif,0
+KP-01848,2025-05-21,Grand Lomé,M,35,smartphone,0,1.0,actif,0
+KP-01653,2024/06/26,Savanes,F,56,basique,non,1.0,actif,0
+KP-00046,2021-11-13,Grand Lomé,M,22,basique,non,1.2,actif,0
+KP-00162,2025/04/11,Savanes,F,29,smartphone,oui,13.6,actif,0
+KP-00992,2021-11-28,Grand Lomé,M,45,smartphone,non,0.6,actif,0
+KP-00728,2024-06-26,Grand Lomé,F,21,smartphone,oui,2.7,actif,0
+KP-00630,27/11/2024,Grand Lomé,F,33,basique,Non,1.0,suspendu,1
+KP-00289,2025-04-19,Plateaux,F,25,basique,Non,5.2,actif,0
+KP-01614,2024/01/17,Savanes,M,22,basique,non,3.2,actif,1
+KP-01060,2021-05-23,Grand Lomé ,F,35,smartphone,non,1.8,fermé,1
+KP-01977,2022-09-25,Plateaux,M,32,smartphone,non,3.4,actif,0
+KP-00576,2024/05/29,Plateaux,M,24,smartphone,non,-2.9,fermé,1
+KP-00851,2021-07-30,Kara,M,43,smartphone,oui,2.0,actif,0
+KP-01340,2021-03-19,Grand Lomé,Femme,35,basique,Non,0.3,actif,0
+KP-00912,2023-08-01,Grand Lomé,f,27,smartphone,non,1.1,actif,1
+KP-01255,2022-03-16,Maritime,M,19,smartphone,oui,3.8,actif,0
+KP-01723,2021/05/03,Maritime,F,19,smartphone,oui,4.6,suspendu,1
+KP-01914,23/06/2022,Centrale,F,26,SMARTPHONE,non,6.8,actif,0
+KP-01736,2022-09-18,centrale,M,44,basique,non,9.9,actif,0
+KP-00933,2021-01-23,Kara,M,,smartphone,non,1.7,actif,0
+KP-01101,2022-12-14,Plateaux,F,19,basique,non,4.7,actif,1
+KP-01658,2022-11-30,plateaux,M,29,Basique,Non,2.0,actif,0
+KP-01208,2025-08-04,grand lomé,F,,smartphone,oui,2.4,actif,0
+KP-00248,2025-07-13,Savanes,F,29,smartphone,oui,4.2,actif,0
+KP-00477,2024/08/13,GRAND LOMÉ,F,29,basique,non,1.4,actif,0
+KP-01695,30/07/2021,Plateaux,M,36,basique,non,2.2,actif,0
+KP-00086,2022-09-01,Grand Lomé,M,40,smartphone,non,1.8,actif,0
+KP-00470,2024-12-17,Savanes,m,36,basique,non,1.0,actif,0
+KP-00226,2023-04-24,Savanes,F,,smartphone,non,2.8,actif,0
+KP-00775,2024-09-30,Grand Lomé,F,43,smartphone,non,0.5,actif,0
+KP-00332,28/08/2025,Savanes,F,27,smartphone,1,3.1,actif,0
+KP-00234,2023-12-10,Grand Lomé,F,26,smartphone,oui,1.0,actif,0
+KP-00589,2024-09-06,Grand Lomé,M,,smartphone,OUI,1.1,actif,0
+KP-00476,2024-11-07,Grand Lomé,F,39,smartphone,oui,1.6,actif,0
+KP-01285,2021-12-28,Maritime,F,32,smartphone,non,9.3,actif,0
+KP-01891,24/10/2025,Plateaux,F,25,basique,non,4.0,actif,0
+KP-00600,2024/12/27,Grand Lomé,F,38,Smartphone,non,0.7,suspendu,0
+KP-00422,2022-07-20,plateaux,M,34,basique,non,2.1,fermé,1
+KP-01712,2022/10/22,Plateaux,F,23,smartphone,oui,9.2,actif,0
+KP-00183,2025-02-19,Grand Lomé,F,30,smartphone,oui,2.0,suspendu,1
+KP-00989,2022/06/08,Kara,F,19,smartphone,oui,,actif,0
+KP-01001,2021-01-19,Maritime,F,32,Basique,non,6.3,actif,0
+KP-01642,2025-02-08,Grand Lomé,F,28,smartphone,non,0.5,actif,0
+KP-01357,2025-03-20,Savanes,F,72,Smartphone,OUI,2.8,actif,0
+KP-01463,2024-03-01,Savanes,M,34,basique,non,1.5,fermé,1
+KP-00050,2023/06/19,Grand Lomé,F,39,smartphone,oui,,actif,0
+KP-01898,27/06/2022,Grand Lomé,M,35,smartphone,oui,1.7,actif,0
+KP-01030,2022-11-08,Savanes,M,27,smartphone,non,2.8,fermé,1
+KP-00530,2024-11-30,Plateaux,F,31,smartphone,oui,5.3,actif,0
+KP-01259,2022-01-24,Maritime,M,22,smartphone,non,3.7,fermé,1
+KP-00487,2024-07-22,Maritime,M,32,smartphone,non,10.6,suspendu,1
+KP-01974,25/10/2023,GRAND LOMÉ,M,36,smartphone,Non,2.1,actif,0
+KP-00498,2025/02/27,Grand Lomé,M,43,smartphone,oui,1.2,actif,0
+KP-01647,2024/02/06,Kara,M,25,basique,non,3.1,fermé,1
+KP-00107,2025-01-22,Grand Lomé,M,25,smartphone,non,0.3,actif,0
+KP-00444,2024-10-28,Grand Lomé,F,32,basique,non,0.5,suspendu,1
+KP-01513,2024-12-26,PLATEAUX,F,45,basique,non,5.0,fermé,1
+KP-00647,09/04/2022,Savanes,M,34,basique,non,2.4,actif,0
+KP-01037,2022-08-17,Savanes,M,39,basique,non,1.5,actif,0
+KP-01763,21/02/2025,Grand Lomé,F,27,smartphone,non,2.6,actif,0
+KP-00727,2025-08-26,GRAND LOMÉ,F,39,smartphone,oui,1.4,actif,0
+KP-00191,2025-10-02,Plateaux,M,45,smartphone,non,2.9,actif,0
+KP-01789,2023-10-30,Centrale,F,27,basique,non,3.9,actif,0
+KP-01857,2023-11-01,Grand Lomé,F,36,smartphone,non,1.1,fermé,1
+KP-00283,2022-03-10,Centrale,f,31,basique,non,3.2,actif,0
+KP-00030,2023/12/14,Grand Lomé,M,35,smartphone,non,0.8,actif,0
+KP-00170,2024-02-16,Grand Lomé,F,27,smartphone,oui,1.3,actif,0
+KP-01002,11/07/2021,Grand Lomé,F,24,smartphone,oui,1.3,actif,0
+KP-01205,07/02/2024,Plateaux,M,25,smartphone,oui,4.6,actif,0
+KP-00101,07/09/2024,Maritime,M,26,smartphone,oui,1.9,actif,0
+KP-00198,02/12/2024,Maritime,F,26,smartphone,oui,7.3,actif,0
+KP-00496,2022-08-08,Grand Lomé,M,32,smartphone,oui,2.9,fermé,1
+KP-01746,2023-12-23,Plateaux,F,36,basique,non,3.0,actif,0
+KP-00648,2022-05-09,Grand Lomé,M,39,smartphone,oui,0.7,actif,0
+KP-00988,18/03/2021,Maritime,M,56,smartphone,oui,2.7,actif,0
+KP-00045,2025-04-13,Kara,F,22,smartphone,non,5.3,actif,0
+KP-01958,2022-08-22,Maritime,F,21,smartphone,oui,7.7,actif,1
+KP-00711,2024-12-20,Savanes,M,23,smartphone,non,1.7,suspendu,1
+KP-00374,2024-07-31,Savanes,f,27,basique,Non,1.5,actif,0
+KP-00679,2025-09-10,Savanes,F,45,basique,non,10.5,suspendu,1
+KP-00567,2021/08/15,Grand Lomé,M,39,smartphone,non,2.0,actif,0
+KP-01673,2025-07-09,Savanes,M,30,SMARTPHONE,0,4.0,actif,0
+KP-01822,29/08/2025,Grand Lomé,M,42,smartphone,non,1.5,actif,0
+KP-00848,2024-05-08,Savanes,M,,basique,non,3.6,actif,0
+KP-00461,2024-12-20,Maritime,M,27,basique,non,1.7,actif,1
+KP-01438,2025-11-05,Maritime,M,66,smartphone,non,2.2,suspendu,1
+KP-01156,2024-10-10,Kara,M,24,basique,non,3.9,actif,1
+KP-00040,2022-03-17,Plateaux,f,,smartphone,oui,7.7,suspendu,1
+KP-00435,2025-11-04,Grand Lomé,F,30,smartphone,non,2.8,actif,0
+KP-00974,2025-07-29,Savanes,M,22,basique,non,12.5,fermé,1
+KP-01240,2022-11-22,Grand Lomé,F,25,smartphone,oui,0.4,actif,0
+KP-01008,2021-02-25,Grand Lomé,M,34,smartphone,0,0.8,actif,0
+KP-01580,2022-10-05,Grand Lomé,M,20,smartphone,non,2.9,actif,1
+KP-01591,20/12/2025,Grand Lomé,F,31,smartphone,Oui,1.4,actif,0
+KP-01787,2024-08-12,Maritime,M,30,Smartphone,non,5.2,fermé,1
+KP-01499,2025-02-17,Grand Lomé,F,43,basique,non,,actif,0
+KP-00457,2022-03-14,Maritime,M,35,smartphone,oui,,actif,0
+KP-01836,2024-07-01,MARITIME,M,26,smartphone,Non,4.0,fermé,1
+KP-00261,2025-10-09,Maritime,F,27,basique,non,2.0,actif,0
+KP-01841,05/05/2024,Maritime,F,69,basique,non,4.0,actif,1
+KP-00036,2025-01-23,Savanes,M,29,smartphone,non,1.8,fermé,1
+KP-00828,2022-12-26,Grand Lomé,F,32,basique,Non,0.8,actif,1
+KP-00310,2024-03-09,Grand Lomé,F,42,smartphone,oui,1.3,fermé,1
+KP-00277,18/09/2021,Maritime,M,46,basique,non,2.4,actif,0
+KP-00637,12/02/2022,Kara,M,22,basique,non,4.5,suspendu,1
+KP-00655,2023-10-04,Maritime,F,48,SMARTPHONE,oui,6.9,actif,0
+KP-00623,2024-07-23,Grand Lomé,F,34,smartphone,oui,1.4,actif,1
+KP-01860,2023-02-27,savanes,M,,smartphone,non,5.2,actif,0
+KP-00845,2021-12-28,Kara,M,58,basique,non,1.2,fermé,1
+KP-00394,2025-09-02,Savanes,M,50,smartphone,non,2.3,actif,0
+KP-01770,2021-08-19,Maritime,F,38,basique,non,2.6,actif,0
+KP-00108,2022-01-28,Grand Lomé,F,41,Smartphone,oui,0.6,actif,0
+KP-00350,2022-12-24,Grand Lomé,M,,smartphone,oui,0.8,actif,0
+KP-00525,28/03/2023,GRAND LOMÉ,F,26,basique,0,1.2,actif,0
+KP-00785,2024-01-17,Grand Lome,M,,smartphone,non,2.5,actif,0
+KP-00048,2022-05-21,Grand Lomé,M,38,basique,non,0.6,actif,0
+KP-00204,2021-06-20,Centrale,F,44,smartphone,non,6.1,actif,0
+KP-01581,2022-12-09,plateaux,F,26,smartphone,oui,3.1,actif,0
+KP-01656,01/10/2021,Savanes,M,35,smartphone,oui,2.4,actif,0
+KP-00022,24/08/2023,Plateaux,M,29,smartphone,non,5.0,suspendu,0
+KP-00403,2023-08-28,centrale,M,29,smartphone,non,2.9,actif,0
+KP-01108,2022-03-13,Grand Lomé,F,52,Smartphone,oui,1.2,actif,0
+KP-01155,2024/04/05,Grand Lomé,f,26,smartphone,non,0.5,suspendu,1
+KP-01440,2022-06-11,Grand Lomé,f,32,basique,non,2.4,actif,1
+KP-00609,2023-01-11,Maritime,m,32,basique,non,,actif,0
+KP-00990,2022-10-25,KARA,F,22,smartphone,oui,4.6,actif,0
+KP-01866,2023-05-08,Maritime,M,33,smartphone,non,1.9,actif,0
+KP-00742,16/09/2021,Grand Lome,M,43,smartphone,oui,1.7,actif,0
+KP-01722,2023-09-26,Centrale,F,24,smartphone,oui,3.7,actif,0
+KP-01311,21/08/2024,Grand Lomé,M,28,smartphone,oui,1.2,actif,0
+KP-01148,2023-08-15,Plateaux,F,21,smartphone,non,0.9,actif,1
+KP-00034,2023-06-19,GRAND LOMÉ,F,37,smartphone,oui,3.1,actif,0
+KP-00788,14/01/2022,Grand Lomé,M,44,smartphone,OUI,1.7,actif,0
+KP-01541,2024-04-18,Centrale,M,26,basique,non,3.1,suspendu,1
+KP-00924,2024-02-08,Savanes,Femme,28,basique,non,6.0,actif,0
+KP-01044,2024-10-13,Maritime,M,43,smartphone,non,2.9,fermé,1
+KP-01955,2021-12-20,Centrale,f,44,smartphone,oui,2.8,actif,0
+KP-01244,2023/10/11,grand lomé,M,48,smartphone,oui,2.1,actif,0
+KP-01916,2022-08-18,Maritime,M,27,basique,non,3.7,actif,0
+KP-00580,26/03/2022,Grand Lomé,M,26,smartphone,oui,0.9,actif,1
+KP-00482,26/01/2021,Plateaux,f,32,basique,non,4.4,actif,0
+KP-00932,2023/05/18,Maritime,M,28,basique,non,2.4,actif,0
+KP-00357,2022-08-11,Savanes,m,30,smartphone,non,1.5,actif,0
+KP-01686,25/11/2023,Plateaux,m,28,smartphone,oui,2.1,actif,0
+KP-01249,2024-04-28,Maritime,F,25,smartphone,non,1.3,actif,0
+KP-00760,17/04/2021,Grand Lomé,M,50,smartphone,non,0.7,suspendu,1
+KP-00093,2023/11/06,Maritime,M,36,smartphone,non,6.6,suspendu,0
+KP-01176,2023-10-09,Centrale,F,,téléphone simple,non,6.5,actif,0
+KP-01416,2021-01-25,Maritime,M,43,basique,non,4.4,actif,0
+KP-01342,2025/03/19,Kara,F,64,basique,0,7.1,actif,0
+KP-01473,2025/01/12,Kara,M,51,smartphone,non,5.1,actif,0
+KP-00804,2022/08/17,Kara,F,45,basique,non,3.8,actif,0
+KP-00746,2025/07/17,Savanes,M,43,basique,non,1.3,fermé,1
+KP-01547,2021-08-09,Savanes,F,33,basique,non,3.6,actif,1
+KP-00280,2025-04-22,Savanes,F,26,smartphone,non,5.5,actif,0
+KP-01608,07/12/2025,Savanes,M,37,basique,non,,actif,0
+KP-00765,2024-01-13,Kara,F,39,smartphone,oui,1.8,actif,0
+KP-00605,2024-03-31,Centrale,F,26,smartphone,non,3.1,actif,0
+KP-01548,2021-01-05,Plateaux,M,46,basique,non,4.6,fermé,1
+KP-01374,2021-09-25,Grand Lomé,F,23,smartphone,non,0.8,actif,0
+KP-01952,2025-09-17,Grand Lomé,F,30,smartphone,oui,0.9,actif,0
+KP-01399,2024-01-26,Grand Lome,M,36,smartphone,non,0.8,actif,0
+KP-00401,2022-12-10,Grand Lomé,F,41,basique,non,3.1,actif,0
+KP-01729,2024-04-21,Kara,F,20,basique,non,3.7,actif,0
+KP-00258,06/05/2024,Maritime,F,23,smartphone,oui,5.2,actif,0
+KP-00945,2021-01-09,Plateaux,M,23,Smartphone,oui,6.3,actif,0
+KP-01876,2024-12-13,Kara,M,46,smartphone,1,2.9,actif,0
+KP-01097,2022-02-23,Maritime,F,33,smartphone,oui,1.3,actif,0
+KP-01220,2023-12-11,Maritime,F,35,basique,Non,1.0,actif,0
+KP-01508,2025-09-20,Plateaux,F,22,Smartphone,oui,2.6,actif,1
+KP-01880,2023-08-18,Savanes,F,24,basique,non,7.8,fermé,1
+KP-01162,2023-02-18,Kara,M,26,smartphone,non,4.4,actif,0
+KP-00495,2021-05-05,Centrale,F,29,basique,non,3.4,actif,0
+KP-00773,2021-05-15,Grand Lomé,M,25,smartphone,oui,2.1,actif,0
+KP-00551,2021-03-31,Savanes,F,23,basique,non,2.0,actif,0
+KP-01487,2024-12-02,Maritime,M,37,smartphone,oui,2.8,actif,0
+KP-00202,13/07/2022,Grand Lomé,F,29,smartphone,oui,1.5,actif,0
+KP-00313,05/11/2024,Grand Lomé,F,22,smartphone,oui,0.5,actif,0
+KP-00291,2023-12-12,Grand Lomé,F,29,smartphone,oui,2.4,actif,0
+KP-01985,2022-08-16,Maritime,M,,smartphone,oui,6.8,actif,0
+KP-01214,2023-12-13,Maritime,M,57,smartphone,oui,6.4,actif,0
+KP-00764,2022-10-16,Plateaux,F,57,smartphone,oui,2.4,fermé,1
+KP-01137,2025-12-02,Grand Lomé,F,52,basique,non,1.2,fermé,1
+KP-00950,2025-10-31,Maritime,M,23,smartphone,non,15.9,fermé,1
+KP-00184,09/11/2024,Grand Lomé,M,28,smartphone,non,0.8,fermé,1
+KP-01177,15/10/2023,Plateaux,M,38,smartphone,non,8.4,actif,0
+KP-01849,2022-04-04,Kara,M,45,basique,non,3.5,actif,0
+KP-01350,2023-08-16,Central,F,32,smartphone,non,2.5,fermé,1
+KP-01728,2025-02-24,Grand Lomé,F,24,smartphone,non,2.4,actif,1
+KP-01069,2021-11-11,Kara,M,29,smartphone,non,2.2,fermé,1
+KP-01469,2025-11-19,Grand Lomé,M,45,smartphone,Non,3.4,actif,0
+KP-01812,11/11/2025,Plateaux,M,36,basique,non,1.2,actif,0
+KP-01031,2021-08-24,Maritime,M,24,téléphone simple,non,5.3,actif,0
+KP-00251,2021-03-04,Centrale,F,,smartphone,non,1.4,actif,0
+KP-00824,15/02/2024,Maritime,M,23,smartphone,oui,9.5,actif,0
+KP-01100,2022-12-12,Plateaux,F,25,SMARTPHONE,oui,4.9,actif,0
+KP-01537,07/02/2022,Grand Lomé,M,33,basique,non,2.4,actif,1
+KP-00941,2024-04-14,Grand Lomé,F,26,smartphone,oui,0.6,actif,0
+KP-00392,03/01/2021,Grand Lomé,M,22,basique,non,1.2,actif,0
+KP-01920,13/09/2025,Grand Lomé,F,47,smartphone,oui,1.3,actif,0
+KP-01457,2025-09-16,Centrale,Homme,28,smartphone,non,2.7,actif,0
+KP-01093,2022-06-18,Grand Lomé ,F,39,smartphone,oui,1.3,actif,0
+KP-01192,2023-12-30,Plateaux,M,27,smartphone,oui,3.4,actif,0
+KP-00905,2022-10-11,Savanes,F,28,basique,non,7.2,actif,0
+KP-00731,2023-11-05,Grand Lomé,F,22,smartphone,non,,actif,0
+KP-00555,2023-07-16,Grand Lomé ,M,64,smartphone,non,0.5,fermé,1
+KP-00367,2021/03/30,Grand Lomé,F,67,smartphone,non,1.0,actif,0
+KP-00346,2023-10-27,Maritime,F,,basique,non,2.9,actif,0
+KP-01609,2022-04-09,Maritime,F,,basique,non,6.5,actif,0
+KP-00536,2021-03-06,Maritime ,F,,smartphone,oui,1.2,fermé,1
+KP-01423,2024-03-26,Centrale,M,52,basique,non,5.4,actif,1
+KP-01210,2025-04-11,Maritime,F,62,smartphone,non,4.1,actif,0
+KP-01373,2023-12-19,Plateaux,M,31,smartphone,non,3.6,actif,0
+KP-01640,2024-05-18,Savanes,M,41,smartphone,non,3.4,actif,0
+KP-00920,2025-12-08,Centrale,M,41,basique,non,7.4,actif,0
+KP-00212,2025-06-07,Centrale,F,46,basique,non,25.0,suspendu,1
+KP-01604,2023/04/30,Grand Lomé,F,57,smartphone,non,2.1,suspendu,1
+KP-00503,2025/12/12,Plateaux,F,41,basique,non,3.4,actif,0
+KP-00538,2021-08-07,Maritime,M,21,basique,non,4.8,suspendu,0
+KP-01221,2021-01-22,Grand Lomé,M,25,smartphone,oui,2.0,actif,0
+KP-00176,2023-02-04,Kara,F,23,Smartphone,oui,6.2,actif,0
