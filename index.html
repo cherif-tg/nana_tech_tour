@@ -547,6 +547,7 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
 .df-main{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:20px;align-items:start;margin-bottom:34px}
 .df-side{position:sticky;top:16px;display:flex;flex-direction:column;gap:14px}
 .df-side .card{padding:16px}
+.df-score .small{color:#fff}
 .df-score{background:linear-gradient(135deg,var(--violet-d),var(--violet));color:#fff;border-radius:var(--radius);padding:18px}
 .df-pts{font-size:2.4rem;font-weight:800;line-height:1.1}.df-pts small{font-size:1rem;font-weight:500}
 .df-pbar{height:8px;border-radius:9px;background:rgba(255,255,255,.25);margin:8px 0 6px;overflow:hidden}.df-pbar i{display:block;height:100%;background:#fff;border-radius:9px;width:0;transition:width .5s}
@@ -606,6 +607,38 @@ textarea.sbcode:focus{outline:3px solid var(--lav3)}
 .df-rank input.df-jury{width:64px;border:1px solid var(--line);border-radius:8px;padding:5px 8px}
 .df-rank tr.top0 td:first-child b{color:#D9A200}.df-rank tr.top1 td:first-child b{color:#7D8494}.df-rank tr.top2 td:first-child b{color:#B36A2E}
 .df-rank tr.top0{background:#FFFBEF}
+/* Évaluation à la fin */
+.df-finish{width:100%;justify-content:center;margin-top:12px;background:#fff;color:var(--violet-d);border:0;font-weight:700}
+.df-finish:hover{background:var(--lav);color:var(--violet-dd)}
+.df-resetbtn{font-size:.8rem;padding:6px 10px}
+.df-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.df-saved{display:inline-flex;align-items:center;gap:6px;color:var(--ok)!important}
+.df-st{display:inline-flex;align-items:center;gap:5px;font-size:.8rem;font-weight:600}.df-st.done{color:var(--ok)}.df-st.part{color:var(--warn)}
+.df-card.ans{background:#F4FBF7;border-color:#BFE5D4}
+.df-card.full{background:var(--ok-bg)}.df-card.part{background:#FFF7E0}.df-card.zero{background:var(--err-bg)}
+.df-res{font-weight:700;font-size:.9rem}.df-res.full{color:var(--ok)}.df-res.part{color:var(--warn)}.df-res.zero{color:var(--err)}
+.df-dots i.on{background:var(--violet)}.df-dots i.half{background:var(--lav3)}
+.df-dots i.full{background:var(--ok)}.df-dots i.part{background:var(--amber)}.df-dots i.zero{background:var(--err)}
+.df-step.on .df-dots i:not(.on):not(.half):not(.full):not(.part):not(.zero){background:rgba(255,255,255,.35)}
+.df-panel .good{border-color:var(--ok)!important;background:var(--ok-bg)}
+.df-ans{color:var(--ok);font-weight:600;margin-left:4px}
+.df-hunt td.df-hc.miss{background:#FFF3DA;box-shadow:inset 0 0 0 2px var(--amber)}
+.df-hunt td.df-hc.mk{background:var(--ok-bg);box-shadow:inset 0 0 0 2px var(--ok)}
+.df-hunt td.df-hc.bad{background:var(--err-bg);box-shadow:inset 0 0 0 2px var(--err)}
+.df-panel:not(.df-final) .df-hunt td.df-hc.mk{background:#FFE9A8;box-shadow:inset 0 0 0 2px #D9A200}
+.df-hleg{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}.df-hleg span{padding:3px 10px;border-radius:8px}
+.df-hleg .mk{background:var(--ok-bg);box-shadow:inset 0 0 0 2px var(--ok)}.df-hleg .miss{background:#FFF3DA;box-shadow:inset 0 0 0 2px var(--amber)}.df-hleg .bad{background:var(--err-bg);box-shadow:inset 0 0 0 2px var(--err)}
+.df-crit,.df-seq{list-style:none}.df-crit li,.df-seq li.tok,.df-seq li.tko{display:flex;gap:6px;align-items:flex-start}
+.df-crit li.tok,.df-seq li.tok{color:var(--ok)}.df-crit li.tko,.df-seq li.tko{color:var(--err)}
+.df-verdict{margin:12px 0 0}
+.df-modal{position:fixed;inset:0;z-index:90;background:rgba(40,20,60,.45);display:grid;place-items:center;padding:16px}
+.df-modal[hidden]{display:none}
+.df-modal-b{background:#fff;border-radius:18px;padding:24px 26px;max-width:560px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,.25);max-height:90vh;overflow:auto}
+.df-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:8px 0 14px}.df-sum div{background:var(--lav);border-radius:12px;padding:10px;text-align:center}.df-sum b{font-size:1.6rem;color:var(--violet-d);display:block;line-height:1.1}.df-sum small{font-size:.75rem;color:var(--muted)}
+.df-pbar2{height:10px;border-radius:9px;background:var(--lav);overflow:hidden}.df-pbar2 i{display:block;height:100%;background:var(--violet-d);transition:width .3s}
+.df-bil-top{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.df-bil-top small{display:block;font-size:.75rem;color:var(--muted)}.df-bil-top b{font-size:1.4rem;color:var(--violet-d)}
+.df-btab td.df-bc{text-align:center}.df-btab td.df-bc small{color:var(--muted)}
+.df-btab td.full{background:var(--ok-bg);color:var(--ok)}.df-btab td.part{background:#FFF7E0;color:var(--warn)}.df-btab td.zero{background:var(--err-bg);color:var(--err)}
 /* Classement en direct */
 .df-live-h{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:12px}
 .df-rank tr.me{background:var(--lav)!important;box-shadow:inset 4px 0 0 var(--violet-d)}
@@ -630,6 +663,8 @@ body.sb-hidden .content{padding-top:64px}
   .dash .ctrl{position:static;max-height:none}
 }
 @media (max-width:900px){
+  .df-bil-top{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .df-nav .df-saved{order:-1;width:100%}
   .df-proj{padding:16px}.df-big .vtable{font-size:.95rem}.df-proj-h b{font-size:1.1rem}
   body.sb-hidden .sidebar{margin-left:0}
   body.sb-hidden .sb-show,.sb-show{display:none}
@@ -2045,7 +2080,8 @@ window.DEFI_API = 'https://script.google.com/macros/s/AKfycbw8Ws-ObIXgS1yVVsRzB6
         <div class="field"><label for="dfName">Ton prénom et ton nom</label><input id="dfName" placeholder="Ex. : Ama Kossi" autocomplete="off"></div>
         <div class="field"><label for="dfCity">Ta ville</label><select id="dfCity"><option value="">Choisir…</option><option>Lomé</option><option>Tsévié</option><option>Atakpamé</option><option>Kpalimé</option><option>Sokodé</option><option>Kara</option><option>Dapaong</option><option>Autre</option></select></div>
         <div class="field"><label for="dfSess">Code de la session (donné par ta formatrice)</label><input id="dfSess" placeholder="Ex. : KARA" autocomplete="off" style="text-transform:uppercase"></div>
-        <p class="small muted mb0">Ta progression reste dans ce navigateur. Garde le même ordinateur ou téléphone pendant tout le défi.</p>
+        <p class="small muted">Tes réponses sont enregistrées dans ce navigateur au fur et à mesure. Garde le même ordinateur ou téléphone pendant tout le défi.</p>
+        <button class="btn ghost df-resetbtn" id="dfReset"><svg class="icon sm" aria-hidden="true"><use href="#i-refresh"/></svg> Nouvelle participante sur cet appareil</button>
       </div>
       <div class="card df-rules">
         <h4><svg class="icon " aria-hidden="true"><use href="#i-flag"/></svg> La règle du jeu</h4>
@@ -2056,8 +2092,9 @@ window.DEFI_API = 'https://script.google.com/macros/s/AKfycbw8Ws-ObIXgS1yVVsRzB6
         </div>
         <ul class="ul-s small mt1">
           <li>À chaque étape, <b>tu choisis ton niveau</b>. Tu peux en faire plusieurs : les points s'additionnent.</li>
+          <li>Réponds à ton rythme et <b>passe librement d'un défi à l'autre</b> : tes réponses sont enregistrées au fur et à mesure.</li>
+          <li><b>Tout est évalué à la fin</b>, quand tu cliques sur « Terminer et faire évaluer ». Une réponse en partie juste rapporte une partie des points.</li>
           <li><b>Un tip</b> est disponible par défi. Il aide beaucoup mais retire <b>25 %</b> des points du défi.</li>
-          <li>Chaque vérification ratée retire <b>10 %</b>. Un défi réussi rapporte toujours au moins 30 % de ses points.</li>
           <li>À la fin, tu présentes <b>un défi de ton choix</b> devant le groupe : le jury ajoute jusqu'à <b>100 points</b>.</li>
         </ul>
       </div>
@@ -2092,14 +2129,20 @@ window.DEFI_API = 'https://script.google.com/macros/s/AKfycbw8Ws-ObIXgS1yVVsRzB6
     </div>
     <aside class="df-side">
       <div class="df-score">
-        <div class="small" style="opacity:.9">Ton score</div>
-        <div class="df-pts"><span id="dfPts">0</span><small> pts</small></div>
+        <div class="small" style="opacity:.9" id="dfScoreLbl">Défis répondus</div>
+        <div class="df-pts"><span id="dfPts">0</span><small id="dfPtsU"> / 21</small></div>
         <div class="df-pbar"><i id="dfPbar"></i></div>
-        <div class="small" id="dfDone" style="opacity:.9">0 défi réussi sur 21</div>
+        <div class="small" id="dfDone" style="opacity:.9">Ton score sera calculé à la fin.</div>
+        <button class="btn df-finish" id="dfFinish"><svg class="icon sm" aria-hidden="true"><use href="#i-flag"/></svg> Terminer et faire évaluer</button>
       </div>
       <div class="card df-badges"><h4><svg class="icon " aria-hidden="true"><use href="#i-trophy"/></svg> Badges</h4><div id="dfBadges"></div></div>
       <div class="card"><h4><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg> Chrono</h4><div class="cs-time" id="dfTime" style="font-size:1.6rem">00:00</div><div class="btns"><button class="btn" id="dfTStart">Démarrer</button><button class="btn ghost" id="dfTReset" aria-label="Remettre à zéro"><svg class="icon sm" aria-hidden="true"><use href="#i-refresh"/></svg></button></div></div>
     </aside>
+  </div>
+
+  <div class="block" id="dfBilanBox" hidden>
+    <h3><svg class="icon " aria-hidden="true"><use href="#i-trophy"/></svg> Ton bilan</h3>
+    <div id="dfBilan"></div>
   </div>
 
   <div class="block" id="dfPres">
@@ -2111,7 +2154,7 @@ window.DEFI_API = 'https://script.google.com/macros/s/AKfycbw8Ws-ObIXgS1yVVsRzB6
         <div class="field"><label for="dfPick">Le défi que je présente</label><select id="dfPick"><option value="">Réussis d'abord un défi…</option></select></div>
         <div class="field"><label for="dfLearn">Ce que j'ai appris ou ce qui m'a surprise</label><textarea id="dfLearn" class="df-ta" rows="3" placeholder="Ex. : la radio fait vendre plus de 100 kg de plus par semaine, mais la pluie fait chuter les ventes."></textarea></div>
         <div id="dfSheet" class="df-sheet"></div>
-        <div class="btns mt1"><button class="btn primary" id="dfSubmit"><svg class="icon sm" aria-hidden="true"><use href="#i-send"/></svg> Soumettre mes résultats</button><button class="btn" id="dfCopySheet"><svg class="icon sm" aria-hidden="true"><use href="#i-copy"/></svg> Copier ma fiche</button><button class="btn ghost" id="dfCode"><svg class="icon sm" aria-hidden="true"><use href="#i-key"/></svg> Code hors ligne</button></div>
+        <div class="btns mt1"><button class="btn primary" id="dfSubmit"><svg class="icon sm" aria-hidden="true"><use href="#i-send"/></svg> Envoyer au classement</button><button class="btn" id="dfCopySheet"><svg class="icon sm" aria-hidden="true"><use href="#i-copy"/></svg> Copier ma fiche</button><button class="btn ghost" id="dfCode"><svg class="icon sm" aria-hidden="true"><use href="#i-key"/></svg> Code hors ligne</button></div>
         <div id="dfSubOut"></div>
         <div id="dfCodeOut"></div>
       </div>
@@ -2155,6 +2198,7 @@ window.DEFI_API = 'https://script.google.com/macros/s/AKfycbw8Ws-ObIXgS1yVVsRzB6
     <div class="dlbox"><svg class="icon " aria-hidden="true"><use href="#i-download"/></svg><div><b>Pour continuer chez soi</b><p class="small mb0">Les deux fichiers bruts du défi, à charger dans Google Colab pour refaire les défis Or à ton rythme.</p><div class="dllinks"><a href="donnees/karite.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> karite.csv</a><a href="donnees/meteo.csv" download><svg class="icon sm" aria-hidden="true"><use href="#i-file"/></svg> meteo.csv</a></div></div></div>
   </div>
 
+  <div class="df-modal" id="dfModal" hidden><div class="df-modal-b" role="dialog" aria-modal="true" aria-labelledby="dfModalT"><h3 id="dfModalT">Terminer et faire évaluer ?</h3><div id="dfModalTxt"></div><div class="btns mt1" id="dfModalBtns"><button class="btn" id="dfModalNo">Continuer à répondre</button><button class="btn primary" id="dfModalYes"><svg class="icon sm" aria-hidden="true"><use href="#i-check"/></svg> Oui, évaluer mes réponses</button></div></div></div>
   <div class="df-proj" id="dfProj" hidden><div class="df-proj-h"><img alt="Nana Tech Tour"><div><b>Le Grand Défi · Classement en direct</b><span id="dfProjInfo"></span></div><button class="btn" id="dfProjClose"><svg class="icon sm" aria-hidden="true"><use href="#i-x"/></svg> Fermer</button></div><div id="dfProjBoard"></div></div>
   <div class="mnav"><button class="btn" data-go="m13"><svg class="icon " aria-hidden="true"><use href="#i-arrowl"/></svg> Étude de cas</button><button class="btn donebtn" data-done="m14"><svg class="icon " aria-hidden="true"><use href="#i-check"/></svg> J'ai terminé ce module</button><button class="btn primary" data-go="m9">Bilan et quiz final <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
 </section>
@@ -3753,6 +3797,7 @@ const KK={"raw":{"client_id":["KP-00197","KP-01557","KP-00573","KP-01717","KP-00
 const DF={"karite":"cooperative,semaine,prix_kg,radio,jour_marche,ventes_kg\nBASSAR,2,2150,non,1,425\nKara,12,1800,non,0,443\nBassar,18,2150,non,1,289\nMango,15,1850,non,1,349\nKara,13,2300,non,1,364\nBassar,11,2100,non,1,456\nNiamtougou,22,2150,non,1,254\nKara,6,2100,oui,0,502\nDapaong,9,1850,NON,0,455\nBassar,24,2450,non,0,142\nSokodé,1,2200,oui,1,482\nKara,19,2300,non,0,283\nKara,15,1850,non,0,356\nDapaong,12,2100,oui,1,558\nSokodé,6,2200,non,0,336\nKara,3,1800,non,0,518\nBassar,6,2150,Oui,0,428\nniamtougou,17,2000,non,0,309\nBassar,3,2100,non,1,467\nMango,2,2250,oui,1,352\nNiamtougou,18,2050,NON,0,193\nBassar,1,1950,non,0,346\nSokodé,13,2200,oui,0,472\nKara,20,1800,non,0,351\nSokodé,14,1800,oui,1,595\nKara,17,1750,oui,0,512\nKara,21,1400,oui,0,537\nMango,10,2200,non,0,253\nBassar,12,2150,non,0,287\nMango,18,1850,non,1,331\nSokodé,12,1800,non,0,390\nKara,2,2050,non,1,494\nDapaong,19,2000,non,0,366\nNiamtougou,21,,non,1,382\nMANGO,19,1950,non,1,350\nMango,6,2200,non,0,9999\nDapaong,17,2000,oui,1,543\nMango,12,,non,1,481\nKara,8,1700,non,0,499\nKara,11,1800,non,1,447\nSokodé,11,1600,non,0,492\nKara,14,2600,oui,1,410\nKara,16,1650,non,0,470\nNiamtougou,14,2350,non,0,275\nDapaong,7,1850,oui,0,561\nMango,18,1850,non,1,331\nBassar,4,1950,non,0,361\nSokodé,2,1850,non,1,476\nMango,21,1750,oui,0,385\nSokode,15,1 850,non,1,398\nMango,11,,non,1,476\nBassar,20,1800,non,1,436\nNiamtougou,13,1900,non,1,422\nMango,17,1800,non,0,326\nDapaong,22,2100,non,1,411\nKara,7,2100,non,1,493\nMango,24,1800,non,0,325\nBassar,16,2350,non,0,184\nNiamtougou,16,2150,non,0,231\nMango,16,1850,non,1,370\nDapaong ,3,2100,oui,0,530\nSokodé,16,2300,oui,0,323\nDapaong,20,2000,oui,0,509\nDapaong,15,2050,non,1,399\nDapaong,13,2200,oui,1,503\nKara,10,1950,oui,1,536\nSokodé,21,2050,non,1,345\nSokodé,6,2200,non,0,336\nBassar,8,1950,oui,0,488\nDapaong,6,1850,oui,0,650\nDapaong ,14,2150,non,0,431\nKara,5,2100,non,1,438\nSokodé,5,2 400,non,1,349\nNiamtougou,7,1900,oui,1,538\nMango,7,1950,non,0,363\nDapaong,1,1750,oui,0,615\nBassar,14,2100,oui,1,555\nSokodé,4,2050,oui,1,562\nNiamtougou,4,1800,non,0,459\nMango,4,1750,non,1,453\nBassar,13,2100,non,1,372\nMango,13,1950,non,0,333\nNiamtougou,6,1700,oui,1,535\nSokodé,23,1900,non,0,284\nDapaong,11,2050,oui,1,567\nMango,5,2250,non,0,311\nNiamtougou,24,2300,oui,1,364\nNiamtougou,23,1850,oui,0,371\nSokodé,9,2300,non,1,353\nMango,1,2300,non,1,329\nDapaong,4,2100,oui,1,537\nDapaong,21,2000,non,1,431\nNiamtougou,15,2050,oui,0,312\nNiamtougou,20,2100,oui,1,431\nKara,23,2250,non,0,230\nSokodé,19,1750,Oui,0,497\nKara,24,1750,non,1,437\nDapaong,5,2100,non,1,495\nNiamtougou,1,2200,non,0,291\nNiamtougou,12,2100,non,0,353\nDapaong,2,2200,non,1,480\nDapaong,18,2000,oui,1,442\nDapaong,10,1950,non,0,9999\nKara,18,1950,non,0,283\nSokodé,24,2250,non,0,261\nSokode,17,,non,0,381\nDapaong,24,2250,oui,0,386\nMango,3,1750,non,1,513\nDapaong,8,2150,non,1,465\nKara,4,1950,oui,1,607\nBassar,5,1700,non,0,449\nSokodé,20,2050,non,1,342\nMango,23,2000,non,0,275\nBassar,10,,non,0,309\nBASSAR,22,2000,non,1,327\nBassar,19,2000,oui,1,427\nMango,20,1950,non,1,270\nBassar,17,2300,non,0,228\nBassar,9,1850,oui,0,489\nKara,4,1950,oui,1,607\nSokodé,22,1700,non,0,361\nSokodé,8,2000,oui,0,453\nNiamtougou,2,2300,oui,1,448\nKara,9,1900,NON,1,492\nBassar,7,1750,non,0,432\nMango,22,2 050,non,1,302\nBASSAR,23,1800,non,0,328\nNiamtougou,19,1650,oui,1,555\nNiamtougou,9,2250,non,0,239\nKara,22,2300,non,1,348\nKara,1,2250,non,1,462\nNiamtougou,5,2100,non,1,399\nSokodé,7,1900,non,0,385\nBassar,15,2200,oui,1,324\nBassar,21,2150,non,1,333\nBassar,16,2350,non,0,184\nNiamtougou,10,2000,non,0,305\nNiamtougou,8,1600,non,0,469\nDapaong,23,1750,non,0,420\nMango,14,2000,non,0,397\nMango,8,2100,non,0,340\nNiamtougou,11,2150,non,0,289\nSokode,18,2100,oui,0,349\nNiamtougou,3,2150,oui,1,430\nDapaong,16,1900,oui,1,612\nMango,9,1850,oui,0,408\nSokodé,10,1900,non,0,379\nSokodé,3,2200,non,0,381\n","meteo":"semaine,pluie_mm\n1,0\n2,2\n3,0\n4,0\n5,0\n6,2\n7,13\n8,0\n9,19\n10,26\n11,5\n12,9\n13,23\n14,1\n15,62\n16,58\n17,36\n18,70\n19,58\n20,55\n21,61\n22,52\n23,56\n24,58\n","exp":{"EXPECTED_CLEAN":142,"EXPECTED":{"meilleure":"Dapaong","effet_radio":112.28865979381442,"corr":-0.43215841730535537,"r2":0.8153029245824517}},"orc":[{"k":"comprendre","titre":"Charger et décrire les données","consigne":"Charge le fichier <code>karite.csv</code> dans une variable <code>df</code>. Calcule ensuite : <code>nb_lignes</code> (le nombre de lignes), <code>nb_colonnes</code>, et <code>cible</code> : le nom de la colonne qu'on veut prévoir (une chaîne de caractères).","start":"import pandas as pd\nimport numpy as np\n\n# 1. Charger le fichier\ndf = ...\n\n# 2. Décrire\nnb_lignes = ...\nnb_colonnes = ...\ncible = ...   # le nom de la colonne à prévoir\n\nprint(df.head())","sol":"import pandas as pd\nimport numpy as np\ndf = pd.read_csv(\"karite.csv\")\nnb_lignes, nb_colonnes = df.shape\ncible = \"ventes_kg\"\nprint(df.head())","tests":[["La variable df est un DataFrame","isinstance(df, pd.DataFrame)"],["nb_lignes est correct","nb_lignes == len(pd.read_csv('karite.csv'))"],["nb_colonnes est correct","nb_colonnes == pd.read_csv('karite.csv').shape[1]"],["La cible est la bonne colonne","cible == 'ventes_kg'"]],"tip":"<code>pd.read_csv(\"karite.csv\")</code> charge le fichier. <code>df.shape</code> renvoie (lignes, colonnes) : on peut écrire <code>nb_lignes, nb_colonnes = df.shape</code>. La cible est la quantité vendue."},{"k":"collecter","titre":"Relier les ventes et la météo","consigne":"La pluie est dans un autre fichier, <code>meteo.csv</code> (colonnes <code>semaine</code>, <code>pluie_mm</code>). Crée <code>df_complet</code> : les ventes de <code>karite.csv</code> avec une colonne <code>pluie_mm</code> en plus, sans perdre aucune ligne de ventes.","start":"import pandas as pd\nimport numpy as np\n\nventes = pd.read_csv(\"karite.csv\")\nmeteo = pd.read_csv(\"meteo.csv\")\n\n# Relier les deux tables par la bonne colonne\ndf_complet = ...\n\nprint(df_complet.shape)","sol":"import pandas as pd\nimport numpy as np\nventes = pd.read_csv(\"karite.csv\")\nmeteo = pd.read_csv(\"meteo.csv\")\ndf_complet = ventes.merge(meteo, on=\"semaine\", how=\"left\")\nprint(df_complet.shape)","tests":[["df_complet est un DataFrame","isinstance(df_complet, pd.DataFrame)"],["Aucune ligne de ventes perdue","len(df_complet) == len(pd.read_csv('karite.csv'))"],["La colonne pluie_mm est présente","'pluie_mm' in df_complet.columns"],["Chaque vente a sa pluie","df_complet['pluie_mm'].notna().all()"]],"tip":"Les deux tables ont en commun la colonne <code>semaine</code>. Utilise <code>ventes.merge(meteo, on=\"semaine\", how=\"left\")</code> : <i>left</i> garde toutes les lignes de ventes."},{"k":"nettoyer","titre":"Nettoyer le fichier des ventes","consigne":"Produis <code>df_propre</code> : sans doublons ; noms de coopératives harmonisés (exactement 6 : Kara, Bassar, Niamtougou, Dapaong, Mango, Sokodé) ; <code>prix_kg</code> numérique, sans case vide (remplis avec la médiane) ; <code>radio</code> en minuscules (oui/non) ; et sans les ventes impossibles de 9999 kg.","start":"import pandas as pd\nimport numpy as np\n\ndf = pd.read_csv(\"karite.csv\")\n\n# 1. Doublons\n\n# 2. Noms des coopératives (attention aux espaces, majuscules et accents)\n\n# 3. Prix : texte -> nombre, puis cases vides\n\n# 4. Radio en minuscules\n\n# 5. Ventes impossibles\n\ndf_propre = df\nprint(df_propre[\"cooperative\"].value_counts())","sol":"import pandas as pd\nimport numpy as np\ndf = pd.read_csv(\"karite.csv\").drop_duplicates()\ndf[\"cooperative\"] = df[\"cooperative\"].str.strip().str.title().replace({\"Sokode\": \"Sokodé\"})\ndf[\"prix_kg\"] = pd.to_numeric(df[\"prix_kg\"].astype(str).str.replace(\" \", \"\"), errors=\"coerce\")\ndf[\"prix_kg\"] = df[\"prix_kg\"].fillna(df[\"prix_kg\"].median())\ndf[\"radio\"] = df[\"radio\"].str.lower()\ndf = df[df[\"ventes_kg\"] < 2000]\ndf_propre = df","tests":[["Plus aucun doublon","not df_propre.duplicated().any()"],["Exactement les 6 coopératives","sorted(df_propre['cooperative'].unique()) == sorted(['Kara','Bassar','Niamtougou','Dapaong','Mango','Sokodé'])"],["prix_kg est numérique","pd.api.types.is_numeric_dtype(df_propre['prix_kg'])"],["Aucun prix vide","df_propre['prix_kg'].notna().all()"],["radio vaut seulement oui ou non","set(df_propre['radio']) == {'oui','non'}"],["Plus de vente impossible","df_propre['ventes_kg'].max() < 2000"],["Les vraies données sont gardées","len(df_propre) == EXPECTED_CLEAN"]],"tip":"Dans l'ordre : <code>drop_duplicates()</code> ; <code>.str.strip().str.title()</code> puis <code>.replace({\"Sokode\": \"Sokodé\"})</code> ; pour le prix, <code>.astype(str).str.replace(\" \", \"\")</code> puis <code>pd.to_numeric(..., errors=\"coerce\")</code> et <code>fillna(median)</code> ; <code>.str.lower()</code> ; enfin garder <code>df[df[\"ventes_kg\"] &lt; 2000]</code>."},{"k":"analyser","titre":"Trouver ce qui fait vendre","consigne":"À partir des données propres (déjà préparées dans <code>df</code>, avec la pluie), calcule : <code>meilleure</code>, le nom de la coopérative qui a la plus grande vente moyenne par semaine ; <code>effet_radio</code>, de combien de kg la vente moyenne augmente les semaines avec publicité radio ; <code>correlation_pluie</code>, la corrélation entre <code>pluie_mm</code> et <code>ventes_kg</code>.","start":"import pandas as pd\nimport numpy as np\n\ndf = donnees_propres()   # déjà nettoyées et reliées à la météo\n\nmeilleure = ...\neffet_radio = ...\ncorrelation_pluie = ...\n\nprint(meilleure, round(effet_radio), round(correlation_pluie, 2))","sol":"import pandas as pd\nimport numpy as np\ndf = donnees_propres()\nmoy = df.groupby(\"cooperative\")[\"ventes_kg\"].mean()\nmeilleure = moy.idxmax()\nr = df.groupby(\"radio\")[\"ventes_kg\"].mean()\neffet_radio = r[\"oui\"] - r[\"non\"]\ncorrelation_pluie = df[\"pluie_mm\"].corr(df[\"ventes_kg\"])","tests":[["La meilleure coopérative est trouvée","meilleure == EXPECTED['meilleure']"],["L'effet de la radio est juste (à 1 kg près)","abs(effet_radio - EXPECTED['effet_radio']) < 1"],["La corrélation est juste","abs(correlation_pluie - EXPECTED['corr']) < 0.01"],["La corrélation est négative : la pluie fait baisser les ventes","correlation_pluie < 0"]],"tip":"<code>df.groupby(\"cooperative\")[\"ventes_kg\"].mean().idxmax()</code> donne le nom du maximum. Pour la radio, même chose groupé par <code>radio</code>, puis la différence oui moins non. <code>df[\"pluie_mm\"].corr(df[\"ventes_kg\"])</code> calcule la corrélation."},{"k":"visualiser","titre":"Le graphique pour l'assemblée générale","consigne":"Dessine un graphique <b>en barres</b> de la vente moyenne par coopérative (6 barres), avec un <b>titre qui donne le message</b> et une étiquette sur l'axe vertical. Le graphique s'affichera sous ton code.","start":"import pandas as pd\nimport numpy as np\nimport matplotlib.pyplot as plt\n\ndf = donnees_propres()\n\nmoyennes = ...\n\n# Dessine les barres, puis ajoute un titre et l'étiquette de l'axe vertical\n\nplt.show()","sol":"import pandas as pd\nimport numpy as np\nimport matplotlib.pyplot as plt\ndf = donnees_propres()\nmoyennes = df.groupby(\"cooperative\")[\"ventes_kg\"].mean().sort_values(ascending=False)\nmoyennes.plot(kind=\"bar\", color=\"#8E2BC4\")\nplt.title(\"Dapaong et Kara vendent le plus de karité\")\nplt.ylabel(\"Ventes moyennes (kg par semaine)\")\nplt.show()","tests":[["Un graphique a été dessiné","__ax is not None"],["Il contient 6 barres","__ax is not None and len(__ax.patches) == 6"],["Il a un titre","__ax is not None and len(__ax.get_title()) > 0"],["Le titre fait au moins 4 mots (un message, pas juste un sujet)","__ax is not None and len(__ax.get_title().split()) >= 4"],["L'axe vertical a une étiquette","__ax is not None and len(__ax.get_ylabel()) > 0"]],"tip":"<code>moyennes = df.groupby(\"cooperative\")[\"ventes_kg\"].mean()</code>, puis <code>moyennes.plot(kind=\"bar\")</code>, <code>plt.title(\"…\")</code> et <code>plt.ylabel(\"…\")</code>. Un bon titre dit ce qu'il faut retenir."},{"k":"modeliser","titre":"Prévoir les ventes de la semaine","consigne":"Entraîne une <code>LinearRegression</code> qui prévoit <code>ventes_kg</code> à partir de <code>prix_kg</code>, <code>radio_oui</code> (1 si radio), <code>jour_marche</code> et <code>pluie_mm</code>. Sépare 20 % des données pour le test (<code>random_state=42</code>). Stocke le modèle dans <code>model</code> et son score R² sur le test dans <code>score</code>. Objectif : un score d'au moins 0,5.","start":"import pandas as pd\nimport numpy as np\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.linear_model import LinearRegression\n\ndf = donnees_propres()\ndf[\"radio_oui\"] = (df[\"radio\"] == \"oui\").astype(int)\n\nX = ...\ny = ...\n\n# Séparer, entraîner, tester\n\nscore = ...\nprint(\"Score R² :\", round(score, 2))","sol":"import pandas as pd\nimport numpy as np\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.linear_model import LinearRegression\ndf = donnees_propres()\ndf[\"radio_oui\"] = (df[\"radio\"] == \"oui\").astype(int)\nX = df[[\"prix_kg\", \"radio_oui\", \"jour_marche\", \"pluie_mm\"]]\ny = df[\"ventes_kg\"]\nX_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)\nmodel = LinearRegression().fit(X_train, y_train)\nscore = model.score(X_test, y_test)\nprint(\"Score R² :\", round(score, 2))","tests":[["Le modèle est une régression linéaire entraînée","hasattr(model, 'coef_')"],["Il utilise les 4 variables demandées","getattr(model, 'n_features_in_', 0) == 4"],["Le score est calculé","isinstance(score, float)"],["Le score est calculé sur le test (pas sur l'entraînement)","abs(score - EXPECTED['r2']) < 0.02"],["Objectif atteint : R² ≥ 0,5","score >= 0.5"]],"tip":"<code>X = df[[\"prix_kg\", \"radio_oui\", \"jour_marche\", \"pluie_mm\"]]</code>, <code>y = df[\"ventes_kg\"]</code>, puis <code>train_test_split(X, y, test_size=0.2, random_state=42)</code>, <code>model = LinearRegression().fit(X_train, y_train)</code> et <code>score = model.score(X_test, y_test)</code>."},{"k":"deployer","titre":"Une fonction prête pour l'application","consigne":"L'application des coopératives appellera ta fonction <code>predire(prix_kg, radio, jour_marche, pluie_mm)</code>. Elle doit renvoyer la vente prévue en kg (un <b>entier</b>), et <b>refuser</b> les entrées absurdes : lever une <code>ValueError</code> si le prix est négatif ou nul, ou si <code>radio</code> n'est pas « oui » ou « non ». Le modèle entraîné est fourni dans <code>model</code>.","start":"import pandas as pd\nimport numpy as np\nmodel = modele_entraine()   # LinearRegression sur prix_kg, radio_oui, jour_marche, pluie_mm\n\ndef predire(prix_kg, radio, jour_marche, pluie_mm):\n    # 1. Vérifier les entrées\n\n    # 2. Préparer une ligne de données avec les mêmes colonnes que pour l'entraînement\n\n    # 3. Prédire et renvoyer un entier\n    ...\n\nprint(predire(2000, \"oui\", 1, 10))","sol":"import pandas as pd\nimport numpy as np\nmodel = modele_entraine()\ndef predire(prix_kg, radio, jour_marche, pluie_mm):\n    if prix_kg <= 0:\n        raise ValueError(\"Le prix doit être positif\")\n    if radio not in (\"oui\", \"non\"):\n        raise ValueError(\"radio doit valoir oui ou non\")\n    x = pd.DataFrame([{\"prix_kg\": prix_kg, \"radio_oui\": int(radio == \"oui\"), \"jour_marche\": jour_marche, \"pluie_mm\": pluie_mm}])\n    return int(round(model.predict(x)[0]))\nprint(predire(2000, \"oui\", 1, 10))","tests":[["predire renvoie un entier","isinstance(predire(2000, 'oui', 1, 10), int)"],["La prévision est réaliste","200 < predire(2000, 'oui', 1, 10) < 900"],["La radio augmente la prévision","predire(2000, 'oui', 1, 10) > predire(2000, 'non', 1, 10)"],["Un prix négatif est refusé","__raises(lambda: predire(-5, 'oui', 1, 10))"],["Une valeur de radio inconnue est refusée","__raises(lambda: predire(2000, 'peut-être', 1, 10))"]],"tip":"Commence par <code>if prix_kg &lt;= 0: raise ValueError(\"…\")</code>. Crée ensuite <code>pd.DataFrame([{\"prix_kg\": prix_kg, \"radio_oui\": int(radio == \"oui\"), \"jour_marche\": jour_marche, \"pluie_mm\": pluie_mm}])</code> et renvoie <code>int(round(model.predict(x)[0]))</code>."}],"helpers":"\nimport pandas as pd\ndef donnees_propres():\n    df = pd.read_csv(\"karite.csv\").drop_duplicates()\n    df[\"cooperative\"] = df[\"cooperative\"].str.strip().str.title().replace({\"Sokode\": \"Sokodé\"})\n    df[\"prix_kg\"] = pd.to_numeric(df[\"prix_kg\"].astype(str).str.replace(\" \", \"\"), errors=\"coerce\")\n    df[\"prix_kg\"] = df[\"prix_kg\"].fillna(df[\"prix_kg\"].median())\n    df[\"radio\"] = df[\"radio\"].str.lower()\n    df = df[df[\"ventes_kg\"] < 2000]\n    return df.merge(pd.read_csv(\"meteo.csv\"), on=\"semaine\", how=\"left\").reset_index(drop=True)\ndef modele_entraine():\n    from sklearn.linear_model import LinearRegression\n    df = donnees_propres()\n    df[\"radio_oui\"] = (df[\"radio\"] == \"oui\").astype(int)\n    return LinearRegression().fit(df[[\"prix_kg\", \"radio_oui\", \"jour_marche\", \"pluie_mm\"]], df[\"ventes_kg\"])\ndef __raises(f):\n    try:\n        f()\n    except ValueError:\n        return True\n    except Exception:\n        return False\n    return False\n","harness":"\nimport sys, io, json, base64, traceback\ndef __run_defi(code, tests, helpers, expected):\n    res = {\"stdout\": \"\", \"error\": None, \"tests\": [], \"img\": None}\n    ns = {\"__name__\": \"__main__\"}\n    try:\n        import matplotlib\n        matplotlib.use(\"Agg\")\n        import matplotlib.pyplot as plt\n        plt.close(\"all\")\n        plt.show = lambda *a, **k: None\n    except Exception:\n        plt = None\n    exec(helpers, ns)\n    ns.update(expected)\n    buf = io.StringIO(); old = sys.stdout; sys.stdout = buf\n    try:\n        exec(compile(code, \"<ton code>\", \"exec\"), ns)\n    except Exception as e:\n        tb = traceback.format_exception(type(e), e, e.__traceback__)\n        keep = [l for l in tb[1:] if l.startswith('  File \"<ton code>\"')]\n        res[\"error\"] = (keep[-1] if keep else '') + tb[-1]\n    finally:\n        sys.stdout = old\n    res[\"stdout\"] = buf.getvalue()[-3000:]\n    ns[\"__ax\"] = None\n    if plt is not None and plt.get_fignums():\n        fig = plt.gcf(); ns[\"__ax\"] = fig.axes[0] if fig.axes else None\n        b = io.BytesIO(); fig.savefig(b, format=\"png\", dpi=90, bbox_inches=\"tight\")\n        res[\"img\"] = base64.b64encode(b.getvalue()).decode()\n    for label, expr in tests:\n        try:\n            ok = bool(eval(expr, ns))\n            res[\"tests\"].append([label, ok, None])\n        except Exception as e:\n            res[\"tests\"].append([label, False, type(e).__name__ + \": \" + str(e)[:160]])\n    if plt is not None:\n        plt.close(\"all\")\n    return json.dumps(res)\n","hunt":{"cols":["cooperative","semaine","prix_kg","radio","jour_marche","ventes_kg"],"rows":[["Kara","12","1800","non","0","443"],["Dapaong ","3","2100","oui","0","530"],["Bassar","18","2150","non","1","289"],["Mango","18","1850","non","1","331"],["Niamtougou","21","","non","1","382"],["Mango","15","1850","non","1","349"],["Sokodé","5","2 400","non","1","349"],["Dapaong","9","1850","NON","0","455"],["Mango","18","1850","non","1","331"],["Kara","13","2300","non","1","364"],["Mango","6","2200","non","0","9999"],["Sokode","18","2100","oui","0","349"]],"errs":{"1,0":"« kara » ou « Dapaong » mal écrit (espace, minuscule) : une même coopérative comptée deux fois.","4,2":"Prix manquant : la case est vide.","6,2":"Prix écrit comme du texte (« 2 300 » avec une espace) : impossible de calculer avec.","7,3":"Radio écrite « Oui » ou « NON » : deux écritures pour la même réponse.","10,5":"9 999 kg vendus en une semaine : impossible, erreur de saisie.","11,0":"« Sokode » sans accent : sera comptée à part de « Sokodé ».","8,*":"Doublon : cette ligne est exactement la même que la ligne 4."}},"clean":{"coop":["Bassar","Kara","Bassar","Mango","Kara","Bassar","Niamtougou","Kara","Dapaong","Bassar","Sokodé","Kara","Kara","Dapaong","Sokodé","Kara","Bassar","Niamtougou","Bassar","Mango","Niamtougou","Bassar","Sokodé","Kara","Sokodé","Kara","Kara","Mango","Bassar","Mango","Sokodé","Kara","Dapaong","Niamtougou","Mango","Dapaong","Mango","Kara","Kara","Sokodé","Kara","Kara","Niamtougou","Dapaong","Bassar","Sokodé","Mango","Sokodé","Mango","Bassar","Niamtougou","Mango","Dapaong","Kara","Mango","Bassar","Niamtougou","Mango","Dapaong","Sokodé","Dapaong","Dapaong","Dapaong","Kara","Sokodé","Bassar","Dapaong","Dapaong","Kara","Sokodé","Niamtougou","Mango","Dapaong","Bassar","Sokodé","Niamtougou","Mango","Bassar","Mango","Niamtougou","Sokodé","Dapaong","Mango","Niamtougou","Niamtougou","Sokodé","Mango","Dapaong","Dapaong","Niamtougou","Niamtougou","Kara","Sokodé","Kara","Dapaong","Niamtougou","Niamtougou","Dapaong","Dapaong","Kara","Sokodé","Sokodé","Dapaong","Mango","Dapaong","Kara","Bassar","Sokodé","Mango","Bassar","Bassar","Bassar","Mango","Bassar","Bassar","Sokodé","Sokodé","Niamtougou","Kara","Bassar","Mango","Bassar","Niamtougou","Niamtougou","Kara","Kara","Niamtougou","Sokodé","Bassar","Bassar","Niamtougou","Niamtougou","Dapaong","Mango","Mango","Niamtougou","Sokodé","Niamtougou","Dapaong","Mango","Sokodé","Sokodé"],"radio":[0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,1,1,0,0,0,1,0,1,1,1,0,0,0,0,1,0,1,0,1,1,0,0,1,0,1,1,0,1,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,1,0,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,1,1,0,0],"marche":[1,0,1,1,1,1,1,0,0,0,1,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,1,0,1,0,1,1,1,1,0,1,0,1,0,0,0,0,1,0,1,1,1,1,0,1,1,0,0,0,1,0,0,0,1,1,1,1,0,0,0,1,1,1,0,0,1,1,0,1,1,0,1,0,1,0,1,0,1,1,1,1,0,1,0,0,1,1,0,0,1,1,0,0,0,0,1,1,1,0,1,0,0,1,1,1,0,0,0,0,1,1,0,1,0,1,0,1,1,1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0],"pluie":[2,9,70,62,23,5,52,2,19,58,0,58,62,9,2,0,2,36,0,2,70,0,23,55,1,36,61,26,9,70,9,2,58,61,58,36,9,0,5,5,1,58,1,13,0,2,61,62,5,55,23,36,52,13,58,58,58,58,0,58,55,62,23,26,61,0,2,1,0,0,13,13,0,1,0,0,0,23,23,2,56,5,0,58,56,19,0,0,61,62,55,56,58,58,0,0,9,2,70,70,58,36,58,0,0,0,0,55,56,26,52,58,55,36,19,52,0,2,19,13,52,56,58,19,52,0,0,13,62,61,26,0,56,1,0,5,70,0,58,19,26,0],"v":[425,443,289,349,364,456,254,502,455,142,482,283,356,558,336,518,428,309,467,352,193,346,472,351,595,512,537,253,287,331,390,494,366,382,350,543,481,499,447,492,410,470,275,561,361,476,385,398,476,436,422,326,411,493,325,184,231,370,530,323,509,399,503,536,345,488,650,431,438,349,538,363,615,555,562,459,453,372,333,535,284,567,311,364,371,353,329,537,431,312,431,230,497,437,495,291,353,480,442,283,261,381,386,513,465,607,449,342,275,309,327,427,270,228,489,361,453,448,492,432,302,328,555,239,348,462,399,385,324,333,305,469,420,397,340,289,349,430,612,408,379,381],"prix":[2150,1800,2150,1850,2300,2100,2150,2100,1850,2450,2200,2300,1850,2100,2200,1800,2150,2000,2100,2250,2050,1950,2200,1800,1800,1750,1400,2200,2150,1850,1800,2050,2000,2000,1950,2000,2000,1700,1800,1600,2600,1650,2350,1850,1950,1850,1750,1850,2000,1800,1900,1800,2100,2100,1800,2350,2150,1850,2100,2300,2000,2050,2200,1950,2050,1950,1850,2150,2100,2400,1900,1950,1750,2100,2050,1800,1750,2100,1950,1700,1900,2050,2250,2300,1850,2300,2300,2100,2000,2050,2100,2250,1750,1750,2100,2200,2100,2200,2000,1950,2250,2000,2250,1750,2150,1950,1700,2050,2000,2000,2000,2000,1950,2300,1850,1700,2000,2300,1900,1750,2050,1800,1650,2250,2300,2250,2100,1900,2200,2150,2000,1600,1750,2000,2100,2150,2100,2150,1900,1850,1900,2200]},"mae":55.5,"fit":[391.9282365754623,105.2144341235318,49.076251035695165,-1.5558579132313142],"nraw":148};
 /* =========================================================
    MODULE 14 · LE GRAND DÉFI (défis individuels par niveau)
+   Les réponses sont enregistrées au fil de l'eau ; tout est évalué à la fin.
    ========================================================= */
 (function(){
   if(!$('#m14'))return;
@@ -3766,92 +3811,98 @@ const DF={"karite":"cooperative,semaine,prix_kg,radio,jour_marche,ventes_kg\nBAS
   const MEANV=mean(C.v);
   const PTS={b:50,a:80,o:120},LVN={b:'Bronze',a:'Argent',o:'Or'},LVV={b:'Je réfléchis',a:'J\'analyse',o:'Je code'};
   const STEPS=[['comprendre','Comprendre','target'],['collecter','Collecter','database'],['nettoyer','Nettoyer','broom'],['analyser','Analyser','analyse'],['visualiser','Visualiser','chart'],['modeliser','Modéliser','model'],['deployer','Déployer','rocket']];
-  const KEY='nanatech-defi',BKEY='nanatech-defi-board';
+  const KEY='nanatech-defi2',BKEY='nanatech-defi-board';
   let S;try{S=JSON.parse(localStorage.getItem(KEY))||{};}catch(e){S={};}
-  S.d=S.d||{};S.draft=S.draft||{};
+  S.ans=S.ans||{};S.tip=S.tip||{};S.res=S.res||{};
   const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
-  const potential=st=>Math.max(.3,1-(st&&st.tip?.25:0)-.1*((st&&st.fails)||0));
-  const stOf=id=>S.d[id]||(S.d[id]={fails:0,tip:false,ok:false,pts:0});
+  const pct=f=>Math.round(f*100)+' %';
+  const plur=(n,w)=>`${n} ${w}${n>1?'s':''}`;
 
-  /* ---------- Constructeurs de défis génériques ---------- */
-  // QCM : chaque question a sa réponse ; on vérifie tout d'un coup
+  /* ---------- Constructeurs de défis génériques ----------
+     Chaque défi sait : render (dessiner), get/set (lire et remettre la réponse),
+     done (réponse complète ?), grade (note de 0 à 1) et correct (montrer la correction). */
   function qcm(qs){return{
     render(el){el.innerHTML=qs.map((q,i)=>`<div class="qcard" data-q="${i}"><div class="qn">Question ${i+1}</div><div class="qt">${q.q}</div>${q.o.map((o,j)=>`<button class="opt" data-o="${j}">${o}</button>`).join('')}<div class="fb"></div></div>`).join('');
-      el.onclick=e=>{const b=e.target.closest('.opt');if(!b||el.dataset.lock)return;const card=b.closest('.qcard');$$('.opt',card).forEach(x=>x.classList.toggle('chosen',x===b));$$('.opt',card).forEach(x=>x.classList.remove('wrong'));};},
-    check(el){let ok=0,miss=0;qs.forEach((q,i)=>{const card=$(`.qcard[data-q="${i}"]`,el),c=$('.opt.chosen',card);if(!c){miss++;return;}if(+c.dataset.o===q.a)ok++;else c.classList.add('wrong');});
-      if(miss)return{wait:`Réponds aux ${qs.length} questions avant de vérifier (il en manque ${miss}).`};
-      return ok===qs.length?{ok:true}:{ok:false,msg:`${ok} bonne${ok>1?'s':''} réponse${ok>1?'s':''} sur ${qs.length}. Les réponses en rouge sont à revoir.`};},
-    reveal(el){qs.forEach((q,i)=>{const card=$(`.qcard[data-q="${i}"]`,el);$$('.opt',card).forEach((x,k)=>{x.disabled=true;x.classList.remove('wrong','chosen');if(k===q.a)x.classList.add('right');});const fb=$('.fb',card);fb.className='fb df-fb show ok';fb.innerHTML=I('check')+`<div>${q.e}</div>`;});}};}
-  // Associer chaque ligne à une option (listes déroulantes)
+      el.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||el.dataset.lock)return;const card=b.closest('.qcard');$$('.opt',card).forEach(x=>x.classList.toggle('chosen',x===b));});},
+    get(el){return qs.map((q,i)=>{const c=$(`.qcard[data-q="${i}"] .opt.chosen`,el);return c?+c.dataset.o:null;});},
+    set(el,a){(a||[]).forEach((o,i)=>{if(o==null)return;const b=$(`.qcard[data-q="${i}"] .opt[data-o="${o}"]`,el);if(b)b.classList.add('chosen');});},
+    done:a=>!!a&&a.length===qs.length&&a.every(x=>x!=null),
+    started:a=>!!a&&a.some(x=>x!=null),
+    grade(a){a=a||[];const ok=qs.filter((q,i)=>a[i]===q.a).length;return{f:ok/qs.length,msg:`${ok} bonne${ok>1?'s':''} réponse${ok>1?'s':''} sur ${qs.length}.`};},
+    correct(el,a){el.dataset.lock=1;a=a||[];qs.forEach((q,i)=>{const card=$(`.qcard[data-q="${i}"]`,el);$$('.opt',card).forEach((x,k)=>{x.disabled=true;x.classList.remove('chosen');if(k===q.a)x.classList.add('right');else if(k===a[i])x.classList.add('wrong');});
+      const fb=$('.fb',card);const ok=a[i]===q.a;fb.className='fb show '+(ok?'ok':'ko');fb.innerHTML=I(ok?'check':'info')+`<div><b>${ok?'Bonne réponse.':a[i]==null?'Pas de réponse.':'Pas tout à fait.'}</b> ${q.e}</div>`;});}};}
   function match(opts,rows){return{
-    render(el){el.innerHTML=`<div class="df-match">${rows.map((r,i)=>`<div class="df-mrow" data-r="${i}"><div class="df-mt">${r.t}</div><select class="s" aria-label="Réponse"><option value="">Choisir…</option>${(r.o||opts).map((o,j)=>`<option value="${j}">${o}</option>`).join('')}</select><div class="df-mw small"></div></div>`).join('')}</div>`;
-      el.onchange=e=>{const row=e.target.closest('.df-mrow');if(row)row.classList.remove('ko');};},
-    check(el){let ok=0,miss=0;rows.forEach((r,i)=>{const row=$(`.df-mrow[data-r="${i}"]`,el),v=$('select',row).value;if(v===''){miss++;return;}const good=[].concat(r.a).includes(+v);row.classList.toggle('ko',!good);if(good)ok++;});
-      if(miss)return{wait:`Complète toutes les lignes avant de vérifier (il en manque ${miss}).`};
-      return ok===rows.length?{ok:true}:{ok:false,msg:`${ok} ligne${ok>1?'s':''} juste${ok>1?'s':''} sur ${rows.length}. Les lignes encadrées en rouge sont à revoir.`};},
-    reveal(el){rows.forEach((r,i)=>{const row=$(`.df-mrow[data-r="${i}"]`,el);row.classList.remove('ko');row.classList.add('ok');const s=$('select',row);s.value=[].concat(r.a)[0];s.disabled=true;if(r.w)$('.df-mw',row).innerHTML=r.w;});}};}
-  // Défi de code Python vérifié par Pyodide
+    render(el){el.innerHTML=`<div class="df-match">${rows.map((r,i)=>`<div class="df-mrow" data-r="${i}"><div class="df-mt">${r.t}</div><select class="s" aria-label="Réponse"><option value="">Choisir…</option>${(r.o||opts).map((o,j)=>`<option value="${j}">${o}</option>`).join('')}</select><div class="df-mw small"></div></div>`).join('')}</div>`;},
+    get(el){return $$('.df-mrow select',el).map(s=>s.value===''?null:+s.value);},
+    set(el,a){$$('.df-mrow select',el).forEach((s,i)=>{if(a&&a[i]!=null)s.value=a[i];});},
+    done:a=>!!a&&a.length===rows.length&&a.every(x=>x!=null),
+    started:a=>!!a&&a.some(x=>x!=null),
+    grade(a){a=a||[];const ok=rows.filter((r,i)=>a[i]!=null&&[].concat(r.a).includes(a[i])).length;return{f:ok/rows.length,msg:`${ok} ligne${ok>1?'s':''} juste${ok>1?'s':''} sur ${rows.length}.`};},
+    correct(el,a){a=a||[];rows.forEach((r,i)=>{const row=$(`.df-mrow[data-r="${i}"]`,el),s=$('select',row),ok=a[i]!=null&&[].concat(r.a).includes(a[i]);s.disabled=true;row.classList.add(ok?'ok':'ko');
+      const good=(r.o||opts)[[].concat(r.a)[0]];$('.df-mw',row).innerHTML=(ok?'':`<b>Réponse attendue : ${good}.</b> `)+(r.w||'');});}};}
+  // Défi de code Python vérifié par Pyodide à la fin
   function code(k){const c=DF.orc[k];return{code:true,c,
-    render(el,id){el.innerHTML=`<div class="df-codebar small"><span>${I('code','sm')} Python · les fichiers <code>karite.csv</code> et <code>meteo.csv</code> sont déjà disponibles</span><button class="btn ghost" data-act="resetcode">${I('refresh','sm')} Code de départ</button></div>
-      <textarea class="sbcode df-code" spellcheck="false" aria-label="Ton code Python">${esc(S.draft[id]!=null?S.draft[id]:c.start)}</textarea>
-      <div class="df-tests"><div class="small" style="font-weight:600">Ce que le site va vérifier</div><ul class="ul-s small">${c.tests.map(t=>`<li>${t[0]}</li>`).join('')}</ul></div>
-      <div class="flex mt1"><button class="btn" data-act="run">${I('cursor','sm')} Tester mon code (gratuit)</button><span class="small muted df-pst"></span></div>
-      <pre class="pyout df-out">Le résultat de ton code s'affichera ici. « Tester » ne coûte aucun point ; seul « Valider » compte.</pre><div class="df-img"></div>`;
-      const ta=$('.df-code',el);ta.addEventListener('input',()=>{S.draft[id]=ta.value;save();});
-      ta.addEventListener('keydown',e=>{if(e.key==='Tab'){e.preventDefault();const s=ta.selectionStart;ta.value=ta.value.slice(0,s)+'    '+ta.value.slice(ta.selectionEnd);ta.selectionStart=ta.selectionEnd=s+4;}if(e.key==='Enter'&&(e.ctrlKey||e.shiftKey)){e.preventDefault();$('[data-act="run"]',el).click();}});
-      el.onclick=async e=>{const b=e.target.closest('[data-act]');if(!b)return;
-        if(b.dataset.act==='resetcode'){ta.value=c.start;S.draft[id]=c.start;save();return;}
-        if(b.dataset.act==='run'){b.disabled=true;try{const r=await runPy(el,ta.value,[]);showRun(el,r,false);}finally{b.disabled=false;}}};},
-    async check(el){const r=await runPy(el,$('.df-code',el).value,c.tests);if(!r)return{wait:'Python n\'a pas pu démarrer : vérifie ta connexion internet, puis réessaie. Aucun point n\'a été retiré.'};
-      showRun(el,r,true);const pass=r.tests.filter(t=>t[1]).length;
-      return pass===r.tests.length?{ok:true}:{ok:false,msg:`${pass} vérification${pass>1?'s':''} réussie${pass>1?'s':''} sur ${r.tests.length}. Regarde la liste sous ton code.`};},
-    reveal(el){const ta=$('.df-code',el);if(ta)ta.readOnly=true;}};}
+    render(el){el.innerHTML=`<div class="df-codebar small"><span>${I('code','sm')} Python · les fichiers <code>karite.csv</code> et <code>meteo.csv</code> sont déjà disponibles</span><button class="btn ghost" data-act="resetcode">${I('refresh','sm')} Code de départ</button></div>
+      <textarea class="sbcode df-code" spellcheck="false" aria-label="Ton code Python">${esc(c.start)}</textarea>
+      <div class="df-tests"><div class="small" style="font-weight:600">Ce qui sera vérifié à la fin</div><ul class="ul-s small">${c.tests.map(t=>`<li>${t[0]}</li>`).join('')}</ul></div>
+      <div class="flex mt1"><button class="btn" data-act="run">${I('cursor','sm')} Exécuter mon code</button><span class="small muted df-pst"></span></div>
+      <pre class="pyout df-out">Le résultat de ton code s'affichera ici. Tu peux exécuter autant de fois que tu veux : rien n'est noté avant la fin.</pre><div class="df-img"></div>`;
+      const ta=$('.df-code',el);
+      ta.addEventListener('keydown',e=>{if(e.key==='Tab'){e.preventDefault();const s=ta.selectionStart;ta.value=ta.value.slice(0,s)+'    '+ta.value.slice(ta.selectionEnd);ta.selectionStart=ta.selectionEnd=s+4;ta.dispatchEvent(new Event('input',{bubbles:true}));}if(e.key==='Enter'&&(e.ctrlKey||e.shiftKey)){e.preventDefault();$('[data-act="run"]',el).click();}});
+      el.addEventListener('click',async e=>{const b=e.target.closest('[data-act]');if(!b)return;
+        if(b.dataset.act==='resetcode'){if(el.dataset.lock)return;ta.value=c.start;ta.dispatchEvent(new Event('input',{bubbles:true}));return;}
+        if(b.dataset.act==='run'){b.disabled=true;try{const r=await runPy($('.df-pst',el),ta.value,[]);showRun(el,r,false);}finally{b.disabled=false;}}});},
+    get(el){return $('.df-code',el).value;},
+    set(el,a){if(a!=null)$('.df-code',el).value=a;},
+    done:a=>a!=null&&a.trim()!==c.start.trim(),
+    started:a=>a!=null&&a.trim()!==c.start.trim(),
+    async grade(a,st){const r=await runPy(st,a,c.tests);if(!r)throw new Error('python');const pass=r.tests.filter(t=>t[1]).length;return{f:pass/r.tests.length,msg:`${pass} vérification${pass>1?'s':''} réussie${pass>1?'s':''} sur ${r.tests.length}.`,tests:r.tests};},
+    correct(el,a,res){$('.df-code',el).readOnly=true;el.dataset.lock=1;
+      if(res&&res.tests)$('.df-tests ul',el).innerHTML=res.tests.map(t=>`<li class="${t[1]?'tok':'tko'}">${I(t[1]?'check':'x','sm')} ${esc(t[0])}${t[2]?`<br><small>${esc(t[2])}</small>`:''}</li>`).join('');
+      el.insertAdjacentHTML('beforeend',`<details class="mt1 df-sol"><summary>Voir une solution possible</summary><pre class="code">${hl(c.sol)}</pre></details>`);}};}
 
   /* ---------- Python dans le navigateur ---------- */
   let pyReady=null;
-  function getPy(st){if(pyReady)return pyReady;pyReady=(async()=>{if(!window.NT_loadPy)throw new Error('network');st.textContent='Chargement de Python… (1 à 2 minutes la première fois)';const py=await window.NT_loadPy();
-      st.textContent='Chargement de pandas, scikit-learn et matplotlib…';await py.loadPackage(['pandas','scikit-learn','matplotlib']);
+  function getPy(st){if(pyReady)return pyReady;pyReady=(async()=>{if(!window.NT_loadPy)throw new Error('network');if(st)st.textContent='Chargement de Python… (1 à 2 minutes la première fois)';const py=await window.NT_loadPy();
+      if(st)st.textContent='Chargement de pandas, scikit-learn et matplotlib…';await py.loadPackage(['pandas','scikit-learn','matplotlib']);
       py.FS.writeFile('karite.csv',DF.karite);py.FS.writeFile('meteo.csv',DF.meteo);py.runPython(DF.harness);return py;})();
     pyReady.catch(()=>{pyReady=null;});return pyReady;}
-  async function runPy(el,src,tests){const st=$('.df-pst',el);
-    try{const py=await getPy(st);st.textContent='Exécution…';
+  async function runPy(st,src,tests){
+    try{const py=await getPy(st);if(st)st.textContent='Exécution…';
       py.globals.set('__c',src);py.globals.set('__t',JSON.stringify(tests));py.globals.set('__h',DF.helpers);py.globals.set('__e',JSON.stringify(DF.exp));
-      const out=py.runPython('import json\n__run_defi(__c, json.loads(__t), __h, json.loads(__e))');st.textContent='';return JSON.parse(out);}
-    catch(e){st.textContent='';const o=$('.df-out',el);o.className='pyout pyerr df-out';o.textContent='Impossible de charger Python. Vérifie ta connexion internet, puis réessaie.\n(Les défis Bronze et Argent fonctionnent sans connexion.)';return null;}}
-  function showRun(el,r,withTests){if(!r)return;const o=$('.df-out',el);
+      const out=py.runPython('import json\n__run_defi(__c, json.loads(__t), __h, json.loads(__e))');if(st)st.textContent='';return JSON.parse(out);}
+    catch(e){if(st)st.textContent='Impossible de charger Python : vérifie ta connexion internet, puis réessaie.';return null;}}
+  function showRun(el,r){if(!r)return;const o=$('.df-out',el);
     o.className='pyout df-out'+(r.error?' pyerr':'');o.textContent=(r.stdout||'')+(r.error?(r.stdout?'\n':'')+'Erreur :\n'+r.error.trim():'')||'(Ton code s\'est exécuté sans rien afficher.)';
-    $('.df-img',el).innerHTML=r.img?`<img alt="Ton graphique" src="data:image/png;base64,${r.img}">`:'';
-    if(withTests)$('.df-tests ul',el).innerHTML=r.tests.map(t=>`<li class="${t[1]?'tok':'tko'}">${I(t[1]?'check':'x','sm')} ${esc(t[0])}${t[2]?`<br><small>${esc(t[2])}</small>`:''}</li>`).join('');}
+    $('.df-img',el).innerHTML=r.img?`<img alt="Ton graphique" src="data:image/png;base64,${r.img}">`:'';}
 
   /* ---------- Défis Argent sur mesure ---------- */
-  // Jointure faite à la main
   const MET=DF.meteo.trim().split('\n').slice(1).map(l=>l.split(',').map(Number));
   // semaine de chaque ligne propre, dans le même ordre que DF.clean
   const wk=(()=>{const L=DF.karite.trim().split('\n').slice(1).map(l=>l.split(','));const seen=new Set(),out=[];L.forEach(r=>{const k=r.join(',');if(seen.has(k))return;seen.add(k);if(+r[5]>=2000)return;out.push(+r[1]);});return out;})();
-  const JW=[3,11,17,22];
+  const JROWS=[3,11,17,22].map((w,j)=>{let i=wk.findIndex((x,k)=>x===w&&C.coop[k]===COOP6[j+1]);if(i<0)i=wk.indexOf(w);return{c:C.coop[i],w,v:C.v[i],p:MET[w-1][1]};});
   const joinDefi={
-    render(el){const rows=JW.map((w,j)=>{let i=wk.findIndex((x,k)=>x===w&&C.coop[k]===COOP6[j+1]);if(i<0)i=wk.indexOf(w);return{c:C.coop[i],w,p:C.prix[i],v:C.v[i]};});el._rows=rows;
-      el.innerHTML=`<div class="grid g2" style="align-items:start"><div><div class="small" style="font-weight:600;margin-bottom:6px">Le cahier de ventes (extrait)</div><div class="tbl-wrap"><table class="vtable"><thead><tr><th>cooperative</th><th>semaine</th><th>ventes_kg</th><th>pluie_mm</th></tr></thead><tbody>${rows.map((r,j)=>`<tr><td>${r.c}</td><td><b>${r.w}</b></td><td>${r.v}</td><td><input class="df-num" data-j="${j}" inputmode="numeric" placeholder="?" aria-label="Pluie de la semaine ${r.w}"></td></tr>`).join('')}</tbody></table></div></div>
+    render(el){el.innerHTML=`<div class="grid g2" style="align-items:start"><div><div class="small" style="font-weight:600;margin-bottom:6px">Le cahier de ventes (extrait)</div><div class="tbl-wrap"><table class="vtable"><thead><tr><th>cooperative</th><th>semaine</th><th>ventes_kg</th><th>pluie_mm</th></tr></thead><tbody>${JROWS.map((r,j)=>`<tr><td>${r.c}</td><td><b>${r.w}</b></td><td>${r.v}</td><td><input class="df-num" data-j="${j}" inputmode="numeric" placeholder="?" aria-label="Pluie de la semaine ${r.w}"></td></tr>`).join('')}</tbody></table></div></div>
       <div><div class="small" style="font-weight:600;margin-bottom:6px">meteo.csv</div><div class="df-met">${MET.map(m=>`<div><small>sem. ${m[0]}</small><b>${m[1]}</b></div>`).join('')}</div></div></div>
       <div class="field mt1" style="max-width:420px"><label>Quelle colonne as-tu utilisée pour relier les deux tables ?</label><select class="s df-key"><option value="">Choisir…</option><option value="c">cooperative</option><option value="s">semaine</option><option value="v">ventes_kg</option></select></div>`;},
-    check(el){const ins=$$('.df-num',el);if(ins.some(x=>x.value.trim()==='')||!$('.df-key',el).value)return{wait:'Remplis les 4 cases de pluie et choisis la colonne de liaison.'};
-      let ok=0;ins.forEach(x=>{const r=el._rows[+x.dataset.j],good=+x.value.replace(',','.')===MET[r.w-1][1];x.classList.toggle('bad',!good);if(good)ok++;});
-      const key=$('.df-key',el).value==='s';
-      return ok===4&&key?{ok:true}:{ok:false,msg:`${ok} pluie${ok>1?'s':''} juste${ok>1?'s':''} sur 4${key?'':', et la colonne de liaison n\'est pas la bonne'}.`};},
-    reveal(el){$$('.df-num',el).forEach(x=>{x.value=MET[el._rows[+x.dataset.j].w-1][1];x.disabled=true;x.classList.remove('bad');});$('.df-key',el).value='s';$('.df-key',el).disabled=true;}};
-  // Chasse aux erreurs
+    get(el){return{v:$$('.df-num',el).map(x=>x.value.trim()),k:$('.df-key',el).value};},
+    set(el,a){if(!a)return;$$('.df-num',el).forEach((x,i)=>x.value=a.v[i]||'');$('.df-key',el).value=a.k||'';},
+    done:a=>!!a&&a.v.every(x=>x!=='')&&!!a.k,started:a=>!!a&&(a.v.some(x=>x!=='')||!!a.k),
+    grade(a){a=a||{v:[],k:''};const ok=JROWS.filter((r,j)=>+String(a.v[j]||'').replace(',','.')===r.p&&a.v[j]!=='').length+(a.k==='s'?1:0);return{f:ok/5,msg:`${ok} élément${ok>1?'s':''} juste${ok>1?'s':''} sur 5 (4 pluies et la colonne de liaison).`};},
+    correct(el,a){a=a||{v:[],k:''};$$('.df-num',el).forEach((x,j)=>{const ok=+String(a.v[j]||'').replace(',','.')===JROWS[j].p&&a.v[j]!=='';x.disabled=true;x.classList.add(ok?'good':'bad');if(!ok)x.insertAdjacentHTML('afterend',` <small class="df-ans">${JROWS[j].p}</small>`);});
+      const k=$('.df-key',el);k.disabled=true;k.classList.add(a.k==='s'?'good':'bad');if(a.k!=='s')k.insertAdjacentHTML('afterend','<div class="small df-ans">La bonne colonne est <b>semaine</b> : c\'est la seule présente dans les deux tables.</div>');}};
   const H=DF.hunt,HN=Object.keys(H.errs).length;
   const huntDefi={
     render(el){el.innerHTML=`<p class="small muted">Clique sur chaque <b>case</b> qui contient une erreur. Pour une ligne en double, clique sur son <b>numéro</b>. Clique à nouveau pour enlever une marque. Il y a ${HN} erreurs à trouver.</p>
       <div class="tbl-wrap"><table class="vtable df-hunt"><thead><tr><th>#</th>${H.cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${H.rows.map((r,i)=>`<tr><td class="df-hc" data-k="${i},*">${i+1}</td>${r.map((v,j)=>`<td class="df-hc" data-k="${i},${j}">${v===''?'<i class="muted">vide</i>':esc(v).replace(/^ | $/g,'<span class="df-sp">␣</span>')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
-      <div class="small mt1"><b id="dfHuntN">0</b> case(s) marquée(s)</div>`;
-      el.onclick=e=>{const c=e.target.closest('.df-hc');if(!c||el.dataset.lock)return;c.classList.toggle('mk');c.classList.remove('bad');$('#dfHuntN').textContent=$$('.df-hc.mk',el).length;};},
-    check(el){const mk=$$('.df-hc.mk',el).map(x=>x.dataset.k);if(!mk.length)return{wait:'Marque au moins une case avant de vérifier.'};
-      const found=mk.filter(k=>H.errs[k]).length,wrong=mk.filter(k=>!H.errs[k]);$$('.df-hc',el).forEach(x=>x.classList.toggle('bad',wrong.includes(x.dataset.k)));
-      return found===HN&&!wrong.length?{ok:true}:{ok:false,msg:`Tu as trouvé ${found} erreur${found>1?'s':''} sur ${HN}${wrong.length?`, et ${wrong.length} case${wrong.length>1?'s':''} marquée${wrong.length>1?'s':''} à tort (en rouge)`:''}.`};},
-    reveal(el){el.dataset.lock=1;$$('.df-hc',el).forEach(x=>{x.classList.remove('bad');x.classList.toggle('mk',!!H.errs[x.dataset.k]);});
-      el.insertAdjacentHTML('beforeend',`<ul class="ul-s small mt1">${Object.entries(H.errs).map(([k,t])=>`<li><b>Ligne ${+k.split(',')[0]+1}</b> : ${t}</li>`).join('')}</ul>`);}};
-  // Analyse interactive
+      <div class="small mt1"><b class="df-hn">0</b> case(s) marquée(s)</div>`;
+      el.addEventListener('click',e=>{const c=e.target.closest('.df-hc');if(!c||el.dataset.lock)return;c.classList.toggle('mk');$('.df-hn',el).textContent=$$('.df-hc.mk',el).length;});},
+    get(el){return $$('.df-hc.mk',el).map(x=>x.dataset.k);},
+    set(el,a){(a||[]).forEach(k=>{const c=$(`.df-hc[data-k="${k}"]`,el);if(c)c.classList.add('mk');});$('.df-hn',el).textContent=(a||[]).length;},
+    done:a=>!!a&&a.length>0,started:a=>!!a&&a.length>0,
+    grade(a){a=a||[];const found=a.filter(k=>H.errs[k]).length,wrong=a.length-found;const f=Math.max(0,found-wrong)/HN;return{f,msg:`${found} erreur${found>1?'s':''} trouvée${found>1?'s':''} sur ${HN}${wrong?`, ${wrong} case${wrong>1?'s':''} marquée${wrong>1?'s':''} à tort (chacune annule une bonne trouvaille)`:''}.`};},
+    correct(el,a){el.dataset.lock=1;a=a||[];$$('.df-hc',el).forEach(x=>{const k=x.dataset.k,err=!!H.errs[k],mk=a.includes(k);x.classList.remove('mk');if(err&&mk)x.classList.add('mk');else if(err)x.classList.add('miss');else if(mk)x.classList.add('bad');});
+      el.insertAdjacentHTML('beforeend',`<div class="small df-hleg"><span class="mk">Trouvée</span><span class="miss">Oubliée</span><span class="bad">Marquée à tort</span></div><ul class="ul-s small mt1">${Object.entries(H.errs).map(([k,t])=>`<li><b>Ligne ${+k.split(',')[0]+1}</b> : ${t}</li>`).join('')}</ul>`);}};
   const anaDefi={
     render(el){el.innerHTML=`<p class="small muted">Les données sont déjà propres (${N} semaines-coopératives). Choisis comment regrouper les ventes, puis réponds aux trois questions.</p>
       <div class="btns df-gb"><button class="btn sel" data-g="coop">Par coopérative</button><button class="btn" data-g="radio">Avec ou sans radio</button><button class="btn" data-g="marche">Avec ou sans jour de marché</button></div>
@@ -3861,13 +3912,15 @@ const DF={"karite":"cooperative,semaine,prix_kg,radio,jour_marche,ventes_kg\nBAS
       <div class="field"><label>3. Et le jour de marché, combien de kg de plus ?</label><input data-qa="marche" inputmode="decimal" placeholder="en kg"></div></div>`;
       const G={coop:[COOP6,c=>i=>C.coop[i]===c],radio:[['Sans radio','Avec radio'],(c,j)=>i=>C.radio[i]===j],marche:[['Pas de marché','Jour de marché'],(c,j)=>i=>C.marche[i]===j]};
       const show=g=>{const [L,f]=G[g];$('.df-gbt',el).innerHTML=L.map((c,j)=>{const fi=f(c,j);let n=0;for(let i=0;i<N;i++)if(fi(i))n++;return`<tr><td>${c}</td><td>${n}</td><td><b>${nf(avg(fi),1)}</b></td></tr>`;}).join('');};
-      show('coop');$('.df-gb',el).onclick=e=>{const b=e.target.closest('[data-g]');if(!b)return;$$('.df-gb .btn',el).forEach(x=>x.classList.toggle('sel',x===b));show(b.dataset.g);};},
-    check(el){const v=k=>$(`[data-qa="${k}"]`,el).value.trim().replace(',','.');if(!v('best')||!v('radio')||!v('marche'))return{wait:'Réponds aux trois questions avant de vérifier.'};
-      const ok1=v('best')===BEST,ok2=Math.abs(+v('radio')-E_RADIO)<=E_RADIO*.1,ok3=Math.abs(+v('marche')-E_MARCHE)<=E_MARCHE*.1;
-      [['best',ok1],['radio',ok2],['marche',ok3]].forEach(([k,o])=>$(`[data-qa="${k}"]`,el).classList.toggle('bad',!o));const n=ok1+ok2+ok3;
-      return n===3?{ok:true}:{ok:false,msg:`${n} réponse${n>1?'s':''} juste${n>1?'s':''} sur 3 (une tolérance de 10 % est acceptée pour les kg). Indice : un effet, c'est une différence entre deux moyennes.`};},
-    reveal(el){$('[data-qa="best"]',el).value=BEST;$('[data-qa="radio"]',el).value=nf(E_RADIO,0);$('[data-qa="marche"]',el).value=nf(E_MARCHE,0);$$('[data-qa]',el).forEach(x=>{x.disabled=true;x.classList.remove('bad');});}};
-  // Construire le bon graphique
+      show('coop');$('.df-gb',el).addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;$$('.df-gb .btn',el).forEach(x=>x.classList.toggle('sel',x===b));show(b.dataset.g);});},
+    get(el){const v=k=>$(`[data-qa="${k}"]`,el).value.trim();return{best:v('best'),radio:v('radio'),marche:v('marche')};},
+    set(el,a){if(!a)return;['best','radio','marche'].forEach(k=>$(`[data-qa="${k}"]`,el).value=a[k]||'');},
+    done:a=>!!a&&!!a.best&&!!a.radio&&!!a.marche,started:a=>!!a&&!!(a.best||a.radio||a.marche),
+    _ok(a){const n=x=>+String(x||'').replace(',','.');return{best:a.best===BEST,radio:a.radio!==''&&Math.abs(n(a.radio)-E_RADIO)<=E_RADIO*.1,marche:a.marche!==''&&Math.abs(n(a.marche)-E_MARCHE)<=E_MARCHE*.1};},
+    grade(a){a=a||{};const o=this._ok(a),n=o.best+o.radio+o.marche;return{f:n/3,msg:`${n} réponse${n>1?'s':''} juste${n>1?'s':''} sur 3 (tolérance de 10 % sur les kg).`};},
+    correct(el,a){a=a||{};const o=this._ok(a),good={best:BEST,radio:'environ '+nf(E_RADIO,0)+' kg',marche:'environ '+nf(E_MARCHE,0)+' kg'};
+      ['best','radio','marche'].forEach(k=>{const x=$(`[data-qa="${k}"]`,el);x.disabled=true;x.classList.add(o[k]?'good':'bad');if(!o[k])x.insertAdjacentHTML('afterend',`<small class="df-ans">Réponse : ${good[k]}</small>`);});
+      el.insertAdjacentHTML('beforeend','<p class="small mt1 mb0">Un effet se calcule par une différence de moyennes : moyenne <b>avec</b> radio moins moyenne <b>sans</b> radio.</p>');}};
   const TITLES=['Ventes par coopérative','Graphique 1',`${BEST} vend le plus : près de ${nf(Math.round(Math.max(...MBY)/10)*10)} kg par semaine en moyenne`];
   const vizDefi={
     render(el){el.innerHTML=`<p class="small muted">La présidente veut montrer à l'assemblée générale <b>quelle coopérative vend le plus</b>. Construis le graphique le plus clair possible.</p>
@@ -3877,40 +3930,45 @@ const DF={"karite":"cooperative,semaine,prix_kg,radio,jour_marche,ventes_kg\nBAS
         <label class="small df-ck"><input type="checkbox" data-v="sort"> Trier de la plus grande à la plus petite</label>
         <label class="small df-ck"><input type="checkbox" data-v="hl"> Mettre la meilleure en couleur, les autres en gris</label>
       </div><div><div class="df-vt" style="font-weight:600"></div><div class="chart df-vc"></div></div></div>`;
-      const draw2=()=>{const t=$('[data-v="type"]',el).value,so=$('[data-v="sort"]',el).checked,h=$('[data-v="hl"]',el).checked;let p=COOP6.map((c,i)=>[c,Math.round(MBY[i])]);if(so)p.sort((a,b)=>b[1]-a[1]);
-        $('.df-vt',el).textContent=TITLES[+$('[data-v="title"]',el).value];
-        const cols=p.map(x=>h?(x[0]===BEST?'#8E2BC4':'#CFC8D6'):'#B98BDB');
+      el._draw=()=>{const a=this.get(el);let p=COOP6.map((c,i)=>[c,Math.round(MBY[i])]);if(a.sort)p.sort((x,y)=>y[1]-x[1]);
+        $('.df-vt',el).textContent=TITLES[+a.title];const t=a.type;
+        const cols=p.map(x=>a.hl?(x[0]===BEST?'#8E2BC4':'#CFC8D6'):'#B98BDB');
         chart($('.df-vc',el),{type:t,labels:p.map(x=>x[0]),series:[{name:'Vente moyenne',values:p.map(x=>x[1]),colors:t==='pie'?undefined:cols,color:'#8E2BC4'}],colors:t==='pie'?['#5B1A80','#8E2BC4','#C11BFE','#E4A8FF','#0F9D8A','#E89B0C']:undefined,fmt:v=>nf(v)+' kg',showValues:t!=='line',yTitle:'kg par semaine',height:250});};
-      el.onchange=draw2;setTimeout(draw2,0);},
-    check(el){const t=$('[data-v="type"]',el).value,ti=+$('[data-v="title"]',el).value,so=$('[data-v="sort"]',el).checked,h=$('[data-v="hl"]',el).checked;const p=[];
-      if(t!=='bar'&&t!=='hbar')p.push(t==='pie'?'un camembert montre des parts d\'un total, or des moyennes ne s\'additionnent pas':'une courbe relie des points dans le temps, or les coopératives n\'ont pas d\'ordre');
-      if(ti!==2)p.push('le titre doit donner le message, pas seulement le sujet');if(!so)p.push('sans tri, il faut chercher la plus grande barre');if(!h)p.push('rien n\'attire l\'œil sur la réponse');
-      return p.length?{ok:false,msg:`Encore ${p.length} point${p.length>1?'s':''} à améliorer. Pense au public : il doit comprendre en 3 secondes. ${p.length===1?'Indice : '+p[0]+'.':''}`}:{ok:true};},
-    reveal(el){$$('[data-v]',el).forEach(x=>x.disabled=true);}};
-  // Modèle « à la main » avec des curseurs
+      el.addEventListener('change',el._draw);setTimeout(el._draw,0);},
+    get(el){return{type:$('[data-v="type"]',el).value,title:$('[data-v="title"]',el).value,sort:$('[data-v="sort"]',el).checked,hl:$('[data-v="hl"]',el).checked};},
+    set(el,a){if(!a)return;$('[data-v="type"]',el).value=a.type;$('[data-v="title"]',el).value=a.title;$('[data-v="sort"]',el).checked=a.sort;$('[data-v="hl"]',el).checked=a.hl;setTimeout(el._draw,0);},
+    done:a=>!!a&&(a.type!=='line'||a.title!=='0'||a.sort||a.hl),started:a=>!!a&&(a.type!=='line'||a.title!=='0'||a.sort||a.hl),
+    _crit(a){return[[a.type==='bar'||a.type==='hbar','Des barres pour comparer des groupes (un camembert montre les parts d\'un total, une courbe suit le temps)'],[a.title==='2','Un titre qui donne le message, pas seulement le sujet'],[!!a.sort,'Un tri du plus grand au plus petit'],[!!a.hl,'Une couleur qui attire l\'œil sur la réponse']];},
+    grade(a){a=a||{};const c=this._crit(a),n=c.filter(x=>x[0]).length;return{f:n/4,msg:`${n} bon${n>1?'s':''} réglage${n>1?'s':''} sur 4.`};},
+    correct(el,a){a=a||{};$$('[data-v]',el).forEach(x=>x.disabled=true);el.insertAdjacentHTML('beforeend',`<ul class="ul-s small mt1 df-crit">${this._crit(a).map(c=>`<li class="${c[0]?'tok':'tko'}">${I(c[0]?'check':'x','sm')} ${c[1]}</li>`).join('')}</ul>`);}};
   const MAE_GOAL=Math.ceil(DF.mae+6);
   const handDefi={
     render(el){const sl=(k,l,mn,mx,st,v,u)=>`<div class="slider-row df-sl"><label>${l}</label><input type="range" data-p="${k}" min="${mn}" max="${mx}" step="${st}" value="${v}"><b data-o="${k}"></b><small>${u}</small></div>`;
       el.innerHTML=`<p class="small muted">Ta règle de prévision : <b>ventes = base + bonus radio + bonus marché − (effet pluie × mm de pluie)</b>. Bouge les curseurs pour que l'erreur moyenne sur les ${N} semaines descende sous <b>${MAE_GOAL} kg</b>.</p>
       ${sl('b','Base','200','600','5','300','kg')}${sl('r','Bonus radio','0','200','5','20','kg')}${sl('m','Bonus jour de marché','0','150','5','0','kg')}${sl('p','Effet pluie','0','5','0.1','0','kg par mm')}
       <div class="df-mae"><div><small>Erreur moyenne de ta règle</small><b class="df-maev"></b></div><div class="df-maebar"><i></i><span style="left:${MAE_GOAL/200*100}%"></span></div></div><div class="chart df-hc2"></div>`;
-      const up=()=>{const g=k=>+$(`[data-p="${k}"]`,el).value;['b','r','m','p'].forEach(k=>$(`[data-o="${k}"]`,el).textContent=nf(g(k),k==='p'?1:0));
-        const pr=C.v.map((_,i)=>g('b')+g('r')*C.radio[i]+g('m')*C.marche[i]-g('p')*C.pluie[i]);const m=mean(pr.map((p,i)=>Math.abs(p-C.v[i])));el._mae=m;
+      el._up=()=>{const g=k=>+$(`[data-p="${k}"]`,el).value;['b','r','m','p'].forEach(k=>$(`[data-o="${k}"]`,el).textContent=nf(g(k),k==='p'?1:0));
+        const pr=C.v.map((_,i)=>g('b')+g('r')*C.radio[i]+g('m')*C.marche[i]-g('p')*C.pluie[i]);const m=mean(pr.map((p,i)=>Math.abs(p-C.v[i])));
         $('.df-maev',el).textContent=nf(m,1)+' kg';$('.df-maev',el).style.color=m<=MAE_GOAL?'var(--ok)':'var(--violet-dd)';$('.df-maebar i',el).style.width=Math.min(100,m/200*100)+'%';$('.df-maebar i',el).style.background=m<=MAE_GOAL?'var(--ok)':'var(--violet)';
         chart($('.df-hc2',el),{type:'scatter',points:pr.map((p,i)=>({x:C.v[i],y:p,c:'#8E2BC4',r:3.4,o:.7,tip:`${C.coop[i]}<br>Vendu : ${C.v[i]} kg<br>Prévu : ${nf(p)} kg`})),lines:[{x1:100,x2:700,f:t=>t,c:'#0F9D8A',w:2,dash:true}],xDomain:[100,700],yDomain:[100,750],xTitle:'Ventes réelles (kg)',yTitle:'Prévision (kg)',height:240});};
-      el.oninput=up;setTimeout(up,0);},
-    check(el){return el._mae<=MAE_GOAL?{ok:true}:{ok:false,msg:`Ton erreur moyenne est de ${nf(el._mae,1)} kg : l'objectif est ${MAE_GOAL} kg. Sur le graphique, les points doivent se rapprocher de la ligne verte.`};},
-    reveal(el){$$('input[type=range]',el).forEach(x=>x.disabled=true);}};
-  // Remettre le pipeline de déploiement dans l'ordre
+      el.addEventListener('input',el._up);setTimeout(el._up,0);},
+    get(el){const o={};['b','r','m','p'].forEach(k=>o[k]=+$(`[data-p="${k}"]`,el).value);return o;},
+    set(el,a){if(!a)return;['b','r','m','p'].forEach(k=>$(`[data-p="${k}"]`,el).value=a[k]);setTimeout(el._up,0);},
+    _mae(a){return mean(C.v.map((v,i)=>Math.abs(a.b+a.r*C.radio[i]+a.m*C.marche[i]-a.p*C.pluie[i]-v)));},
+    done:a=>!!a&&!(a.b===300&&a.r===20&&a.m===0&&a.p===0),started:a=>!!a&&!(a.b===300&&a.r===20&&a.m===0&&a.p===0),
+    grade(a){if(!a)return{f:0,msg:'Pas de réponse.'};const m=this._mae(a);const f=m<=MAE_GOAL?1:Math.max(0,Math.min(1,(2*MAE_GOAL-m)/MAE_GOAL));return{f,msg:`Erreur moyenne de ta règle : ${nf(m,1)} kg pour un objectif de ${MAE_GOAL} kg.`};},
+    correct(el){$$('input[type=range]',el).forEach(x=>x.disabled=true);el.insertAdjacentHTML('beforeend',`<p class="small mt1 mb0">Une très bonne règle : base ${nf(DF.fit[0],0)} kg, radio +${nf(DF.fit[1],0)} kg, marché +${nf(DF.fit[2],0)} kg, pluie ${nf(DF.fit[3],1)} kg par mm (erreur ${nf(DF.mae,1)} kg). C'est exactement ce que calcule une régression linéaire.</p>`);}};
   const PIPE=['Chaque lundi, récupérer les ventes de la semaine passée','Nettoyer automatiquement (noms, prix, doublons)','Ajouter la pluie de la semaine','Ré-entraîner le modèle chaque mois et le tester sur les dernières semaines','Mettre en ligne la nouvelle version si elle est meilleure','Envoyer la prévision par SMS aux présidentes','Comparer prévu et vendu, et alerter si l\'erreur grimpe'];
   const POOL=[3,0,5,2,6,1,4];
   const orderDefi={
     render(el){el._seq=[];el.innerHTML=`<p class="small muted">Clique sur les étapes dans l'ordre où le système doit les faire, chaque semaine.</p><div class="grid g2" style="align-items:start"><div class="df-pool"></div><div><ol class="df-seq"></ol><button class="btn ghost" data-act="clr">${I('refresh','sm')} Recommencer</button></div></div>`;
-      const r=()=>{$('.df-pool',el).innerHTML=POOL.map(k=>`<button class="ordline ${el._seq.includes(k)?'used':''}" data-k="${k}" ${el._seq.includes(k)?'disabled':''}>${PIPE[k]}</button>`).join('');$('.df-seq',el).innerHTML=el._seq.map(k=>`<li>${PIPE[k]}</li>`).join('')||'<li class="muted" style="list-style:none">Ton pipeline apparaîtra ici…</li>';};
-      r();el.onclick=e=>{if(el.dataset.lock)return;const b=e.target.closest('[data-k]');if(b){el._seq.push(+b.dataset.k);r();}if(e.target.closest('[data-act="clr"]')){el._seq=[];r();}};el._r=r;},
-    check(el){if(el._seq.length<PIPE.length)return{wait:`Place les ${PIPE.length} étapes avant de vérifier.`};const good=el._seq.filter((k,i)=>k===i).length;
-      return good===PIPE.length?{ok:true}:{ok:false,msg:`${good} étape${good>1?'s':''} sur ${PIPE.length} à la bonne place. Demande-toi : de quoi chaque étape a-t-elle besoin pour fonctionner ?`};},
-    reveal(el){el.dataset.lock=1;el._seq=PIPE.map((_,i)=>i);el._r();}};
+      el._r=()=>{$('.df-pool',el).innerHTML=POOL.map(k=>`<button class="ordline ${el._seq.includes(k)?'used':''}" data-k="${k}" ${el._seq.includes(k)||el.dataset.lock?'disabled':''}>${PIPE[k]}</button>`).join('');$('.df-seq',el).innerHTML=el._seq.map((k,i)=>`<li class="${el._mark?(k===i?'tok':'tko'):''}">${PIPE[k]}</li>`).join('')||'<li class="muted" style="list-style:none">Ton pipeline apparaîtra ici…</li>';};
+      el._r();el.addEventListener('click',e=>{if(el.dataset.lock)return;const b=e.target.closest('[data-k]');if(b){el._seq.push(+b.dataset.k);el._r();}if(e.target.closest('[data-act="clr"]')){el._seq=[];el._r();}});},
+    get(el){return el._seq.slice();},
+    set(el,a){el._seq=(a||[]).slice();el._r();},
+    done:a=>!!a&&a.length===PIPE.length,started:a=>!!a&&a.length>0,
+    grade(a){a=a||[];const good=a.filter((k,i)=>k===i).length;return{f:good/PIPE.length,msg:`${good} étape${good>1?'s':''} sur ${PIPE.length} à la bonne place.`};},
+    correct(el,a){el.dataset.lock=1;el._mark=true;el._r();$('[data-act="clr"]',el).remove();el.insertAdjacentHTML('beforeend',`<div class="small mt1"><b>L'ordre attendu :</b><ol class="ul-s">${PIPE.map(p=>`<li>${p}</li>`).join('')}</ol></div>`);}};
 
   /* ---------- Les 21 défis ---------- */
   const D={
@@ -3971,73 +4029,114 @@ const DF={"karite":"cooperative,semaine,prix_kg,radio,jour_marche,ventes_kg\nBAS
   const LEARN={comprendre:'Une question précise et une cible claire guident tout le reste.',collecter:'Relier deux sources par une colonne commune enrichit l\'analyse.',nettoyer:'Des données mal écrites faussent tous les calculs : on nettoie avant d\'analyser.',analyser:'Un effet se mesure par une différence de moyennes, et une corrélation n\'est pas une preuve.',visualiser:'Un bon graphique répond à une question en 3 secondes.',modeliser:'Un modèle se juge sur des données qu\'il n\'a jamais vues.',deployer:'Un modèle utile est utilisé, surveillé et protégé contre les mauvaises saisies.'};
   const CONS={b:'Lis chaque question et choisis la meilleure réponse.',a:'Manipule les données et réponds.',o:''};
 
-  /* ---------- Rendu ---------- */
-  let curStep=S.step||0,curDefi=null;
-  function total(){return Object.values(S.d).reduce((a,x)=>a+(x.ok?x.pts:0),0);}
-  function nOk(){return Object.values(S.d).filter(x=>x.ok).length;}
-  function renderSteps(){$('#dfSteps').innerHTML=STEPS.map((s,i)=>{const n=['b','a','o'].filter(l=>S.d[s[0]+'-'+l]&&S.d[s[0]+'-'+l].ok);
-      return`<button class="df-step ${i===curStep?'on':''}" data-dst="${i}" role="tab" aria-selected="${i===curStep}"><span class="df-sn">${I(s[2],'sm')}</span><span class="df-stt">${i+1}. ${s[1]}</span><span class="df-dots">${['b','a','o'].map(l=>`<i class="${l} ${n.includes(l)?'on':''}"></i>`).join('')}</span></button>`;}).join('');}
-  function renderBoard(){const s=STEPS[curStep];
-    $('#dfBoard').innerHTML=`<div class="df-cards">${['b','a','o'].map(l=>{const id=s[0]+'-'+l,d=D[id],st=S.d[id];
-      const stt=st&&st.ok?`<span class="pill-ok">${I('check','sm')} ${st.pts} pts</span>`:st&&(st.fails||st.tip)?`<span class="small muted">En cours · ${Math.round(PTS[l]*potential(st))} pts en jeu</span>`:`<span class="small muted">${PTS[l]} pts</span>`;
-      return`<button class="df-card ${l} ${curDefi===id?'on':''} ${st&&st.ok?'ok':''}" data-d="${id}"><span class="df-lvt">${I('trophy','sm')} ${LVN[l]} · ${LVV[l]}</span><b>${d.t}</b>${stt}</button>`;}).join('')}</div>`;}
-  function renderPanel(){const el=$('#dfPanel');if(!curDefi){el.innerHTML=`<div class="df-empty">${I('cursor','lg')}<p class="mb0">Choisis un niveau ci-dessus pour commencer le défi de cette étape.</p></div>`;return;}
-    const d=D[curDefi],st=stOf(curDefi),pot=Math.round(PTS[d.l]*potential(st));
-    el.innerHTML=`<div class="df-panel ${d.l}"><div class="df-ph"><div><span class="df-lvt">${I('trophy','sm')} ${LVN[d.l]} · ${STEPS.findIndex(s=>s[0]===d.k)+1}. ${STEPS.find(s=>s[0]===d.k)[1]}</span><h3>${d.t}</h3></div><div class="df-pot">${st.ok?`<b>${st.pts}</b><small>pts gagnés</small>`:`<b>${pot}</b><small>pts en jeu</small>`}</div></div>
-      <p class="df-cons">${d.l==='o'?d.w.c.consigne:CONS[d.l]}</p>
-      <div class="df-tipbox ${st.tip?'show':''}">${I('bulb')}<div><b>Tip</b> ${d.tip}</div></div>
-      <div class="df-body"></div>
-      <div class="df-act">${st.ok?'':`<button class="btn primary" data-a="check">${I('check','sm')} ${d.l==='o'?'Valider mon code':'Vérifier'}</button>${st.tip?'':`<button class="btn" data-a="tip">${I('bulb','sm')} Utiliser le tip (−25 %)</button>`}`}<span class="small muted">${st.fails?`${st.fails} essai${st.fails>1?'s':''} raté${st.fails>1?'s':''}`:''}</span></div>
-      <div class="fb df-fb"></div></div>`;
-    const body=$('.df-body',el);d.w.render(body,curDefi);
-    if(st.ok){d.w.reveal(body);success(el,d,st,false);}
-    el.onclick=async e=>{const b=e.target.closest('[data-a]');if(!b)return;
-      if(b.dataset.a==='tip'){st.tip=true;save();renderPanel();renderBoard();return;}
-      if(b.dataset.a==='next'){goNext();return;}
-      if(b.dataset.a==='check'){b.disabled=true;const fb=$('.df-fb',el);if(d.l==='o'){fb.className='fb df-fb show';fb.innerHTML=I('clock')+'<div>Vérification en cours…</div>';}
-        let r;try{r=await d.w.check(body);}finally{b.disabled=false;}
-        if(r.wait){fb.className='fb df-fb show ko';fb.innerHTML=I('info')+`<div>${r.wait}</div>`;return;}
-        if(r.ok){st.ok=true;st.pts=Math.round(PTS[d.l]*potential(st));save();d.w.reveal(body);$('.df-act',el).innerHTML='';$('.df-pot',el).innerHTML=`<b>${st.pts}</b><small>pts gagnés</small>`;success(el,d,st,true);refresh();autoSubmit();}
-        else{st.fails=(st.fails||0)+1;save();fb.className='fb df-fb show ko';fb.innerHTML=I('info')+`<div><b>Pas encore.</b> ${r.msg} <span class="muted">(−10 %, il reste ${Math.round(PTS[d.l]*potential(st))} pts en jeu)</span></div>`;
-          $('.df-pot b',el).textContent=Math.round(PTS[d.l]*potential(st));$('.df-act .muted',el).textContent=`${st.fails} essai${st.fails>1?'s':''} raté${st.fails>1?'s':''}`;renderBoard();}}};}
-  function success(el,d,st,fresh){const fb=$('.df-fb',el);fb.className='fb df-fb show ok';
-    fb.innerHTML=I('trophy')+`<div><b>${fresh?'Défi réussi !':'Défi déjà réussi.'}</b> +${st.pts} points${st.tip?' (avec tip)':''}${st.fails?`, ${st.fails} essai${st.fails>1?'s':''} raté${st.fails>1?'s':''}`:''}. ${LEARN[d.k]}
-      ${d.l==='o'?`<details class="mt1"><summary>Voir une solution possible</summary><pre class="code">${hl(d.w.c.sol)}</pre></details>`:''}
-      <div class="btns mt1"><button class="btn primary" data-a="next">Défi suivant ${I('arrow','sm')}</button></div></div>`;
-    if(fresh)fb.animate([{transform:'scale(.97)'},{transform:'scale(1)'}],{duration:250});}
-  function goNext(){const order=[];STEPS.forEach(s=>['b','a','o'].forEach(l=>order.push(s[0]+'-'+l)));const i=order.indexOf(curDefi);
-    const lv=curDefi.split('-')[1];let nx=order.slice(i+1).find(id=>id.endsWith('-'+lv)&&!(S.d[id]&&S.d[id].ok))||order.find(id=>!(S.d[id]&&S.d[id].ok));
-    if(!nx){$('#dfPres').scrollIntoView({behavior:'smooth'});return;}curDefi=nx;curStep=STEPS.findIndex(s=>s[0]===nx.split('-')[0]);S.step=curStep;save();renderSteps();renderBoard();renderPanel();$('#dfSteps').scrollIntoView({behavior:'smooth',block:'start'});}
+  /* ---------- État de chaque défi ---------- */
+  const ORDER=[];STEPS.forEach(s=>['b','a','o'].forEach(l=>ORDER.push(s[0]+'-'+l)));
+  const ansOf=id=>S.ans[id];
+  const isDone=id=>D[id].w.done(ansOf(id));
+  const isStarted=id=>ansOf(id)!=null&&D[id].w.started(ansOf(id));
+  const total=()=>Object.values(S.res).reduce((a,r)=>a+(r.pts||0),0);
+  const nOk=()=>Object.values(S.res).filter(r=>r.f>=1).length;
+  const nDone=()=>ORDER.filter(isDone).length;
+  const lvlClass=r=>!r?'':r.f>=1?'full':r.f>0?'part':'zero';
 
-  const BADGES=[['Première étoile','Réussir un premier défi','spark',()=>nOk()>=1],['Méthode complète','Réussir au moins un défi à chacune des 7 étapes','layers',()=>STEPS.every(s=>['b','a','o'].some(l=>S.d[s[0]+'-'+l]&&S.d[s[0]+'-'+l].ok))],
-    ['Triple couronne','Réussir les 3 niveaux d\'une même étape','trophy',()=>STEPS.some(s=>['b','a','o'].every(l=>S.d[s[0]+'-'+l]&&S.d[s[0]+'-'+l].ok))],['Codeuse','Réussir 3 défis Or','code',()=>Object.entries(S.d).filter(([k,x])=>k.endsWith('-o')&&x.ok).length>=3],
-    ['Sans filet','Réussir 5 défis sans tip ni erreur','shield',()=>Object.values(S.d).filter(x=>x.ok&&!x.tip&&!x.fails).length>=5],['Grande défieuse','Dépasser 1 000 points','grad',()=>total()>=1000]];
-  function refresh(){const t=total(),n=nOk();$('#dfPts').textContent=nf(t);$('#dfPbar').style.width=(t/1750*100)+'%';$('#dfDone').textContent=`${n} défi${n>1?'s':''} réussi${n>1?'s':''} sur 21`;
-    $('#dfBadges').innerHTML=BADGES.map(b=>{const on=b[3]();return`<div class="df-badge ${on?'on':''}" title="${esc(b[1])}"><span>${I(b[2],'sm')}</span><div><b>${b[0]}</b><small>${b[1]}</small></div></div>`;}).join('');
-    renderSteps();renderBoard();
-    const okIds=Object.keys(D).filter(id=>S.d[id]&&S.d[id].ok);const sel=$('#dfPick');
-    sel.innerHTML=okIds.length?`<option value="">Choisir…</option>`+okIds.map(id=>`<option value="${id}" ${S.pick===id?'selected':''}>${LVN[D[id].l]} · ${STEPS.find(s=>s[0]===D[id].k)[1]} · ${D[id].t}</option>`).join(''):'<option value="">Réussis d\'abord un défi…</option>';renderSheet();}
+  /* ---------- Rendu ---------- */
+  let curStep=S.step||0,curDefi=S.cur&&D[S.cur]?S.cur:null;
+  if(curDefi)curStep=STEPS.findIndex(s=>s[0]===curDefi.split('-')[0]);
+  function cardStatus(id){const l=id.split('-')[1],r=S.res[id];
+    if(S.final)return r?`<span class="df-res ${lvlClass(r)}">${r.pts} / ${PTS[l]} pts</span>`:`<span class="small muted">Non fait · 0 pt</span>`;
+    const t=S.tip[id]?' · tip':'';
+    return isDone(id)?`<span class="df-st done">${I('check','sm')} Répondu${t}</span>`:isStarted(id)?`<span class="df-st part">En cours${t}</span>`:`<span class="small muted">${PTS[l]} pts</span>`;}
+  function renderSteps(){$('#dfSteps').innerHTML=STEPS.map((s,i)=>`<button class="df-step ${i===curStep?'on':''}" data-dst="${i}" role="tab" aria-selected="${i===curStep}"><span class="df-sn">${I(s[2],'sm')}</span><span class="df-stt">${i+1}. ${s[1]}</span><span class="df-dots">${['b','a','o'].map(l=>{const id=s[0]+'-'+l;return`<i class="${l} ${S.final?lvlClass(S.res[id]):isDone(id)?'on':isStarted(id)?'half':''}"></i>`;}).join('')}</span></button>`).join('');}
+  function renderBoard(){const s=STEPS[curStep];
+    $('#dfBoard').innerHTML=`<div class="df-cards">${['b','a','o'].map(l=>{const id=s[0]+'-'+l,d=D[id];
+      return`<button class="df-card ${l} ${curDefi===id?'on':''} ${S.final?lvlClass(S.res[id]):isDone(id)?'ans':''}" data-d="${id}"><span class="df-lvt">${I('trophy','sm')} ${LVN[l]} · ${LVV[l]}</span><b>${d.t}</b>${cardStatus(id)}</button>`;}).join('')}</div>`;}
+  function navBtns(){const i=ORDER.indexOf(curDefi);return`<div class="df-nav">${i>0?`<button class="btn" data-a="prev">${I('arrowl','sm')} Défi précédent</button>`:'<span></span>'}<span class="small muted df-saved">${S.final?'':I('check','sm')+' Réponse enregistrée automatiquement'}</span>${i<ORDER.length-1?`<button class="btn primary" data-a="next">Défi suivant ${I('arrow','sm')}</button>`:`<button class="btn primary" data-a="finish">${I('flag','sm')} ${S.final?'Voir mon bilan':'Terminer'}</button>`}</div>`;}
+  function renderPanel(){const el=$('#dfPanel');if(!curDefi){el.innerHTML=`<div class="df-empty">${I('cursor','lg')}<p class="mb0">Choisis un niveau ci-dessus pour commencer. Tu peux passer d'un défi à l'autre librement : tes réponses restent enregistrées.</p></div>`;return;}
+    const id=curDefi,d=D[id],tip=!!S.tip[id],r=S.res[id];
+    const pot=Math.round(PTS[d.l]*(tip?.75:1));
+    el.innerHTML=`<div class="df-panel ${d.l} ${S.final?"df-final":""}"><div class="df-ph"><div><span class="df-lvt">${I('trophy','sm')} ${LVN[d.l]} · ${STEPS.findIndex(s=>s[0]===d.k)+1}. ${STEPS.find(s=>s[0]===d.k)[1]}</span><h3>${d.t}</h3></div><div class="df-pot">${S.final?`<b>${r?r.pts:0}</b><small>sur ${PTS[d.l]} pts</small>`:`<b>${pot}</b><small>pts possibles</small>`}</div></div>
+      ${S.final?`<div class="fb show ${r&&r.f>=1?'ok':'ko'} df-verdict">${I(r&&r.f>=1?'trophy':'info')}<div><b>${r?(r.f>=1?'Parfait !':r.f>0?'En partie juste.':'Pas encore juste.'):'Défi non fait.'}</b> ${r?r.msg+' Score : '+pct(r.f)+(tip?', tip utilisé (−25 %)':'')+'.':''} ${LEARN[d.k]}</div></div>`:''}
+      <p class="df-cons">${d.l==='o'?d.w.c.consigne:CONS[d.l]}</p>
+      <div class="df-tipbox ${tip?'show':''}">${I('bulb')}<div><b>Tip</b> ${d.tip}</div></div>
+      ${!S.final&&!tip?`<div class="df-act"><button class="btn" data-a="tip">${I('bulb','sm')} Utiliser le tip (−25 % sur ce défi)</button></div>`:''}
+      <div class="df-body"></div>${navBtns()}</div>`;
+    const body=$('.df-body',el);d.w.render(body,id);d.w.set(body,ansOf(id));
+    if(S.final)d.w.correct(body,ansOf(id),r);
+    else{let tm;const keep=()=>{clearTimeout(tm);tm=setTimeout(()=>{S.ans[id]=d.w.get(body);save();renderSteps();renderBoard();updateScore();},60);};
+      ['click','input','change'].forEach(ev=>body.addEventListener(ev,keep));}
+    el.onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
+      if(a==='tip'){S.tip[id]=true;save();renderPanel();renderBoard();return;}
+      if(a==='next'||a==='prev'){go(ORDER[ORDER.indexOf(id)+(a==='next'?1:-1)]);return;}
+      if(a==='finish'){if(S.final)$('#dfBilanBox').scrollIntoView({behavior:'smooth'});else openFinish();}};}
+  function go(id){curDefi=id;S.cur=id;curStep=STEPS.findIndex(s=>s[0]===id.split('-')[0]);S.step=curStep;save();renderSteps();renderBoard();renderPanel();$('#dfSteps').scrollIntoView({behavior:'smooth',block:'start'});}
+
+  const BADGES=[['Première étoile','Réussir parfaitement un premier défi','spark',()=>nOk()>=1],['Méthode complète','Réussir au moins un défi à chacune des 7 étapes','layers',()=>STEPS.every(s=>['b','a','o'].some(l=>(S.res[s[0]+'-'+l]||{}).f>=1))],
+    ['Triple couronne','Réussir les 3 niveaux d\'une même étape','trophy',()=>STEPS.some(s=>['b','a','o'].every(l=>(S.res[s[0]+'-'+l]||{}).f>=1))],['Codeuse','Réussir 3 défis Or','code',()=>ORDER.filter(id=>id.endsWith('-o')&&(S.res[id]||{}).f>=1).length>=3],
+    ['Sans filet','Réussir 5 défis sans tip','shield',()=>ORDER.filter(id=>(S.res[id]||{}).f>=1&&!S.tip[id]).length>=5],['Grande défieuse','Dépasser 1 000 points','grad',()=>total()>=1000]];
+  function updateScore(){
+    if(S.final){const t=total();$('#dfScoreLbl').textContent='Ton score';$('#dfPts').textContent=nf(t);$('#dfPtsU').textContent=' pts';$('#dfPbar').style.width=(t/1750*100)+'%';$('#dfDone').textContent=`${plur(nOk(),'défi')} parfait${nOk()>1?'s':''} · évaluation terminée`;$('#dfFinish').innerHTML=I('eye','sm')+' Voir mon bilan';}
+    else{const n=nDone();$('#dfScoreLbl').textContent='Défis répondus';$('#dfPtsU').textContent=' / 21';$('#dfFinish').innerHTML=I('flag','sm')+' Terminer et faire évaluer';$('#dfPts').textContent=n;$('#dfPbar').style.width=(n/21*100)+'%';$('#dfDone').textContent='Ton score sera calculé à la fin.';}
+    $('#dfBadges').innerHTML=(S.final?'':'<p class="small muted">Les badges se débloquent après l\'évaluation.</p>')+BADGES.map(b=>{const on=S.final&&b[3]();return`<div class="df-badge ${on?'on':''}" title="${esc(b[1])}"><span>${I(b[2],'sm')}</span><div><b>${b[0]}</b><small>${b[1]}</small></div></div>`;}).join('');}
+  function refresh(){updateScore();renderSteps();renderBoard();renderBilan();
+    const ids=ORDER.filter(id=>S.final?(S.res[id]||{}).pts>0:isStarted(id));const sel=$('#dfPick');
+    sel.innerHTML=ids.length?`<option value="">Choisir…</option>`+ids.map(id=>`<option value="${id}" ${S.pick===id?'selected':''}>${LVN[D[id].l]} · ${STEPS.find(s=>s[0]===D[id].k)[1]} · ${D[id].t}</option>`).join(''):'<option value="">Réponds d\'abord à un défi…</option>';renderSheet();}
+
+  /* ---------- Évaluation finale ---------- */
+  function openFinish(){const done=nDone(),started=ORDER.filter(id=>isStarted(id)&&!isDone(id)).length,code=ORDER.filter(id=>id.endsWith('-o')&&isStarted(id)).length;
+    $('#dfModalT').textContent='Terminer et faire évaluer ?';
+    $('#dfModalTxt').innerHTML=`<div class="df-sum"><div><b>${done}</b><small>défi${done>1?'s':''} répondu${done>1?'s':''}</small></div><div><b>${started}</b><small>commencé${started>1?'s':''} mais incomplet${started>1?'s':''}</small></div><div><b>${21-done-started}</b><small>non commencé${21-done-started>1?'s':''}</small></div></div>
+      <p class="small">Toutes tes réponses vont être corrigées en une seule fois. Une réponse en partie juste rapporte une partie des points. <b>Après l'évaluation, tu ne pourras plus modifier tes réponses.</b></p>${code?`<p class="small muted">Tes ${plur(code,'défi')} de code ${code>1?'seront exécutés':'sera exécuté'} en Python : cela peut prendre une minute.</p>`:''}${done+started===0?'<p class="small" style="color:var(--err)">Tu n\'as encore répondu à aucun défi.</p>':''}`;
+    $('#dfModalBtns').innerHTML=`<button class="btn" data-m="no">Continuer à répondre</button><button class="btn primary" data-m="yes" ${done+started===0?'disabled':''}>${I('check','sm')} Oui, évaluer mes réponses</button>`;
+    $('#dfModal').hidden=false;}
+  async function evaluate(skipCode){const txt=$('#dfModalTxt');$('#dfModalBtns').innerHTML='';$('#dfModalT').textContent='Évaluation en cours…';
+    const todo=ORDER.filter(isStarted),res={};let i=0;
+    for(const id of todo){const d=D[id];i++;txt.innerHTML=`<p>Correction du défi ${i} sur ${todo.length} : <b>${d.t}</b></p><div class="df-pbar2"><i style="width:${i/todo.length*100}%"></i></div><p class="small muted df-pst2"></p>`;
+      let r;if(d.w.code){if(skipCode)r={f:0,msg:'Défi de code non évalué (Python n\'a pas pu se charger).'};
+        else{try{r=await d.w.grade(ansOf(id),$('.df-pst2',txt));}catch(e){
+          txt.innerHTML=`<div class="fb show ko">${I('info')}<div><b>Python n'a pas pu se charger.</b> Vérifie ta connexion internet et réessaie. Rien n'a encore été verrouillé : tes réponses sont intactes.</div></div>`;
+          $('#dfModalT').textContent='Évaluation interrompue';
+          $('#dfModalBtns').innerHTML=`<button class="btn" data-m="no">Fermer</button><button class="btn" data-m="skip">Évaluer sans les défis de code (0 point pour eux)</button><button class="btn primary" data-m="yes">${I('refresh','sm')} Réessayer</button>`;return;}}}
+      else r=d.w.grade(ansOf(id));
+      r.pts=Math.round(PTS[d.l]*r.f*(S.tip[id]?.75:1));res[id]=r;}
+    S.res=res;S.final=true;S.finalAt=new Date().toISOString();save();
+    $('#dfModal').hidden=true;refresh();renderPanel();
+    $('#dfBilanBox').scrollIntoView({behavior:'smooth'});
+    if(API&&sess()&&S.name)submit(false);}
+  $('#dfModal').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;const m=b.dataset.m;
+    if(m==='no')$('#dfModal').hidden=true;else if(m==='yes')evaluate(false);else if(m==='skip')evaluate(true);else if(m==='reset-yes')doReset();});
+  $('#dfFinish').addEventListener('click',()=>{if(S.final)$('#dfBilanBox').scrollIntoView({behavior:'smooth'});else openFinish();});
+  function renderBilan(){const box=$('#dfBilanBox');box.hidden=!S.final;if(!S.final)return;
+    const cell=id=>{const r=S.res[id],l=id.split('-')[1];return r?`<td class="df-bc ${lvlClass(r)}"><b>${r.pts}</b><small>/${PTS[l]}</small></td>`:`<td class="df-bc"><span class="muted">-</span></td>`;};
+    $('#dfBilan').innerHTML=`<div class="df-bil-top"><div class="stat"><small>Score total</small><b>${nf(total())} pts</b></div><div class="stat"><small>Défis parfaits</small><b>${nOk()}</b></div><div class="stat"><small>Défis évalués</small><b>${Object.keys(S.res).length} / 21</b></div><div class="stat"><small>Tips utilisés</small><b>${Object.keys(S.tip).filter(k=>S.tip[k]&&S.res[k]).length}</b></div></div>
+      <div class="tbl-wrap mt1"><table class="vtable df-btab"><thead><tr><th>Étape</th><th>Bronze</th><th>Argent</th><th>Or</th></tr></thead><tbody>${STEPS.map(s=>`<tr><td><b>${s[1]}</b></td>${['b','a','o'].map(l=>cell(s[0]+'-'+l)).join('')}</tr>`).join('')}</tbody></table></div>
+      <p class="small muted mt1">Clique sur un défi dans le tableau des étapes pour voir sa correction détaillée. Prépare ensuite ta présentation ci-dessous.</p>`;}
 
   /* ---------- Fiche de présentation et code de résultat ---------- */
-  function sheetData(){const id=S.pick,d=id&&D[id],st=id&&S.d[id];return{id,d,st};}
-  function renderSheet(){const {d,st}=sheetData();const nm=S.name||'(ton nom)';
-    $('#dfSheet').innerHTML=d?`<div class="df-sh-h"><b>${esc(nm)}</b>${S.city?' · '+esc(S.city):''}</div><div class="df-sh-r"><span>Défi présenté</span><b>${LVN[d.l]} · ${STEPS.find(s=>s[0]===d.k)[1]} · ${d.t}</b></div><div class="df-sh-r"><span>Points obtenus</span><b>${st.pts} / ${PTS[d.l]}${st.tip?' · tip utilisé':''}${st.fails?` · ${st.fails} essai(s) raté(s)`:''}</b></div><div class="df-sh-r"><span>Ce qu'il fallait comprendre</span><b>${LEARN[d.k]}</b></div><div class="df-sh-r"><span>Ce que j'ai appris</span><b>${esc(S.learn||'…')}</b></div><div class="df-sh-r"><span>Score total</span><b>${nf(total())} pts · ${nOk()} défi(s)</b></div>`:'<p class="small muted mb0">Ta fiche apparaîtra ici quand tu auras choisi le défi à présenter.</p>';}
+  function sheetData(){const id=S.pick,d=id&&D[id];return{id,d,r:id&&S.res[id]};}
+  function renderSheet(){const {id,d,r}=sheetData();const nm=S.name||'(ton nom)';
+    $('#dfSheet').innerHTML=d?`<div class="df-sh-h"><b>${esc(nm)}</b>${S.city?' · '+esc(S.city):''}</div><div class="df-sh-r"><span>Défi présenté</span><b>${LVN[d.l]} · ${STEPS.find(s=>s[0]===d.k)[1]} · ${d.t}</b></div><div class="df-sh-r"><span>Points obtenus</span><b>${S.final?`${r?r.pts:0} / ${PTS[d.l]}${S.tip[id]?' · tip utilisé':''}`:'calculés à la fin'}</b></div><div class="df-sh-r"><span>Ce qu'il fallait comprendre</span><b>${LEARN[d.k]}</b></div><div class="df-sh-r"><span>Ce que j'ai appris</span><b>${esc(S.learn||'…')}</b></div>${S.final?`<div class="df-sh-r"><span>Score total</span><b>${nf(total())} pts · ${nOk()} défi(s) parfait(s)</b></div>`:''}`:'<p class="small muted mb0">Ta fiche apparaîtra ici quand tu auras choisi le défi à présenter.</p>';}
   const hash=s=>{let h=0x811c9dc5;s='NanaTech2026|'+s;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return h.toString(36).toUpperCase();};
   const b64=s=>btoa(unescape(encodeURIComponent(s))).replace(/=+$/,''),unb64=s=>decodeURIComponent(escape(atob(s)));
-  function makeCode(){const ids=Object.keys(D);const p=ids.map(id=>{const x=S.d[id];return x&&x.ok?[x.pts,x.tip?1:0,x.fails||0]:0;});
+  function makeCode(){const p=ORDER.map(id=>{const r=S.res[id];return r&&r.pts>0?[r.pts,S.tip[id]?1:0,0]:0;});
     const j=JSON.stringify({n:S.name||'',v:S.city||'',p,k:S.pick||''});return'NTD-'+b64(j)+'-'+hash(j);}
   function readCode(c){const m=c.trim().match(/^NTD-([A-Za-z0-9+/]+)-([0-9A-Z]+)$/);if(!m)return null;try{const j=unb64(m[1]);if(hash(j)!==m[2])return null;const o=JSON.parse(j);if(!Array.isArray(o.p)||o.p.length!==21)return null;
-    const ids=Object.keys(D);let t=0,cnt={b:0,a:0,o:0};o.p.forEach((x,i)=>{if(x){const l=ids[i].split('-')[1];if(x[0]>PTS[l])throw 0;t+=x[0];cnt[l]++;}});return{n:o.n,v:o.v,t,cnt,k:o.k};}catch(e){return null;}}
+    let t=0,cnt={b:0,a:0,o:0};o.p.forEach((x,i)=>{if(x){const l=ORDER[i].split('-')[1];if(x[0]>PTS[l]||x[0]<1)throw 0;t+=x[0];cnt[l]++;}});return{n:o.n,v:o.v,t,cnt,k:o.k};}catch(e){return null;}}
   $('#dfName').value=S.name||'';$('#dfCity').value=S.city||'';$('#dfLearn').value=S.learn||'';
   $('#dfName').addEventListener('input',e=>{S.name=e.target.value.trim();save();renderSheet();});
   $('#dfCity').addEventListener('change',e=>{S.city=e.target.value;save();renderSheet();});
   $('#dfLearn').addEventListener('input',e=>{S.learn=e.target.value;save();renderSheet();});
   $('#dfPick').addEventListener('change',e=>{S.pick=e.target.value;save();renderSheet();});
   $('#dfCode').addEventListener('click',()=>{const out=$('#dfCodeOut');if(!S.name){out.innerHTML=`<div class="fb show ko">${I('info')}<div>Écris d'abord ton nom dans ta fiche de joueuse, en haut du module.</div></div>`;$('#dfName').focus();return;}
-    const c=makeCode();out.innerHTML=`<div class="df-codebox"><code>${c}</code><button class="btn" id="dfCopyCode">${I('copy','sm')} Copier</button></div><p class="small muted mb0">Envoie ce code à ta formatrice. Il contient ton nom, ta ville et tes points : si tu continues à jouer, génère un nouveau code.</p>`;
+    if(!S.final){out.innerHTML=`<div class="fb show ko">${I('info')}<div>Termine d'abord et fais évaluer tes réponses (bouton « Terminer et faire évaluer »).</div></div>`;return;}
+    const c=makeCode();out.innerHTML=`<div class="df-codebox"><code>${c}</code><button class="btn" id="dfCopyCode">${I('copy','sm')} Copier</button></div><p class="small muted mb0">Envoie ce code à ta formatrice s'il n'y a pas de connexion. Il contient ton nom, ta ville et tes points vérifiés.</p>`;
     $('#dfCopyCode').onclick=e=>copyText(c,e.currentTarget);});
-  $('#dfCopySheet').addEventListener('click',e=>{const {d,st}=sheetData();if(!d){$('#dfPick').focus();return;}
-    copyText(`Grand Défi Nana Tech Tour : ${S.name||''}${S.city?' ('+S.city+')':''}\nDéfi présenté : ${LVN[d.l]} · ${STEPS.find(s=>s[0]===d.k)[1]} · ${d.t}\nPoints : ${st.pts} / ${PTS[d.l]}${st.tip?' (tip utilisé)':''}\nCe qu'il fallait comprendre : ${LEARN[d.k]}\nCe que j'ai appris : ${S.learn||''}\nScore total : ${total()} pts, ${nOk()} défi(s) réussi(s)`,e.currentTarget);});
+  $('#dfCopySheet').addEventListener('click',e=>{const {id,d,r}=sheetData();if(!d){$('#dfPick').focus();return;}
+    copyText(`Grand Défi Nana Tech Tour : ${S.name||''}${S.city?' ('+S.city+')':''}\nDéfi présenté : ${LVN[d.l]} · ${STEPS.find(s=>s[0]===d.k)[1]} · ${d.t}\nPoints : ${S.final?(r?r.pts:0)+' / '+PTS[d.l]+(S.tip[id]?' (tip utilisé)':''):'calculés à la fin'}\nCe qu'il fallait comprendre : ${LEARN[d.k]}\nCe que j'ai appris : ${S.learn||''}${S.final?`\nScore total : ${total()} pts`:''}`,e.currentTarget);});
+  // Nouvelle participante sur le même appareil
+  function doReset(){const keep={sess:S.sess};S=Object.assign({ans:{},tip:{},res:{}},keep);save();$('#dfModal').hidden=true;
+    $('#dfName').value='';$('#dfCity').value='';$('#dfLearn').value='';$('#dfSubOut').innerHTML='';$('#dfCodeOut').innerHTML='';curDefi=null;curStep=0;refresh();renderPanel();liveLoad();$('#m14').scrollIntoView();}
+  $('#dfReset').addEventListener('click',()=>{$('#dfModalT').textContent='Nouvelle participante ?';$('#dfModalTxt').innerHTML='<p>Toutes les réponses, le nom et le score enregistrés sur cet appareil seront effacés pour laisser la place à une autre participante. Les résultats déjà envoyés au classement en ligne restent enregistrés.</p>';
+    $('#dfModalBtns').innerHTML=`<button class="btn" data-m="no">Annuler</button><button class="btn primary" data-m="reset-yes">${I('refresh','sm')} Tout effacer</button>`;$('#dfModal').hidden=false;});
 
   /* ---------- Espace formatrice ---------- */
   let B;try{B=JSON.parse(localStorage.getItem(BKEY))||[];}catch(e){B=[];}
@@ -4079,16 +4178,15 @@ const DF={"karite":"cooperative,semaine,prix_kg,radio,jour_marche,ventes_kg\nBAS
   async function submit(silent){const out=$('#dfSubOut');
     const say=(ok,m)=>{if(!silent)out.innerHTML=`<div class="fb show ${ok?'ok':'ko'}">${I(ok?'check':'info')}<div>${m}</div></div>`;};
     if(!S.name){say(false,'Écris d\'abord ton nom dans ta fiche de joueuse, en haut du module.');$('#dfName').focus();return;}
-    if(!nOk()){say(false,'Réussis au moins un défi avant de soumettre.');return;}
+    if(!S.final){say(false,'Termine d\'abord et fais évaluer tes réponses avec le bouton « Terminer et faire évaluer ».');return;}
     if(!API){say(false,'Le classement en ligne n\'est pas activé sur ce site. Clique sur « Code hors ligne » et envoie ce code à ta formatrice.');return;}
     if(!sess()){say(false,'Entre le code de la session donné par ta formatrice, dans ta fiche de joueuse.');$('#dfSess').focus();return;}
     const b=$('#dfSubmit');if(!silent){b.disabled=true;say(true,'Envoi et vérification de tes résultats…');}
     try{const r=await apiPost({action:'submit',session:sess(),code:makeCode()});
-      if(r.ok){S.submitted=true;save();say(true,`<b>Résultats enregistrés !</b> ${nf(r.pts)} points de défis vérifiés. Tu es <b>${r.rank}<sup>${r.rank===1?'re':'e'}</sup> sur ${r.of}</b> dans la session ${esc(sess())}. Tes prochains défis réussis seront envoyés automatiquement.`);liveLoad();}
+      if(r.ok){S.submitted=true;save();say(true,`<b>Résultats enregistrés !</b> ${nf(r.pts)} points de défis vérifiés. Tu es <b>${r.rank}<sup>${r.rank===1?'re':'e'}</sup> sur ${r.of}</b> dans la session ${esc(sess())}.`);liveLoad();}
       else say(false,ERR[r.error]||'Envoi refusé.');}
     catch(e){say(false,'Connexion impossible. Vérifie internet et réessaie, ou clique sur « Code hors ligne ».');}
     finally{b.disabled=false;}}
-  function autoSubmit(){if(S.submitted&&API&&sess()&&S.name)submit(true);}
   $('#dfSubmit').addEventListener('click',()=>submit(false));
   $('#dfLiveRefresh').addEventListener('click',liveLoad);
   $('#dfProject').addEventListener('click',()=>{if(!API||!sess()){liveLoad();$('#dfLive').scrollIntoView({behavior:'smooth'});return;}$('#dfProj').hidden=false;document.body.style.overflow='hidden';renderLive();liveLoad();});
